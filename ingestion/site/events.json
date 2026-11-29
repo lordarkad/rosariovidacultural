@@ -1,10 +1,9 @@
 {
- "generated_at": "2026-11-28T17:33:37+00:00",
+ "generated_at": "2026-11-29T17:21:26+00:00",
  "sources": {
   "Agenda municipal": {
-   "ok": true,
-   "count": 54,
-   "sin_fecha": 0
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   "Rosario en Cartel": {
    "ok": true,
@@ -17,9 +16,8 @@
    "sin_fecha": 0
   },
   "Teatro Broadway": {
-   "ok": true,
-   "count": 11,
-   "sin_fecha": 0
+   "ok": false,
+   "error": "HTTP Error 521: <none>"
   },
   "Showcase Rosario": {
    "ok": true,
@@ -33,32 +31,32 @@
   },
   "Qué Hacemos": {
    "ok": true,
-   "count": 140,
+   "count": 118,
    "sin_fecha": 0
   },
   "Disfruta Rosario": {
    "ok": true,
-   "count": 12,
+   "count": 11,
    "sin_fecha": 0
   },
   "TurboEntrada": {
    "ok": true,
-   "count": 11,
+   "count": 10,
    "sin_fecha": 0
   },
   "1000Tickets": {
    "ok": true,
-   "count": 2,
+   "count": 1,
    "sin_fecha": 0
   },
   "Producciones de Acá": {
    "ok": true,
-   "count": 3,
+   "count": 2,
    "sin_fecha": 0
   },
   "Ticketle": {
    "ok": true,
-   "count": 34,
+   "count": 32,
    "sin_fecha": 0
   },
   "Alpogo": {
@@ -113,77 +111,6 @@
      -60.63956
     ]
    ]
-  },
-  {
-   "id": "99f3edbe29",
-   "title": "2 MINUTOS",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Sala De Las Artes",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Suipacha Bis 98",
-   "time": "20:00",
-   "price_from": 28,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/09/1080x1080_2minutos.jpg",
-   "description": "2 MINUTOS en La Sala De Las Artes",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/2-MINUTOS/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/2-minutos-77265"
-    }
-   ],
-   "coords": [
-    [
-     -32.02544,
-     -61.20606
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "ccfc642b73",
-   "title": "2da Edición Encuentro Cultural De Sur a Sur",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Municipal de Distrito Sur \"Rosa Ziperovich\"",
-   "date_text": "Sábado · a 21 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "URIBURU PTE. JOSE EVARIST 637",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/p1i4cua1lq116f1fqbdug1841dbvo.jpg.webp?itok=GUxZ9Kz-",
-   "description": "Este encuentro cultural reúne a los talleres y espacios del Área de Cultura y Educación del Distrito Sur en una jornada para compartir, disfrutar y celebrar el trabajo artístico y comunitario desarrollado durante el año.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/2da-edicion-encuentro-cultural-de-sur-sur"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
   },
   {
    "id": "f3d68b55d6",
@@ -249,275 +176,6 @@
    "coords": []
   },
   {
-   "id": "bd75497f1c",
-   "title": "Abel Pintos",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Anfiteatro Humberto de Nito",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Av. Diario La Capital 1750",
-   "time": "21:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.prod.website-files.com/6423440213c3f044ff2b62a1/6a99b89e7c48b368a26a05d7_5038.jpg",
-   "description": "Abel Pintos es un destacado cantante y compositor argentino de baladas principalmente. Debutó en 1997 con Para cantar he nacido y en 2012 ganó popularidad con el álbum Sueño Dorado. Ha fusionado géneros como el pop y rock con raíces folclóricas, ampliando su audiencia. Ganador de múltiples Premios Gardel, incluyendo el de Oro, se ha consagrado como uno de los artistas más influyentes de Argentina",
-   "sources": [
-    {
-     "name": "Agendade",
-     "url": "https://www.turboentrada.com/landing/abel-pintos?idEspectaculoCartel=17392&cHashValidacion=59e59eb37379c86d250b8899c402c0e2eb18a2b8"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/abel-pintos-66360"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/abel-pintos-rosario-tickets-28-11-2026/event/782024"
-    }
-   ],
-   "coords": [
-    [
-     -32.95787,
-     -60.62224
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "b5a9c07b53",
-   "title": "BELU ALMA",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Bunker Pichincha",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Brown 2248",
-   "time": "23:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://gppfuletdjrldbxoakqb.supabase.co/storage/v1/object/public/event_photos/ig-flyers/Df8TqB8G-RY.jpg",
-   "description": "Sábado 28/11 tenemos el agrado de presentar a Belu Alma en Bunker Pichincha Mama Blond va a estar abriendo está noche tan especial BELU ALMA es una DJ y productora argentina de Progressive House que actualmente reside en España. Elegida para integrar el Line UP oficial del Balance Croatia 2027. Es cofundadora de Progressive Hub Amsterdam y colaboradora de Progressive en España, dos proyectos desde",
-   "sources": [
-    {
-     "name": "Getdogma.app",
-     "url": "https://getdogma.app/web/event/dkUYa5HMja6m"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/belu-alma-80878"
-    }
-   ],
-   "coords": [
-    [
-     -32.93443,
-     -60.65196
-    ]
-   ],
-   "genre_hints": [
-    "electronica"
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "7f4b3946db",
-   "title": "Blend Wine & Beats: Primer aniversario",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "gastronomia",
-   "venue": "Taura - Navarra 90",
-   "date_text": "Sábado · 19:30 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Paga",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Blend%20Wine.png.webp?itok=QZpFAtV6",
-   "description": "El sábado 28 de noviembre a las 19:30 hs se llevará a cabo el primer aniversario de Blend Wine & Beats, la fiesta que reúne vinos, música y amistad. La cita es en Taura (Navarra 90).",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/blend-wine-beats-primer-aniversario"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "5411d61aa5",
-   "title": "CASA 404 x LUCIANO CAPOMASSI | LEO GATT | TOMBON | OPEN CALL",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Crema",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "20:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-833074-rec.jpg",
-   "description": "CASA 404 x LUCIANO CAPOMASSI | LEO GATT | TOMBON | OPEN CALL en Crema",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/casa-404-x-luciano-capomassi-leo-gatt-tombon-open-call-581248"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/casa-404-x-luciano-capomassi-leo-gatt-tombon-open-call-81833"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "02b4cca575",
-   "title": "CUMBIÓN PARA TODXS - EDICIÓN 8 ANIVERSARIO",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Segunda Seguros Arena",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Av. Córdoba 3475",
-   "time": "",
-   "price_from": 28,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/11/90345e3b-cb64-41f8-8e5b-c3dba9919118.jpg",
-   "description": "CUMBIÓN PARA TODXS - EDICIÓN 8 ANIVERSARIO en La Segunda Seguros Arena",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/CUMBION-PARA-TODXS---EDICION-8-ANIVERSARIO/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/cumbion-para-todxs-edicion-8-aniversario-78962"
-    }
-   ],
-   "coords": [
-    [
-     -32.91826,
-     -60.83152
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "f0c56bfdc1",
-   "title": "Casa Abierta en Casa de Cultura Barrio Alvear",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "recreacion",
-   "venue": "Casa de Cultura Barrio Alvear",
-   "date_text": "Sábado · a 18 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "LETT FRANCISCO N 4253",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/Casa%20de%20Cultura.jpg.webp?itok=wafcY_vJ",
-   "description": "La Casa de Cultura Barrio Alvear se abre para jugar, imaginar, compartir cuentos, armar rompecabezas y construir con bloques. Todos los jueves y viernes de 13 a 18 h se encuentra disponible el espacio para primera infancia con alfombras que narran, libros blandos, juguetes de arrastre y juegos de vereda. Ideal para compartir en familia, con amigos, grandes y chicos.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/casa-abierta-en-casa-de-cultura-barrio-alvear"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.97965,
-     -60.68011
-    ]
-   ]
-  },
-  {
-   "id": "f984ee9d65",
-   "title": "Ciertos pecados",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "LA ESCALERA",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "9 de julio 324",
-   "time": "21:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/95/000324595.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Alternativa Teatral",
-     "url": "https://www.alternativateatral.com/obra104175-ciertos-pecados"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/ciertos-pecados-79231"
-    }
-   ],
-   "coords": [
-    [
-     -32.95567,
-     -60.62914
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
    "id": "c78a31fc23",
    "title": "Circuitos Culturales +65: visitas especiales",
    "category": "muestras",
@@ -544,316 +202,6 @@
     }
    ],
    "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "82c2330b9b",
-   "title": "DECADA 2000 - DECADA DISCO - Sábado 28/11",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "DECADA DISCO",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "21:30",
-   "price_from": 1000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-824763-rec.jpg",
-   "description": "DECADA 2000 - DECADA DISCO - Sábado 28/11 en DECADA DISCO",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/decada-2000-decada-disco-sabado-2811"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/decada-2000-decada-disco-sabado-28-11-77338"
-    }
-   ],
-   "coords": [
-    [
-     -32.93662,
-     -60.6699
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "32e0a318d0",
-   "title": "Darío Sztajnszrajber",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro El Círculo",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Laprida 1223",
-   "time": "20:30",
-   "price_from": 40600,
-   "free": false,
-   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/mama960.png",
-   "description": "En el momento de finalización del velorio de la madre de Darío Sztajnszrajber sucede un acontecimiento que desencadena un quiebre inesperado. La escena se llena de relatos y personajes haciendo difusa la frontera entre la filosofía y la realidad. “La filosofía es un malentendido del cuerpo” dice por ahí Nietzsche que en enero de 1889 abraza llorando a un caballo que está siendo azotado en la Plaza",
-   "sources": [
-    {
-     "name": "Ticketek",
-     "url": "https://www.ticketek.com.ar/dario-sztajnszrajber/teatro-el-circulo"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/dario-sztajnszrajber-50790"
-    }
-   ],
-   "coords": [
-    [
-     -32.95258,
-     -60.63507
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "067d1d74c2",
-   "title": "EL GROOVE x VARESE, LAURITA GOSH B2B GUILLERMO DE CAMINOS & VALBEATS",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Güemes",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Güemes 2808",
-   "time": "",
-   "price_from": 28,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/11/ffaffc17-abb4-4ee1-9ea0-b311199d0329.jpg",
-   "description": "EL GROOVE x VARESE, LAURITA GOSH B2B GUILLERMO DE CAMINOS & VALBEATS en Centro Cultural Güemes",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/EL-GROOVE-x-VARESE--LAURITA-GOSH-B2B-GUILLERMO-DE-CAMINOS---VALBEATS/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/el-groove-x-varese-laurita-gosh-b2b-guillermo-de-caminos-valbeats-77268"
-    }
-   ],
-   "coords": [
-    [
-     -32.9317,
-     -60.65898
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "f3a54af0a0",
-   "title": "EZE RAMIREZ OUT ROSARIO 28 NOV",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": 25000,
-   "free": false,
-   "image": "https://paseshow-img.s3.sa-east-1.amazonaws.com/imagenes/escenario/3470.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Paseshow",
-     "url": "https://www.paseshow.com.ar/eventos/eze-ramirez-out-rosario-28-nov"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/eze-ramirez-out-rosario-28-nov-78807"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "7aea9f60c9",
-   "title": "Ebenezer: los fantasmas de Navidad",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:00 / 16:30 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "e23c46e224",
-   "title": "El bosque salvaje: Wildwood",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "22:35",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6252.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6252"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "da29af45da",
-   "title": "El gato con sombrero",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:05 / 14:30 / 16:55",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6275.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6275"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "01b8aafba2",
-   "title": "El templo del despecho",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "El templo del despecho",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "09:00",
-   "price_from": 13000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/el-templo-del-despecho-569142-rec.jpg",
-   "description": "El templo del despecho en El templo del despecho",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/el-templo-del-despecho"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/el-templo-del-despecho-71135"
-    }
-   ],
-   "feed": "Qué Hacemos",
    "coords": []
   },
   {
@@ -959,121 +307,6 @@
    "coords": []
   },
   {
-   "id": "96b595e5b9",
-   "title": "Funciones de Ciertos Pecados en Sala La Escalera",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural La Escalera",
-   "date_text": "Del 28 al 28 de noviembre · Sábado · 21 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "NUEVE DE JULIO 324",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Obra%20en%20la%20Escalera_0.png.webp?itok=AV9Fd_ed",
-   "description": "Los sábados de noviembre, del 7 al 28, siempre en el horario de las 21 hs se presenta la obra Ciertos Pecados en Sala La Escalera.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/funciones-de-ciertos-pecados-en-sala-la-escalera"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "ad8ccdc294",
-   "title": "HUMOR Y MEDIOS",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "recreacion",
-   "venue": "TEATRO LA COMEDIA",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Mitre y Ctda. Ricardone - Rosario - Santa Fe",
-   "time": "21:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.1000tickets.ar/img/evento/1593_261007095242.webp",
-   "description": "HUMOR Y MEDIOS Descripción Género: ComediaDestinatarios: +13Duración: 120 min. Humor y Medios, a cargo de Rolo Villar y Ariel Tarico, es una charla que recorre historias de vida, experiencias y anécdotas de dos reconocidas voces del humor y la comunicación en Argentina.A través de un diálogo ameno y cercano, los protagonistas comparten recuerdos de sus trayectorias, situaciones detrás de escena y ",
-   "sources": [
-    {
-     "name": "1000Tickets",
-     "url": "https://www.1000tickets.ar/evento?id_evento=1593&humor-y-medios"
-    }
-   ],
-   "coords": [
-    [
-     -32.94801,
-     -60.64008
-    ]
-   ],
-   "feed": "1000Tickets"
-  },
-  {
-   "id": "964d862b34",
-   "title": "Hechizo: Bienvenidos a Hexe",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
    "id": "b2b384714c",
    "title": "Hystér?sis. Anatomía del roce",
    "category": "musica",
@@ -1101,82 +334,6 @@
    ],
    "feed": "Agenda municipal",
    "coords": []
-  },
-  {
-   "id": "0d91ffdab8",
-   "title": "JAF",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "City Center Rosario",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Bv. Oroño y Av. Circunvalación",
-   "time": "22:30",
-   "price_from": 45600,
-   "free": false,
-   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/juanantonio960.png",
-   "description": "",
-   "sources": [
-    {
-     "name": "Ticketek",
-     "url": "https://www.ticketek.com.ar/jaf/city-center"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/jaf-73410"
-    }
-   ],
-   "coords": [
-    [
-     -33.01121,
-     -60.66248
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "ac1a107ef8",
-   "title": "La Granja de la Infancia",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Granja de la Infancia",
-   "date_text": "Del 28 al 28 de noviembre · Domingo, Miércoles, Jueves, Viernes y Sábado · De 10 a 17 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "PERON PRESIDENTE JUAN DOM 8000",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2025-02/granja-horarios.jpg.webp?itok=acM6D45e",
-   "description": "El cuerpo en juego entre cultura y naturaleza. Un territorio de encuentro y convivencia para cultivar una poética de la calidad de vida.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/la-granja-de-la-infancia-1"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.97666,
-     -60.72548
-    ]
-   ]
   },
   {
    "id": "3603471b8c",
@@ -1209,250 +366,6 @@
     [
      -32.96219,
      -60.65707
-    ]
-   ]
-  },
-  {
-   "id": "9b851d1958",
-   "title": "La función de los invisibles",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "LA ORILLA INFINITA",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Colón 2148",
-   "time": "21:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000320361.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Alternativa Teatral",
-     "url": "https://laorillainfinita.com.ar/entradas/invisibles/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/la-funcion-de-los-invisibles-63374"
-    }
-   ],
-   "coords": [
-    [
-     -32.96466,
-     -60.62965
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "b490c38f93",
-   "title": "La nueva Focker",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "bb47fc11c8",
-   "title": "Los Juegos del Hambre: Amanecer",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "15:20 / 16:10 / 18:40 / 19:30 / 22:10 / 22:50 / …",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "3067e20b5b",
-   "title": "Los Juegos del Hambre: amanecer en la cosecha",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:05 / 12:25 / 14:55 / 15:15 / 15:35 / 16:00 / …",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "2178fe3de8",
-   "title": "MICA RACCIATI SET ELECTRICO PRESENTAN SU NUEVO DISCO",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Güemes",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Güemes 2808",
-   "time": "20:00",
-   "price_from": 28,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/10/flyer800x800.jpg",
-   "description": "MICA RACCIATI SET ELECTRICO PRESENTAN SU NUEVO DISCO en Centro Cultural Güemes",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/MICA-RACCIATI-SET-ELECTRICO-PRESENTAN-SU-NUEVO-DISCO/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/mica-racciati-set-electrico-presentan-su-nuevo-disco-77266"
-    }
-   ],
-   "coords": [
-    [
-     -32.9317,
-     -60.65898
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "90e88f0a97",
-   "title": "Moscas en Cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Sábado · 20 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/moscasplantilla-gestor.jpg.webp?itok=5FqHOIp4",
-   "description": "Olga vive una vida estrictamente regulada, sin amistades ni relaciones, en un enorme bloque de pisos. Cuando, por necesidad económica, se ve obligada a alquilar una habitación, un hombre se muda a su casa metiendo a escondidas a su hijo de nueve años en el piso. Para su propia sorpresa, Olga comienza a forjar un vínculo inesperado con el niño. Su mundo, cuidadosamente controlado, comienza a cambia",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/moscas-en-cine-lumiere"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
     ]
    ]
   },
@@ -1494,46 +407,6 @@
      -60.68438
     ]
    ]
-  },
-  {
-   "id": "3ae39f0478",
-   "title": "Música en CDs y Vinilos - Mancinelli - Paseo Ludueña",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Paseo Ludueña",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "18:00",
-   "price_from": 6000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-831256-rec.jpg",
-   "description": "Música en CDs y Vinilos - Mancinelli - Paseo Ludueña en Paseo Ludueña",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/musica-en-cds-y-vinilos-mancinelli-paseo-luduena"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/musica-en-cds-y-vinilos-mancinelli-paseo-luduena-80166"
-    }
-   ],
-   "coords": [
-    [
-     -32.90814,
-     -60.67755
-    ]
-   ],
-   "feed": "Qué Hacemos"
   },
   {
    "id": "35c53ced0e",
@@ -1600,78 +473,6 @@
     [
      -32.93018,
      -60.65064
-    ]
-   ]
-  },
-  {
-   "id": "9d3e8139de",
-   "title": "Norberto en Cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Sábado · 18 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Norberto-gestor.jpg.webp?itok=ubHzl9zy",
-   "description": "Norbert es un espía incompetente en una nación gris, burocrática y triste. Sus gobernantes sueñan con conquistar a su colorido vecino, un pequeño y alegre país donde todo funciona al revés en un caos total y absurdo, algo que hace terriblemente felices a sus habitantes. A pesar de su total inutilidad, Norbert se convertirá en una pieza clave para desbaratar los planes de su propio gobierno. Acompa",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/norberto-en-cine-lumiere-1"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
-    ]
-   ]
-  },
-  {
-   "id": "6fd9118130",
-   "title": "Ovejita Negra",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Biblioteca Pública Municipal José Manuel Estrada",
-   "date_text": "Sábado · a 11:30 horas",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "BAYO SERVANDO 799",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Ovejita%20Negra%20Gestor.png.webp?itok=QWzT_WPp",
-   "description": "Presentación del libro infantil escrito por Beatriz Ré, ilustrado por Paula Noël y editado por Le Pecore Nere. Poema para primera infancia realizado con collage, pensado para acompañar el momento de ir a dormir. Mientras todos descansan, una pequeña ovejita negra sale a recorrer la noche: conversa con la luna, juega con bichitos de luz, canta serenatas y encuentra amigos en el camino. Este libro f",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/ovejita-negra"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93806,
-     -60.68438
     ]
    ]
   },
@@ -1836,592 +637,39 @@
    "coords": []
   },
   {
-   "id": "9728f2612f",
-   "title": "Puedes verlo todo",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6326.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6326"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "b8a914d150",
-   "title": "ROLOCKAN’ROLL EN VIVO",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Que Sea Rock",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Sta Fe 1166, Rosario, Santa Fe",
-   "time": "23:50",
-   "price_from": 12000,
-   "free": false,
-   "image": "https://serv1.evento-simple.com/imagenes/productores/206/eventos/167/WhatsAppImage20261025at45403PM_xl.jpg",
-   "description": "Con más de dos décadas de recorrido, Rolockan’Roll vuelve a encender la noche rosarina. La banda repasará canciones fundamentales de su historia, y presentará nuevas canciones nacidas de su reciente regreso al estudio. Después de recorrer escenarios de Rosario y la región, y de compartir fechas con Los Vándalos, Vudú, La Mississippi y Las Pastillas del Abuelo, Rolockan’Roll llega a Que Sea Rock co",
-   "sources": [
-    {
-     "name": "Producciones de Acá",
-     "url": "https://ticketera.produccionesdeaca.com/eventos/rolockanroll-en-vivo-e167"
-    }
-   ],
-   "coords": [
-    [
-     -32.9448582,
-     -60.6388393
-    ]
-   ],
-   "feed": "Producciones de Acá"
-  },
-  {
-   "id": "918ff7bb7e",
-   "title": "Ramayana: El nacimiento de una leyenda",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:00 / 15:10 / 18:40 / 22:05",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6348.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6348"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "6a2f742360",
-   "title": "Recorridos guiados gratuitos en Rosario cada fin de semana",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "19:00",
-   "price_from": null,
-   "free": true,
-   "image": "https://disfrutarosario.com/wp-content/uploads/2024/01/visita-guiada-recorrido-guiado-750x501.png",
-   "description": "Todos los fines de semana la Municipalidad propone recorridos guiados gratuitos por Rosario.",
-   "sources": [
-    {
-     "name": "Disfruta Rosario",
-     "url": "https://disfrutarosario.com/recorrido-guiado-gratuito/"
-    }
-   ],
-   "feed": "Disfruta Rosario",
-   "coords": []
-  },
-  {
-   "id": "8fff4d494a",
-   "title": "Roast de Comediantes – Clasificatoria Rosario 2026",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Capitan Bar",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "21:00",
-   "price_from": 10000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/roast-de-comediantes-clasificatoria-rosario-2026-578112-rec.jpg",
-   "description": "Roast de Comediantes – Clasificatoria Rosario 2026 en Capitan Bar",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/roast-de-comediantes-clasificatoria-rosario-2026"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/roast-de-comediantes-clasificatoria-rosario-2026-78515"
-    }
-   ],
-   "coords": [
-    [
-     -32.95174,
-     -60.63705
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "1c11a53113",
-   "title": "Só",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Capitán Bar",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "21:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.prod.website-files.com/6423440213c3f044ff2b62a1/6af628bdc30898a4367767b0_2356.jpg",
-   "description": "Só en Rosario",
-   "sources": [
-    {
-     "name": "Agendade",
-     "url": "https://damemiticket.com/evento/so-en-rosario"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/so-78123"
-    }
-   ],
-   "coords": [
-    [
-     -32.95174,
-     -60.63705
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "784a76a8bf",
-   "title": "TESORO - SOLO VARONES - SABADO 28 DE NOVIEMBRE",
+   "id": "5411d61aa5",
+   "title": "CASA 404 x LUCIANO CAPOMASSI | LEO GATT | TOMBON | OPEN CALL",
    "category": "otros",
    "categories": [
     "otros"
    ],
    "plan": "cultura",
-   "venue": "Club Mercury",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "23:30",
-   "price_from": 10000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-832919-rec.jpg",
-   "description": "TESORO - SOLO VARONES - SABADO 28 DE NOVIEMBRE en Club Mercury",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/tesoro-solo-varones-sabado-28-de-noviembre"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/tesoro-solo-varones-sabado-28-de-noviembre-81847"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "0ba49e1dc5",
-   "title": "TONACO + FRANCO ARMELLINI @ SWITCH CLUB",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Switch Club",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Balcarce 379, Rosario",
-   "time": "",
-   "price_from": 12000,
-   "free": false,
-   "image": "https://images.venti.live/user-images/1793296861592-lg.jpg",
-   "description": "28.11 — Tonaco 💥 Uno de los nombres más fuertes de la nueva generación del progressive house sudamericano llega al club. Con 26 años, Tonaco ya recorrió escenarios como Warung, D-EDGE, Surreal Park y Balance Croatia, construyendo una identidad propia dentro del género y una proyección cada vez más internacional. FULL LINE UP Franco Armellini • Maidana ↘ Tickets disponibles. [SWITCH] 🖤",
-   "sources": [
-    {
-     "name": "Venti",
-     "url": "https://venti.com.ar/evento/tonaco-franco-armellini-switch-club"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/tonaco-franco-armellini-switch-club-75032"
-    }
-   ],
-   "coords": [
-    [
-     -32.93912,
-     -60.65063
-    ]
-   ],
-   "genre_hints": [
-    "electronica"
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "17a3e2f75d",
-   "title": "Taller sin Orillas",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Biblioteca Pública Municipal José Manuel Estrada",
-   "date_text": "Del de al 28 de noviembre · Todos los días",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "BAYO SERVANDO 799",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Marcelo%20Octubre%20%20gestor.png.webp?itok=hlf5Ingz",
-   "description": "Una introducción a la obra de Juan José Saer. Taller de Literatura para jóvenes y adultos (+16 años). Coordina Marcelo Costa (Texto Sentido). Cuatro encuentros: primeros relatos, la poesía y su uso en la narrativa, Saer y la zona, la presencia del elenco estable de personajes, la novelas de la dictadura y las de la llanura, obra póstuma, entre otros temas. Sábados de 10 a 11.30h. Inicia el 7 de no",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/taller-sin-orillas"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93806,
-     -60.68438
-    ]
-   ]
-  },
-  {
-   "id": "a1051f77c3",
-   "title": "Trasnoche Paranormal Desde El Más Allá - ROSARIO",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Refi comunidad",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "21:00",
-   "price_from": 30000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-817830-rec.jpg",
-   "description": "Trasnoche Paranormal Desde El Más Allá - ROSARIO en Refi comunidad",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/trasnoche-paranormal-desde-el-mas-alla-558906"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/trasnoche-paranormal-desde-el-mas-alla-rosario-68734"
-    }
-   ],
-   "coords": [
-    [
-     -32.92491,
-     -60.67276
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "dbddcc5d6b",
-   "title": "VALERIA LYNCH",
-   "category": "otros",
-   "categories": [
-    "musica",
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Segunda Seguros Arena",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Av. Córdoba 3475",
-   "time": "21:00",
-   "price_from": 28,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/11/IMG_2491.JPG",
-   "description": "VALERIA LYNCH en La Segunda Seguros Arena",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/VALERIA-LYNCH/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/valeria-lynch-77267"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/valeria-lynch-rosario-tickets-28-11-2026/event/734550"
-    }
-   ],
-   "coords": [
-    [
-     -32.91826,
-     -60.83152
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "408358cf21",
-   "title": "Yo soy Rocky",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "28 nov, 29 nov, 30 nov, 1 dic, 2 dic",
-   "start": "2026-11-28",
-   "end": "2026-12-02",
-   "ranged": false,
-   "dates": [
-    "2026-11-28",
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:00 / 16:40 / 19:25 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "72eba6da1b",
-   "title": "mashines",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "1927 Multiespacio",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "Av. Casey 435",
-   "time": "",
-   "price_from": 12000,
-   "free": false,
-   "image": "https://imagenes.alpogo.com/eventos/cde83ef2-ea56-432d-a658-b1de24e42ed2.webp",
-   "description": "fiesta retro con banda en vivo, internacional 80' 90'",
-   "sources": [
-    {
-     "name": "Alpogo",
-     "url": "https://alpogo.com/evento/mashines-30302"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/mashines-80614"
-    }
-   ],
-   "coords": [
-    [
-     -32.92912,
-     -60.79614
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "d0be2cf9e1",
-   "title": "🏖️ CREAN BEACH 🏖️ - 28.11.2026",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Costanera Norte, Florida",
-   "date_text": "28 nov",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "ranged": false,
-   "dates": [
-    "2026-11-28"
-   ],
-   "address": "",
-   "time": "13:00",
-   "price_from": 30000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/crean-beach-28112026-579567-rec.jpg",
-   "description": "🏖️ CREAN BEACH 🏖️ - 28.11.2026 en Costanera Norte, Florida",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/crean-beach-28112026"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/crean-beach-28-11-2026-79308"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "654b14672f",
-   "title": "Bichos del mar",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "venue": "Crema",
+   "date_text": "29 nov",
    "start": "2026-11-29",
-   "end": "2026-12-02",
+   "end": "2026-11-29",
    "ranged": false,
    "dates": [
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01",
-    "2026-12-02"
+    "2026-11-29"
    ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:10 / 14:05",
+   "address": "",
+   "time": "20:00",
    "price_from": null,
    "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6350.jpg",
-   "description": "",
+   "image": "https://imagenes.passline.com/eventos/-831342-rec.jpg",
+   "description": "CASA 404 x LUCIANO CAPOMASSI | LEO GATT | TOMBON | OPEN CALL en Crema",
    "sources": [
     {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6350"
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/casa-404-x-luciano-capomassi-leo-gatt-tombon-open-call-581248"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/casa-404-x-luciano-capomassi-leo-gatt-tombon-open-call-80184"
     }
    ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
+   "feed": "Qué Hacemos",
+   "coords": []
   },
   {
    "id": "110fded9f3",
@@ -2486,6 +734,123 @@
    "coords": []
   },
   {
+   "id": "7aea9f60c9",
+   "title": "Ebenezer: los fantasmas de Navidad",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:00 / 16:30 / 22:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "e23c46e224",
+   "title": "El bosque salvaje: Wildwood",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "22:35",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6252.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6252"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "da29af45da",
+   "title": "El gato con sombrero",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:30 / 16:55",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6275.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6275"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
    "id": "6ffbeac35e",
    "title": "Folclore en Guitarras",
    "category": "musica",
@@ -2526,6 +891,100 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "964d862b34",
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "b490c38f93",
+   "title": "La nueva Focker",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
    "id": "7dbc003346",
    "title": "Lo Lumvrise + Cine Negro",
    "category": "otros",
@@ -2558,6 +1017,84 @@
     [
      -32.94991,
      -60.63797
+    ]
+   ]
+  },
+  {
+   "id": "bb47fc11c8",
+   "title": "Los Juegos del Hambre: Amanecer",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "15:20 / 16:10 / 18:40 / 19:30 / 22:10 / 22:50 / …",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "3067e20b5b",
+   "title": "Los Juegos del Hambre: amanecer en la cosecha",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:55 / 15:15 / 15:35 / 16:00 / 18:15 / 18:35 / …",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
     ]
    ]
   },
@@ -2600,6 +1137,92 @@
     ]
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "9728f2612f",
+   "title": "Puedes verlo todo",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6326.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6326"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/puedes-verlo-todo/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "918ff7bb7e",
+   "title": "Ramayana: El nacimiento de una leyenda",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "15:10 / 18:40 / 22:05",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6348.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6348"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
   },
   {
    "id": "d829bd08d9",
@@ -2663,6 +1286,45 @@
    ],
    "feed": "Agenda municipal",
    "coords": []
+  },
+  {
+   "id": "408358cf21",
+   "title": "Yo soy Rocky",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "29 nov, 30 nov, 1 dic, 2 dic",
+   "start": "2026-11-29",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:00 / 16:40 / 19:25 / 22:15",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
   },
   {
    "id": "3c6ca537c3",
@@ -2736,6 +1398,44 @@
    ],
    "feed": "Agenda municipal",
    "coords": []
+  },
+  {
+   "id": "654b14672f",
+   "title": "Bichos del mar",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "30 nov, 1 dic, 2 dic",
+   "start": "2026-11-30",
+   "end": "2026-12-02",
+   "ranged": false,
+   "dates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:05",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6350.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6350"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
   },
   {
    "id": "b7bb801e01",
