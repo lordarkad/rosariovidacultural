@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T14:32:01+00:00",
+ "generated_at": "2026-11-29T15:29:22+00:00",
  "incomplete_tiles": 1,
  "attribution": "© colaboradores de OpenStreetMap (ODbL)",
  "places": [
@@ -4484,7 +4484,7 @@
    "website": "",
    "instagram": "gasparcocina",
    "image": "",
-   "outdoor": null
+   "outdoor": false
   },
   {
    "id": "n13726121901",
@@ -5061,7 +5061,7 @@
    "website": "",
    "instagram": "",
    "image": "",
-   "outdoor": null
+   "outdoor": false
   },
   {
    "id": "n12532859246",
@@ -5682,21 +5682,6 @@
    "phone": "",
    "website": "",
    "instagram": "",
-   "image": "",
-   "outdoor": null
-  },
-  {
-   "id": "n14082468147",
-   "name": "Kika Resto Bar",
-   "kind": "Restaurante",
-   "cuisine": [],
-   "address": "Justo José de Urquiza 1580",
-   "lat": -32.94171,
-   "lon": -60.64382,
-   "hours": "",
-   "phone": "",
-   "website": "",
-   "instagram": "kika.rosarino",
    "image": "",
    "outdoor": null
   },
