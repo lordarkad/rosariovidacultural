@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:21:25+00:00",
+ "generated_at": "2026-11-30T21:55:13+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -84,20 +84,8 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 1,
-   "upcoming": [
-    {
-     "id": "d829bd08d9",
-     "title": "Tango en Calle",
-     "start": "2026-11-29",
-     "date_text": "Del 29 al 29 de noviembre · Domingo · De 10 a 12 horas",
-     "time": "",
-     "url": "https://www.rosario.gob.ar/inicio/tango-en-calle",
-     "source": "Agenda municipal",
-     "free": true,
-     "price_from": null
-    }
-   ]
+   "upcoming_count": 0,
+   "upcoming": []
   },
   {
    "id": "mercado-del-patio",

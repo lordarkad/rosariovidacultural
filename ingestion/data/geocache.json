@@ -78,6 +78,10 @@
   -32.93324,
   -60.65049
  ],
+ "belgrano 950": [
+  -32.85147,
+  -60.78798
+ ],
  "biblioteca argentina dr juan alvarez": [
   -32.94429,
   -60.64474
@@ -270,6 +274,7 @@
   -60.62474
  ],
  "complejo blue velvet colombres 1756 paga": null,
+ "complejo carreras": null,
  "complejo cultural atlas": null,
  "complejo cultural atlas mitre general bartolome 645": null,
  "complejo forest": null,
@@ -460,6 +465,7 @@
  "lecoin": null,
  "lotus night club": null,
  "lumvra club": null,
+ "lunes martes": null,
  "mapu": [
   -32.88094,
   -60.68706
@@ -538,6 +544,10 @@
   -32.9465,
   -60.63298
  ],
+ "museo macro": [
+  -32.93018,
+  -60.65064
+ ],
  "nasha casabar": null,
  "nomade": null,
  "oratorio h e c a": null,
@@ -589,6 +599,10 @@
   -60.63381
  ],
  "puerto norte design hotel": null,
+ "puerto norte hotel": [
+  -32.92343,
+  -60.66441
+ ],
  "qsr que sea rock": null,
  "que sea rock": [
   -32.94483,
@@ -629,6 +643,7 @@
  "sala hum": null,
  "sala tandava nueve de julio 754": null,
  "salon del hipodromo de rosario": null,
+ "salon manuel belgrano": null,
  "san martin 7200": [
   -32.97648,
   -60.63726
