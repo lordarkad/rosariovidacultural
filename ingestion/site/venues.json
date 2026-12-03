@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:21:49+00:00",
+ "generated_at": "2026-12-03T11:07:20+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -84,8 +84,31 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 2,
+   "upcoming": [
+    {
+     "id": "f57263fff7",
+     "title": "Concierto Homenaje a Cholo Montironi",
+     "start": "2026-12-12",
+     "date_text": "Sábado · a 23 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/concierto-homenaje-cholo-montironi",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "1c12a10718",
+     "title": "Peña de Cantores y Cantoras",
+     "start": "2026-12-18",
+     "date_text": "Viernes · a 23:59 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/pena-de-cantores-y-cantoras-0",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    }
+   ]
   },
   {
    "id": "mercado-del-patio",

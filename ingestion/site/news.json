@@ -1,5 +1,40 @@
 {
- "generated_at": "2026-12-02T06:21:50+00:00",
+ "generated_at": "2026-12-03T11:07:21+00:00",
  "source": "Rosario Noticias",
- "items": []
+ "items": [
+  {
+   "title": "Se abre una convocatoria para participar del Concurso Literario de Microrrelatos «Volver a escribir»",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/754230/title/Se-abre-una-convocatoria-para-participar-del-Concurso-Literario-de-Microrrelatos-%C2%ABVolver-a-escribir%C2%BB",
+   "summary": "La propuesta se enmarca en el Plan Ciudadano de Lectura Rosario Lee y está destinada a personas mayores de 65 años. Las producciones se recibirán hasta el 22 de diciembre en rosario.gob.ar.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k8rl8rhk1fe51uh3ol5vung9s7.jpg",
+   "published": "2026-12-02T14:36-03:00",
+   "categories": [
+    "Cultura",
+    "Mil65"
+   ],
+   "source": "Rosario Noticias"
+  },
+  {
+   "title": "El Ensamble Municipal de Vientos despide el año con música de películas bajo las estrellas",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/753915/title/El-Ensamble-Municipal-de-Vientos-despide-el-a%C3%B1o-con-m%C3%BAsica-de-pel%C3%ADculas-bajo-las-estrellas",
+   "summary": "El concierto Noche de otra Galaxia marcará el fin de temporada de los Organismos Estables. Será el sábado 12, a las 20:30, en el Complejo Astronómico. Se suman proyecciones inmersivas y DJ.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k8r9ladl1de91uk01jit16is1np48.jpg",
+   "published": "2026-12-02T11:54-03:00",
+   "categories": [
+    "Cultura"
+   ],
+   "source": "Rosario Noticias"
+  },
+  {
+   "title": "«Turista en mi Ciudad»: más de 3.500 vecinas y vecinos redescubrieron Rosario durante 2026",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/753796/title/%C2%ABTurista-en-mi-Ciudad%C2%BB%3A-m%C3%A1s-de-3.500-vecinas-y-vecinos-redescubrieron-Rosario-durante-2026",
+   "summary": "A través del programa municipal, recorrieron espacios emblemáticos, culturales, recreativos y disfrutar de los nuevos atractivos turísticos, como Costa Nueva, El Aura y la Estación Rosario 300.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1k8re6av4gi2voipvp37h65be.jpg",
+   "published": "2026-12-02T11:11-03:00",
+   "categories": [
+    "Turismo"
+   ],
+   "source": "Rosario Noticias"
+  }
+ ]
 }
