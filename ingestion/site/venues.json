@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:44:59+00:00",
+ "generated_at": "2026-12-05T17:54:07+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -23,8 +23,20 @@
    "image_url": "",
    "note": "Bandas en vivo; también hay cena y se baila.",
    "info_sources": [],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 1,
+   "upcoming": [
+    {
+     "id": "f1224bca2c",
+     "title": "Matilda",
+     "start": "2026-12-07",
+     "date_text": "7 dic",
+     "time": "21:00",
+     "url": "https://www.bandsintown.com/e/109237441-matilda-at-casa-brava",
+     "source": "Bandsintown",
+     "free": false,
+     "price_from": null
+    }
+   ]
   },
   {
    "id": "bon-scott",
