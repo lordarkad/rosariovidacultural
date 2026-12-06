@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:29:22+00:00",
+ "generated_at": "2026-12-06T15:41:22+00:00",
  "incomplete_tiles": 1,
  "attribution": "© colaboradores de OpenStreetMap (ODbL)",
  "places": [
@@ -5686,6 +5686,21 @@
    "outdoor": null
   },
   {
+   "id": "n14082468147",
+   "name": "Kika Resto Bar",
+   "kind": "Restaurante",
+   "cuisine": [],
+   "address": "Justo José de Urquiza 1580",
+   "lat": -32.94171,
+   "lon": -60.64382,
+   "hours": "",
+   "phone": "",
+   "website": "",
+   "instagram": "kika.rosarino",
+   "image": "",
+   "outdoor": null
+  },
+  {
    "id": "n8280354277",
    "name": "Kiosco De Empanadas",
    "kind": "Comida rápida",
@@ -9107,7 +9122,7 @@
    "website": "",
    "instagram": "",
    "image": "",
-   "outdoor": false
+   "outdoor": null
   },
   {
    "id": "n12259924128",
