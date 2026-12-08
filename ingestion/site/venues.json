@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:31:49+00:00",
+ "generated_at": "2026-12-08T21:16:52+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -23,20 +23,8 @@
    "image_url": "",
    "note": "Bandas en vivo; también hay cena y se baila.",
    "info_sources": [],
-   "upcoming_count": 1,
-   "upcoming": [
-    {
-     "id": "f1224bca2c",
-     "title": "Matilda",
-     "start": "2026-12-07",
-     "date_text": "7 dic",
-     "time": "21:00",
-     "url": "https://www.bandsintown.com/e/109237441-matilda-at-casa-brava",
-     "source": "Bandsintown",
-     "free": false,
-     "price_from": null
-    }
-   ]
+   "upcoming_count": 0,
+   "upcoming": []
   },
   {
    "id": "bon-scott",
@@ -84,8 +72,31 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 2,
+   "upcoming": [
+    {
+     "id": "a83a340eae",
+     "title": "Graduación y Concierto de la Orquesta Escuela de Tango",
+     "start": "2026-12-11",
+     "date_text": "Viernes · a 22 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/graduacion-y-concierto-de-la-orquesta-escuela-de-tango",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "f57263fff7",
+     "title": "Concierto Homenaje a Cholo Montironi",
+     "start": "2026-12-12",
+     "date_text": "Sábado · a 23 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/concierto-homenaje-cholo-montironi",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    }
+   ]
   },
   {
    "id": "mercado-del-patio",
@@ -107,8 +118,20 @@
      "url": "https://www.santafe.gov.ar/noticias/noticia/259112/"
     }
    ],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 1,
+   "upcoming": [
+    {
+     "id": "fa4b8095ba",
+     "title": "Gastro Japo Sunset",
+     "start": "2026-12-12",
+     "date_text": "Sábado 12 de diciembre",
+     "time": "",
+     "url": "https://www.rosarioencartel.com.ar/gastro-japo-sunset/",
+     "source": "Rosario en Cartel",
+     "free": false,
+     "price_from": null
+    }
+   ]
   }
  ]
 }
