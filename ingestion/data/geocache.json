@@ -79,6 +79,10 @@
   -32.93324,
   -60.65049
  ],
+ "belgrano 1371": [
+  -32.91492,
+  -60.80077
+ ],
  "belgrano 950": [
   -32.85147,
   -60.78798
@@ -118,6 +122,7 @@
  ],
  "calle junin de republica dominicana a bahia blanca y calle nueva york de alemania a junin": null,
  "calle mendoza de peru a solis": null,
+ "calle pellegrini de mitre a espana": null,
  "calle recreativa orono nicasio y lopez estanislao": null,
  "campus green": null,
  "cantina del oeste": null,
@@ -346,6 +351,7 @@
   -60.69172
  ],
  "ente turistico rosario belgrano gral manuel 698": null,
+ "escuela municipal de artes plasticas manuel musto sanchez de bustamante teo 129": null,
  "espacio bravo": null,
  "espacio bravo catamarca 3624": [
   -32.93437,
@@ -364,6 +370,10 @@
  "estacion rosario 300 av c c estevez boero 640 sabado": [
   -32.94582,
   -60.62898
+ ],
+ "estacion rosario oeste parana 1308": [
+  -33.004,
+  -60.69034
  ],
  "estadio central cordoba": [
   -32.97077,
@@ -452,6 +462,7 @@
   -60.62965
  ],
  "la playa de la musica": null,
+ "la sala de las artes suipacha bis 98": null,
  "la segunda seguros arena": null,
  "la segunda seguros arena av cordoba 3475": [
   -32.91826,
@@ -617,6 +628,10 @@
  ],
  "plaza de la estacion rosario oeste 9 de julio y parana rosario": null,
  "plaza estacion rosario oeste": null,
+ "plaza pringles cordoba y paraguay": [
+  -32.94508,
+  -60.64435
+ ],
  "polideportivo colonia aldao": null,
  "puerta 6 puerta 6 rosario santa fe": [
   -32.92306,
@@ -625,6 +640,10 @@
  "puerto joven av belgrano 950 s2000 rosario santa fe": [
   -32.94148,
   -60.63381
+ ],
+ "puerto limon bar ituzaingo 373": [
+  -32.96264,
+  -60.63143
  ],
  "puerto norte design hotel": null,
  "puerto norte hotel": [
