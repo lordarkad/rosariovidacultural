@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:51:12+00:00",
+ "generated_at": "2026-12-12T02:06:10+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,7 +72,7 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 4,
+   "upcoming_count": 3,
    "upcoming": [
     {
      "id": "a69260136f",
@@ -82,17 +82,6 @@
      "time": "",
      "url": "https://www.rosarioencartel.com.ar/dia-nacional-del-tango/",
      "source": "Rosario en Cartel",
-     "free": true,
-     "price_from": null
-    },
-    {
-     "id": "a83a340eae",
-     "title": "Graduación y Concierto de la Orquesta Escuela de Tango",
-     "start": "2026-12-11",
-     "date_text": "Viernes · a 22 horas",
-     "time": "",
-     "url": "https://www.rosario.gob.ar/inicio/graduacion-y-concierto-de-la-orquesta-escuela-de-tango",
-     "source": "Agenda municipal",
      "free": true,
      "price_from": null
     },
