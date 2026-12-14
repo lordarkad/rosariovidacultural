@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:48:32+00:00",
+ "generated_at": "2026-12-14T00:23:17+00:00",
  "sources": {
   "Agenda municipal": {
    "ok": false,
@@ -7,7 +7,7 @@
   },
   "Rosario en Cartel": {
    "ok": true,
-   "count": 27,
+   "count": 20,
    "sin_fecha": 1
   },
   "Teatro La Comedia": {
@@ -16,9 +16,8 @@
    "sin_fecha": 0
   },
   "Teatro Broadway": {
-   "ok": true,
-   "count": 7,
-   "sin_fecha": 0
+   "ok": false,
+   "error": "HTTP Error 521: <none>"
   },
   "Showcase Rosario": {
    "ok": true,
@@ -27,17 +26,17 @@
   },
   "Cinemark Rosario": {
    "ok": true,
-   "count": 10,
+   "count": 9,
    "sin_fecha": 0
   },
   "Qué Hacemos": {
    "ok": true,
-   "count": 64,
+   "count": 63,
    "sin_fecha": 0
   },
   "Disfruta Rosario": {
    "ok": true,
-   "count": 13,
+   "count": 11,
    "sin_fecha": 0
   },
   "TurboEntrada": {
@@ -57,7 +56,7 @@
   },
   "Ticketle": {
    "ok": true,
-   "count": 28,
+   "count": 30,
    "sin_fecha": 0
   },
   "Alpogo": {
@@ -567,35 +566,6 @@
    ]
   },
   {
-   "id": "a189635cce",
-   "title": "Estreno de Yiya, el musical en La Comedia",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Municipal La Comedia",
-   "date_text": "Sábado · a 22:15 horas",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "ranged": true,
-   "dates": [],
-   "address": "MITRE GENERAL BARTOLOME 958",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/gestor-web%20%281%29.jpg.webp?itok=-buU2h7a",
-   "description": "¿Qué sucede cuando la realidad se convierte en espectáculo? ¿Cómo se construye el relato de un monstruo? ¿Cuánto hay de verdad y cuánto de ficción en aquello que nos cuentan?",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/estreno-de-yiya-el-musical-en-la-comedia"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
    "id": "42185e825e",
    "title": "Experiencia Monopatín – Ribera Sur – Monumento",
    "category": "deporte",
@@ -622,38 +592,6 @@
     }
    ],
    "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "5bc54f423a",
-   "title": "Expo Sabores en Rosario",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "gastronomia",
-   "venue": "",
-   "date_text": "12 dic, 13 dic",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://disfrutarosario.com/wp-content/uploads/2025/07/expo-sabores.avif",
-   "description": "Llega a Rosario una nueva edición de Expo Sabores. Serán dos días con stands, degustaciones y clases de cocina en vivo.",
-   "sources": [
-    {
-     "name": "Disfruta Rosario",
-     "url": "https://disfrutarosario.com/sabores-rosario/"
-    }
-   ],
-   "feed": "Disfruta Rosario",
    "coords": []
   },
   {
@@ -689,38 +627,6 @@
      -60.65707
     ]
    ]
-  },
-  {
-   "id": "a6869ccc7d",
-   "title": "Pokeferia: edición navideña",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "recreacion",
-   "venue": "",
-   "date_text": "12 dic, 13 dic",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "address": "",
-   "time": "12:00",
-   "price_from": null,
-   "free": true,
-   "image": "https://disfrutarosario.com/wp-content/uploads/2025/07/pokeferia-2.avif",
-   "description": "En la Pokeferia se podrá disfrutar del paseo de compras, actividades especiales, juegos y sorpresas. Entrada libre y gratuita.",
-   "sources": [
-    {
-     "name": "Disfruta Rosario",
-     "url": "https://disfrutarosario.com/pokeferia-en-rosario/"
-    }
-   ],
-   "feed": "Disfruta Rosario",
-   "coords": []
   },
   {
    "id": "604f0a2476",
@@ -825,38 +731,6 @@
    ]
   },
   {
-   "id": "14aea89374",
-   "title": "Yiya, el musical",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Municipal La Comedia",
-   "date_text": "Sábado 12 y domingo 13 de diciembre",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-12",
-    "2026-12-13"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/12/Yiya-la-comedia-2026-baja-222x187.jpg",
-   "description": "¿Qué sucede cuando la realidad se convierte en espectáculo? ¿Cómo se construye el relato de un monstruo? ¿Cuánto hay...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/yiya-el-musical-2/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": []
-  },
-  {
    "id": "96a14f1fd7",
    "title": "Calle Recreativa",
    "category": "deporte",
@@ -883,68 +757,6 @@
     }
    ],
    "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "992967d432",
-   "title": "Ciclismo: se corre la 66° Santa Fe - Rosario",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "",
-   "date_text": "Domingo · 08 horas",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-13"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Ciclismo%202_0.png.webp?itok=sqhR38Ng",
-   "description": "Este domingo 13 de diciembre se realiza la 66ª edición de la clásica prueba ciclística Santa Fe – Rosario, sobre un recorrido de 165 kilómetros, y que cerrará el calendario de la Copa Santa Fe 2026. Organizan la Federación Ciclista Santafesina y el Gobierno de Santa Fe, con apoyo de Lotería de Santa Fe.Participan las categorías Varones Élite (mayores federados), sub 23 (integrados dentro del mismo",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/index.php/ciclismo-se-corre-la-66deg-santa-fe-rosario"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "110fded9f3",
-   "title": "Cine El Cairo: cartelera La Gratis del Domingo",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "",
-   "date_text": "13 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-13"
-   ],
-   "address": "",
-   "time": "18:00",
-   "price_from": null,
-   "free": true,
-   "image": "https://disfrutarosario.com/wp-content/uploads/2020/02/Cine-El-Cairo-1024x683.jpg",
-   "description": "El Cine El Cairo publicó la cartelera de películas que integran el ciclo La Gratis del Domingo.",
-   "sources": [
-    {
-     "name": "Disfruta Rosario",
-     "url": "https://disfrutarosario.com/cine-el-cairo-cartelera-la-gratis/"
-    }
-   ],
-   "feed": "Disfruta Rosario",
    "coords": []
   },
   {
@@ -978,872 +790,6 @@
     [
      -32.93666,
      -60.64042
-    ]
-   ]
-  },
-  {
-   "id": "f64a8f9037",
-   "title": "Ciudades de cine: Cortometrajes en Cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Domingo · 20 horas",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-13"
-   ],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/cortos%20ciudades%20del%20cine-01.jpg.webp?itok=3OaqsYE3",
-   "description": "Selección de cortometrajes producidos entre los años ´20 y '30 (69'|G)",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/ciudades-de-cine-cortometrajes-en-cine-lumiere"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
-    ]
-   ]
-  },
-  {
-   "id": "4f6459c389",
-   "title": "Discontinuos y Neutra en Rosario",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "QUE SEA ROCK",
-   "date_text": "13 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-13"
-   ],
-   "address": "Sta Fe 1166",
-   "time": "20:00",
-   "price_from": 15000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-808994-rec.jpg",
-   "description": "Discontinuos y Neutra en Rosario en QUE SEA ROCK",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/discontinuos-y-neutra-en-rosario"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/discontinuos-y-neutra-en-rosario-68862"
-    }
-   ],
-   "coords": [
-    [
-     -32.94486,
-     -60.63884
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "b820045e57",
-   "title": "Duna: parte dos (2024)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "19:00 / 22:25",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6363.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "7aea9f60c9",
-   "title": "Ebenezer: los fantasmas de Navidad",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "17:00 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "de632997fe",
-   "title": "El despertar del Diablo: Evil Dead II (1987)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "22:35",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6409.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6409"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "da29af45da",
-   "title": "El gato con sombrero",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:05 / 16:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6275.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6275"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "ca9563940f",
-   "title": "El ángel guardián",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6405.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6405"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/el-angel-guardian/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "2123765f6e",
-   "title": "Godzilla Minus Zero / Minus Color",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "21:50 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013575.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "964d862b34",
-   "title": "Hechizo: Bienvenidos a Hexe",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic, 16 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "b490c38f93",
-   "title": "La nueva Focker",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic, 16 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "283430fe9c",
-   "title": "La psicópata",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6383.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6383"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/la-psicopata/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "36e77aab9c",
-   "title": "La última entrega",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:45 / 19:55",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6406.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6406"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "bb47fc11c8",
-   "title": "Los Juegos del Hambre: Amanecer",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "15:50 / 16:50 / 19:10 / 20:30 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "3067e20b5b",
-   "title": "Los Juegos del Hambre: amanecer en la cosecha",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic, 16 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:00 / 14:15 / 14:40 / 15:00 / 15:20 / 15:50 / …",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "9728f2612f",
-   "title": "Puedes verlo todo",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "21:55",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6326.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6326"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "ffeb20c7cd",
-   "title": "Realmente Amor (2003)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "19:20 / 19:40",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013557.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "bfcf66ee66",
-   "title": "Realmente amor ",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "19:50",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6412.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6412"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "6b62104abc",
-   "title": "Reestreno - Duna: Parte Dos (2024)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "13 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "ranged": false,
-   "dates": [
-    "2026-12-13"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "22:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00009837.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/duna-parte-dos-2024/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "9b9ed4d244",
-   "title": "Shaun, el cordero: el monstruo de Mossy Bottom",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:10 / 14:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6384.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6384"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "0a590fc6ed",
-   "title": "Spider-Man: un nuevo día (versión extendida)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "16:05 / 21:45 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6361.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6361"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "07e8d6d7bf",
-   "title": "Spider-man: un (nuevo) Nuevo Día",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "18:25 / 19:00 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "408358cf21",
-   "title": "Yo soy Rocky",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "13 dic, 14 dic, 15 dic",
-   "start": "2026-12-13",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:05 / 19:40 / 22:20 / 22:25",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
     ]
    ]
   },
@@ -2020,6 +966,231 @@
    ]
   },
   {
+   "id": "b820045e57",
+   "title": "Duna: parte dos (2024)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "ranged": false,
+   "dates": [
+    "2026-12-14"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "22:25",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6363.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "7aea9f60c9",
+   "title": "Ebenezer: los fantasmas de Navidad",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "17:00 / 22:15",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "de632997fe",
+   "title": "El despertar del Diablo: Evil Dead II (1987)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "22:35",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6409.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6409"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "da29af45da",
+   "title": "El gato con sombrero",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "ranged": false,
+   "dates": [
+    "2026-12-14"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:05 / 16:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6275.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6275"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "ca9563940f",
+   "title": "El ángel guardián",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6405.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6405"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/el-angel-guardian/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "c8659eaa22",
+   "title": "Feria Navideña",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "cultura",
+   "venue": "Plaza Pringles",
+   "date_text": "Del 14 al 23 de diciembre",
+   "start": "2026-12-14",
+   "end": "2026-12-23",
+   "ranged": true,
+   "dates": [],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/12/feria-navidad-plaza-pringles-2025-222x187.jpg",
+   "description": "Propuesta que reunirá a más de 120 expositores con una amplia variedad de productos de elaboración artesanal. Durante estos...",
+   "sources": [
+    {
+     "name": "Rosario en Cartel",
+     "url": "https://www.rosarioencartel.com.ar/feria-navidena-2026/"
+    }
+   ],
+   "feed": "Rosario en Cartel",
+   "coords": [
+    [
+     -32.94508,
+     -60.64435
+    ]
+   ]
+  },
+  {
    "id": "141854ff77",
    "title": "Feria navideña de artesanos en Plaza Pringles",
    "category": "otros",
@@ -2050,6 +1221,89 @@
     [
      -32.94508,
      -60.64435
+    ]
+   ]
+  },
+  {
+   "id": "2123765f6e",
+   "title": "Godzilla Minus Zero / Minus Color",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "21:50 / 22:15",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013575.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "964d862b34",
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "14 dic, 15 dic, 16 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
     ]
    ]
   },
@@ -2088,6 +1342,319 @@
    ]
   },
   {
+   "id": "b490c38f93",
+   "title": "La nueva Focker",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "14 dic, 15 dic, 16 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "283430fe9c",
+   "title": "La psicópata",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6383.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6383"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/la-psicopata/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "36e77aab9c",
+   "title": "La última entrega",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:45 / 19:55",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6406.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6406"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "bb47fc11c8",
+   "title": "Los Juegos del Hambre: Amanecer",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "15:50 / 16:50 / 19:10 / 20:30 / 22:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "3067e20b5b",
+   "title": "Los Juegos del Hambre: amanecer en la cosecha",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic, 16 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:15 / 14:40 / 15:00 / 15:20 / 15:50 / 17:30 / …",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "9728f2612f",
+   "title": "Puedes verlo todo",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "ranged": false,
+   "dates": [
+    "2026-12-14"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "21:55",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6326.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6326"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "ffeb20c7cd",
+   "title": "Realmente Amor (2003)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "19:20 / 19:40",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013557.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "bfcf66ee66",
+   "title": "Realmente amor ",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "19:50",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6412.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6412"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
    "id": "8ab25fa639",
    "title": "Reestreno - Duna (2021)",
    "category": "cine",
@@ -2113,6 +1680,117 @@
     {
      "name": "Cinemark Rosario",
      "url": "https://www.cinemark.com.ar/pelicula/duna-2021/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "9b9ed4d244",
+   "title": "Shaun, el cordero: el monstruo de Mossy Bottom",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:00",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6384.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6384"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "0a590fc6ed",
+   "title": "Spider-Man: un nuevo día (versión extendida)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "16:05 / 21:45 / 22:15",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6361.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6361"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "07e8d6d7bf",
+   "title": "Spider-man: un (nuevo) Nuevo Día",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "18:25 / 19:00 / 22:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
     }
    ],
    "feed": "Cinemark Rosario",
@@ -2185,6 +1863,43 @@
     [
      -32.98344,
      -60.67596
+    ]
+   ]
+  },
+  {
+   "id": "408358cf21",
+   "title": "Yo soy Rocky",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "14 dic, 15 dic",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:05 / 19:40 / 22:20 / 22:25",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
     ]
    ]
   },
@@ -2589,6 +2304,37 @@
      -60.65702
     ]
    ]
+  },
+  {
+   "id": "f0ff3e5b0b",
+   "title": "Reventón en el Mercado del Patio",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "gastronomia",
+   "venue": "",
+   "date_text": "16 dic",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "address": "",
+   "time": "16:00",
+   "price_from": null,
+   "free": true,
+   "image": "https://disfrutarosario.com/wp-content/uploads/2019/02/unnamed-4.jpg",
+   "description": "Una tarde con ofertas, precios especiales y emprendedores locales.",
+   "sources": [
+    {
+     "name": "Disfruta Rosario",
+     "url": "https://disfrutarosario.com/feria-gastronomica-en-el-mercado-del-patio/"
+    }
+   ],
+   "feed": "Disfruta Rosario",
+   "coords": []
   },
   {
    "id": "bc1a39d852",
@@ -6903,12 +6649,11 @@
    "title": "Luis Fonsi",
    "category": "musica",
    "categories": [
-    "eventos",
     "musica"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
-   "date_text": "19 abr",
+   "date_text": "Lunes 19 de abril",
    "start": "2027-04-19",
    "end": "2027-04-19",
    "ranged": false,
@@ -6916,19 +6661,19 @@
     "2027-04-19"
    ],
    "address": "",
-   "time": "21:00",
-   "price_from": 70000,
+   "time": "",
+   "price_from": null,
    "free": false,
    "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/09/luis-fonsi-2024-edit-222x187.jpg",
    "description": "El artista puertorriqueño creador del hit mundial del momento “Despacito” y una de las voces de Latinoamérica más importantes...",
    "sources": [
     {
-     "name": "Teatro Broadway",
-     "url": "https://teatrobroadwayrosario.com/cartelera/874/luis-fonsi"
-    },
-    {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/luis-fonsi-2026/"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/luis-fonsi-rosario-tickets-19-04-2027/event/842638"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -6984,7 +6729,8 @@
    "title": "RATA BLANCA",
    "category": "eventos",
    "categories": [
-    "eventos"
+    "eventos",
+    "musica"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
@@ -6999,12 +6745,16 @@
    "time": "21:00",
    "price_from": 50000,
    "free": false,
-   "image": "",
+   "image": "https://cdn.ticketle.net/images/artists/rata-blanca_14cdc7d58d72.jpg?class=hr1920",
    "description": "",
    "sources": [
     {
      "name": "Teatro Broadway",
      "url": "https://teatrobroadwayrosario.com/cartelera/879/rata-blanca"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/rata-blanca-rosario-tickets-30-04-2027/event/842618"
     }
    ],
    "feed": "Teatro Broadway",
