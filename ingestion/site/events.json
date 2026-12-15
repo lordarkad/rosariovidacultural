@@ -1,14 +1,15 @@
 {
- "generated_at": "2026-12-14T00:23:17+00:00",
+ "generated_at": "2026-12-15T05:56:54+00:00",
  "sources": {
   "Agenda municipal": {
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "count": 63,
+   "sin_fecha": 0
   },
   "Rosario en Cartel": {
    "ok": true,
-   "count": 20,
-   "sin_fecha": 1
+   "count": 19,
+   "sin_fecha": 0
   },
   "Teatro La Comedia": {
    "ok": true,
@@ -16,27 +17,28 @@
    "sin_fecha": 0
   },
   "Teatro Broadway": {
-   "ok": false,
-   "error": "HTTP Error 521: <none>"
+   "ok": true,
+   "count": 7,
+   "sin_fecha": 0
   },
   "Showcase Rosario": {
    "ok": true,
-   "count": 18,
+   "count": 14,
    "sin_fecha": 0
   },
   "Cinemark Rosario": {
    "ok": true,
-   "count": 9,
+   "count": 8,
    "sin_fecha": 0
   },
   "Qué Hacemos": {
    "ok": true,
-   "count": 63,
+   "count": 72,
    "sin_fecha": 0
   },
   "Disfruta Rosario": {
    "ok": true,
-   "count": 11,
+   "count": 13,
    "sin_fecha": 0
   },
   "TurboEntrada": {
@@ -55,9 +57,8 @@
    "sin_fecha": 0
   },
   "Ticketle": {
-   "ok": true,
-   "count": 30,
-   "sin_fecha": 0
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   "Alpogo": {
    "ok": false,
@@ -69,7 +70,7 @@
   },
   "Rosario Noticias": {
    "ok": true,
-   "count": 1
+   "count": 0
   }
  },
  "events": [
@@ -82,8 +83,8 @@
    ],
    "plan": "cultura",
    "venue": "Biblioteca Argentina Dr. Juan Álvarez",
-   "date_text": "Del 14 de diciembre al 5 de febrero · Lunes a Viernes · De 08 a 19 horas",
-   "start": "2026-12-11",
+   "date_text": "Del 15 de diciembre al 5 de febrero · Lunes a Viernes · De 08 a 19 horas",
+   "start": "2026-12-14",
    "end": "2027-02-05",
    "ranged": true,
    "dates": [],
@@ -91,7 +92,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=A--OleRH",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Balcarce-681.-Muestra-de-fotograf%C3%ADas-in%C3%A9ditas-tomadas-a-Fito-P%C3%A1ez-en-su-casa-de-Rosario.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=r1aK6Lvc",
    "description": "En el hall de la planta baja de la Biblioteca Argentina Dr. Juan Álvarez se encuentra exhibida la muestra “Balcarce 681” para vivir la experiencia de recorrer la historia de una serie de fotografías inéditas tomadas al músico Rodolfo (Fito) Páez por el fotógrafo Alejandro Lamas y publicadas en el n.° 10 de la revista “Risario” en marzo de 1983. Las fotos fueron captadas en su casa, ubicada en esa ",
    "sources": [
     {
@@ -116,8 +117,8 @@
    ],
    "plan": "cultura",
    "venue": "Museo de la Memoria",
-   "date_text": "Del 11 de diciembre al 31 de enero · Todos los días",
-   "start": "2026-12-11",
+   "date_text": "Del 15 de diciembre al 31 de enero · Todos los días",
+   "start": "2026-12-14",
    "end": "2027-01-31",
    "ranged": true,
    "dates": [],
@@ -125,7 +126,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=hwmF0cI3",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-03/50%2024%20veinticuatros.png.webp?itok=MlhFYMf7",
    "description": "En la sala de muestras transitorias Juan Emilio Basso Feresin del Museo de la Memoria, se inaugura 50 veinticuatros, con curaduría de Leticia Rigat y asesoría historiográfica de Gabriela Águila y Pablo Suárez. Organizada en tres tiempos —dictadura, primeros años de democracia y nuevo siglo—, la exposición propone un recorrido multisensorial por las transformaciones del 24 de marzo en el imaginario",
    "sources": [
     {
@@ -142,658 +143,6 @@
    ]
   },
   {
-   "id": "a8a1aa0c96",
-   "title": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Museo de Arte Contemporáneo Rosario (MACRO)",
-   "date_text": "Del 12 al 14 de diciembre · Miércoles a Sábado · De 13 a 19 horas",
-   "start": "2026-12-11",
-   "end": "2027-04-02",
-   "ranged": true,
-   "dates": [],
-   "address": "LOPEZ ESTANISLAO 2250",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=7Cs75Lij",
-   "description": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93018,
-     -60.65064
-    ]
-   ]
-  },
-  {
-   "id": "8a3860f814",
-   "title": "Bienestar y actividad física en el sudoeste",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Centro de Salud \"Santa Teresita\"",
-   "date_text": "Del 16 al 30 de diciembre · Miércoles y Viernes · De 09 a 10 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-30",
-   "ranged": true,
-   "dates": [],
-   "address": "FRANCIA 4435",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-08%20at%2009.54.57.jpeg.webp?itok=sP5BHNdk",
-   "description": "Desde el distrito sudoeste te proponemos un espacio grupal de bienestar, pensado para dedicarse un momento a uno mismo y promover el encuentro en comunidad.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/index.php/bienestar-y-actividad-fisica-en-el-sudoeste"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.98315,
-     -60.67555
-    ]
-   ]
-  },
-  {
-   "id": "ad4403737b",
-   "title": "Básquet: se definen los campeones en el Invencible Rosario",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Sábado",
-   "date_text": "Viernes · 20 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-14",
-   "ranged": true,
-   "dates": [],
-   "address": "Domingo",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Basquet%20invencible.jpg.webp?itok=u0qNVOsP",
-   "description": "Del miércoles 2 al lunes 14 de diciembre, en el Estadio Invencible Rosario (Av. Dante Alighieri 2757) se desarrollan las finales de la Superliga, Primera A, B, C, D y Femenino de la Asociación Rosarina de Básquetbol. La final del Femenino será a partido único, mientras que las otras categorías se definirán al mejor de tres juegos.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/index.php/basquet-se-definen-los-campeones-en-el-invencible-rosario"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "c78a31fc23",
-   "title": "Circuitos Culturales +65: visitas especiales",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "",
-   "date_text": "Del 12 al 22 de diciembre · Todos los días · De 10 a 17:30 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-22",
-   "ranged": true,
-   "dates": [],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=g-zLA5CV",
-   "description": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "e4d6298d09",
-   "title": "Emergentes 2026 en el CEC",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Centro de Expresiones Contemporáneas (CEC)",
-   "date_text": "Del 12 de diciembre al 28 de febrero · Domingo, Viernes y Sábado · De 16 a 20 horas",
-   "start": "2026-12-11",
-   "end": "2027-02-28",
-   "ranged": true,
-   "dates": [],
-   "address": "PASEO DE LAS ARTES 310",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=c1RuYcfA",
-   "description": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.94202,
-     -60.63325
-    ]
-   ]
-  },
-  {
-   "id": "576e5943f7",
-   "title": "Experiencia Monopatín – COSTA NUEVA",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Ente Turístico Rosario (ETuR)",
-   "date_text": "Viernes · 18 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-18",
-   "ranged": true,
-   "dates": [],
-   "address": "BELGRANO GRAL. MANUEL 698",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Experiencia%20Monopat%C3%ADn%20-%20Costa%20Nueva_0.jpeg.webp?itok=Faz17xyn",
-   "description": "Desde el Ente Turístico Rosario ofrecemos esta experiencia sustentable recorriendo en monopatines eléctricos la Costa Nueva donde se visitan los lugares más icónicos de dicha zona directamente emparentadas con los orígenes de Rosario.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/experiencia-monopatin-costa-nueva-4"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "ec8aed4991",
-   "title": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Museo de Arte Contemporáneo Rosario (MACRO)",
-   "date_text": "Del 12 al 14 de diciembre · Miércoles a Sábado · De 13 a 19 horas",
-   "start": "2026-12-11",
-   "end": "2027-01-31",
-   "ranged": true,
-   "dates": [],
-   "address": "LOPEZ ESTANISLAO 2250",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=_-A4RZmp",
-   "description": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93018,
-     -60.65064
-    ]
-   ]
-  },
-  {
-   "id": "b2b384714c",
-   "title": "Hystér?sis. Anatomía del roce",
-   "category": "muestras",
-   "categories": [
-    "muestras",
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Burana bART (Callao 1028)",
-   "date_text": "Del 12 al 22 de diciembre · Lunes a Sábado · 20 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-22",
-   "ranged": true,
-   "dates": [],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=cygORXxL",
-   "description": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "9b651aadd2",
-   "title": "Muestra Huellas de lo humano",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Biblioteca Pública Municipal José Manuel Estrada",
-   "date_text": "Del 12 al 14 de diciembre · Todos los días · De 08 a 19 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-14",
-   "ranged": true,
-   "dates": [],
-   "address": "BAYO SERVANDO 799",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Huellas%20%20gestor.png.webp?itok=ZebleBIX",
-   "description": "Muestra de Yana Borgia, serie de fotografías realizadas en la provincia de Santa Fe a partir de recorridos de exploración urbana (urbex), extendidos también al ámbito rural, en busca de vestigios, espacios olvidados y rastros de la presencia humana y del paso del tiempo. Esta búsqueda propone una suerte de \"arqueología fotográfica\": descubrir, registrar e interpretar visualmente aquello que perman",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/muestra-huellas-de-lo-humano"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93806,
-     -60.68438
-    ]
-   ]
-  },
-  {
-   "id": "9ff4eaf49d",
-   "title": "Muestra colectiva \"Arte en trama\"",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
-   "date_text": "Del 14 al 29 de diciembre · Lunes a Viernes · De 08 a 18 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-29",
-   "ranged": true,
-   "dates": [],
-   "address": "WHEELWRIGHT GUILLERMO 1486",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=GPFLtD-r",
-   "description": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93655,
-     -60.64136
-    ]
-   ]
-  },
-  {
-   "id": "01cae4d610",
-   "title": "Muestra/talleres Colegas",
-   "category": "muestras",
-   "categories": [
-    "muestras",
-    "otros"
-   ],
-   "plan": "recreacion",
-   "venue": "Centro Cultural Parque de España / AECI",
-   "date_text": "Del 18 al 19 de diciembre · Viernes · 19 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-18",
-   "ranged": true,
-   "dates": [],
-   "address": "SARMIENTO DOMINGO FAUSTIN 101",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=EBvuF1BI",
-   "description": "El viernes 30 de octubre, de 19 a 24 hs, en el marco de la Noche de Museos Abiertos, se inaugura en el Centro Cultural Parque de España la muestra Colegas. Prácticas colectivas de tejido expandido, curada por Analía Solomonoff.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/muestratalleres-colegas"
-    },
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/index.php/muestratalleres-colegas"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "a2a530692a",
-   "title": "Veladas de juegos de mesa en diciembre",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "recreacion",
-   "venue": "La Isla de los Inventos",
-   "date_text": "Del 11 al 31 de diciembre · Viernes · De 20:30 a 23:30 horas",
-   "start": "2026-12-11",
-   "end": "2026-12-25",
-   "ranged": true,
-   "dates": [],
-   "address": "WHEELWRIGHT GUILLERMO 1402",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-juegos.jpg.webp?itok=z9WSs21P",
-   "description": "La Isla te espera con un gran menú de los juegos que se te ocurran y muchos más!",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/veladas-de-juegos-de-mesa-en-diciembre"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93666,
-     -60.64042
-    ]
-   ]
-  },
-  {
-   "id": "a00cabf2e1",
-   "title": "Verano en La Isla de los Inventos",
-   "category": "cine",
-   "categories": [
-    "cine",
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "La Isla de los Inventos",
-   "date_text": "Del 11 de diciembre al 28 de febrero · Domingo, Viernes y Sábado",
-   "start": "2026-12-11",
-   "end": "2027-02-28",
-   "ranged": true,
-   "dates": [],
-   "address": "WHEELWRIGHT GUILLERMO 1402",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano.jpg.webp?itok=iUnmmNm0",
-   "description": "Durante este verano, los vagones, las vías y la Calle de la Celebración se encienden con propuestas especiales al final de cada jornada.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93666,
-     -60.64042
-    ]
-   ]
-  },
-  {
-   "id": "42185e825e",
-   "title": "Experiencia Monopatín – Ribera Sur – Monumento",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Ente Turístico Rosario (ETuR)",
-   "date_text": "Sábado · 18 horas",
-   "start": "2026-12-12",
-   "end": "2026-12-27",
-   "ranged": true,
-   "dates": [],
-   "address": "BELGRANO GRAL. MANUEL 698",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Experiencia%20Monopat%C3%ADn%20%E2%80%93%20Ribera%20Sur%20%E2%80%93%20Monumento.jpeg.webp?itok=S3hHPTRQ",
-   "description": "Desde el Ente Turístico Rosario ofrecemos esta experiencia sustentable recorriendo en monopatines eléctricos la Ribera Céntrica donde se visitan los lugares más icónicos de dicha zona directamente emparentadas con los orígenes de Rosario.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/index.php/experiencia-monopatin-ribera-sur-monumento-33"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "3603471b8c",
-   "title": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "cultura",
-   "venue": "Museo de la Ciudad Wladimir Mikielievich",
-   "date_text": "Del 12 de diciembre al 4 de abril · Domingo y Sábado · De 10 a 18 horas",
-   "start": "2026-12-12",
-   "end": "2027-04-04",
-   "ranged": true,
-   "dates": [],
-   "address": "OROÑO NICASIO 2361",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=0YCyIyNB",
-   "description": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en ",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.96219,
-     -60.65707
-    ]
-   ]
-  },
-  {
-   "id": "604f0a2476",
-   "title": "Un secreto mágico. La leyenda del hada de los dientes en Cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Sábado · 18 horas",
-   "start": "2026-12-12",
-   "end": "2026-12-26",
-   "ranged": true,
-   "dates": [],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/un%20secreto%20m%C3%A1gico-01.jpg.webp?itok=rHWRFxP4",
-   "description": "Un joven hada de los dientes sueña con descubrir qué hay más allá de su estricta y aislada civilización. Su mundo cambia para siempre cuando conoce a Rupee y a Gemma.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/un-secreto-magico.-la-leyenda-del-hada-de-los-dientes-en-cine-lumiere"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
-    ]
-   ]
-  },
-  {
-   "id": "af1572275f",
-   "title": "Vamos las Bandas! en diciembre",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "La Isla de los Inventos",
-   "date_text": "Del 12 al 31 de diciembre · Sábado · De 20 a 23:30 horas",
-   "start": "2026-12-12",
-   "end": "2026-12-26",
-   "ranged": true,
-   "dates": [],
-   "address": "WHEELWRIGHT GUILLERMO 1402",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
-   "description": "Toca la generación que nació con la Isla + teloneros destacados.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93666,
-     -60.64042
-    ]
-   ]
-  },
-  {
-   "id": "e92a1ac5ce",
-   "title": "Visitas a la muestra RosariGarcía",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Galpón 11",
-   "date_text": "Del 12 de diciembre al 31 de enero · Domingo y Sábado · De 20 a 23 horas",
-   "start": "2026-12-12",
-   "end": "2027-01-31",
-   "ranged": true,
-   "dates": [],
-   "address": "ESTEVEZ BOERO GUILLERMO 980",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=Mzo_tSdc",
-   "description": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario. La misma podrá visitarse los fines de semana y feriados. La propuesta incluye también activaciones especiales, charlas, shows en vivo y djsets junto al río.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.94252,
-     -60.63241
-    ]
-   ]
-  },
-  {
-   "id": "96a14f1fd7",
-   "title": "Calle Recreativa",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Calle Recreativa",
-   "date_text": "Del 13 al 27 de diciembre · Domingo · De 08:30 a 12:30 horas",
-   "start": "2026-12-13",
-   "end": "2026-12-27",
-   "ranged": true,
-   "dates": [],
-   "address": "OROÑO NICASIO Y LOPEZ ESTANISLAO",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/calle_recretaiva.jpg.webp?itok=uS8FsFGk",
-   "description": "Calle Recreativa es una alternativa masiva de convivencia, encuentro, esparcimiento, vida saludable, actividad física y movilidad activa para toda la ciudadanía. Brinda un espacio público ordenado, aprovechado por todas las edades.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/calle-recreativa-1"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "a64e239913",
-   "title": "Cine sobre las vías en diciembre",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "La Isla de los Inventos",
-   "date_text": "Del 13 al 31 de diciembre · Domingo · De 20:30 a 23:30 horas",
-   "start": "2026-12-13",
-   "end": "2026-12-27",
-   "ranged": true,
-   "dates": [],
-   "address": "WHEELWRIGHT GUILLERMO 1402",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-cine.jpg.webp?itok=yJmwzOYC",
-   "description": "La Random, el ciclo de cine sorpresa de El Cairo Cine Público, se traslada a las vías de la vieja estación.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-diciembre"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.93666,
-     -60.64042
-    ]
-   ]
-  },
-  {
    "id": "62d5d83d69",
    "title": "Animadores Juveniles en el Distrito Sudoeste",
    "category": "deporte",
@@ -802,7 +151,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro Municipal de Distrito Sudoeste \"Emilia Bertolé\"",
-   "date_text": "Del 14 al 30 de diciembre · Lunes y Miércoles · De 18 a 19 horas",
+   "date_text": "Del 16 al 30 de diciembre · Lunes y Miércoles · De 18 a 19 horas",
    "start": "2026-12-14",
    "end": "2026-12-30",
    "ranged": true,
@@ -811,7 +160,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/PHOTO-2024-10-15-15-46-46.jpg.webp?itok=52xHp8pu",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/PHOTO-2024-10-15-15-46-46.jpg.webp?itok=k7KAO1sv",
    "description": "Si te interesa participar, aprender y ser parte de propuestas para jóvenes, la actividad que buscás está en el Distrito Sudoeste.",
    "sources": [
     {
@@ -836,7 +185,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro de Salud \"Vecinal San Martín A\"",
-   "date_text": "Del 14 al 28 de diciembre · Lunes · De 08 a 09 horas",
+   "date_text": "Del 21 al 28 de diciembre · Lunes · De 08 a 09 horas",
    "start": "2026-12-14",
    "end": "2026-12-28",
    "ranged": true,
@@ -870,7 +219,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro Municipal de Distrito Sudoeste \"Emilia Bertolé\"",
-   "date_text": "Del 14 al 28 de diciembre · Lunes · De 10 a 11 horas",
+   "date_text": "Del 21 al 28 de diciembre · Lunes · De 10 a 11 horas",
    "start": "2026-12-14",
    "end": "2026-12-28",
    "ranged": true,
@@ -879,7 +228,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-07%20at%2012.30.54%20%281%29.jpeg.webp?itok=N34WZSPM",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-07%20at%2012.30.54%20%281%29.jpeg.webp?itok=Vp-8uUbK",
    "description": "Si querés mantenerte activo y compartir un momento al aire libre, desde el distrito sudoeste te invitamos a participar de una propuesta pensada para vos.",
    "sources": [
     {
@@ -904,7 +253,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro Municipal de Distrito Sudoeste \"Emilia Bertolé\"",
-   "date_text": "Del 14 al 28 de diciembre · Lunes · De 09 a 10 horas",
+   "date_text": "Del 21 al 28 de diciembre · Lunes · De 09 a 10 horas",
    "start": "2026-12-14",
    "end": "2026-12-28",
    "ranged": true,
@@ -930,231 +279,33 @@
    ]
   },
   {
-   "id": "e9b73f6543",
-   "title": "Duna (2021)",
-   "category": "cine",
+   "id": "c78a31fc23",
+   "title": "Circuitos Culturales +65: visitas especiales",
+   "category": "muestras",
    "categories": [
-    "cine"
+    "muestras"
    ],
    "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic",
+   "venue": "",
+   "date_text": "Del 15 al 22 de diciembre · Todos los días · De 10 a 17:30 horas",
    "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "19:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6362.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6362"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "b820045e57",
-   "title": "Duna: parte dos (2024)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "22:25",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6363.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6363"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "7aea9f60c9",
-   "title": "Ebenezer: los fantasmas de Navidad",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "17:00 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "de632997fe",
-   "title": "El despertar del Diablo: Evil Dead II (1987)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "22:35",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6409.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6409"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "da29af45da",
-   "title": "El gato con sombrero",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:05 / 16:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6275.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6275"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "ca9563940f",
-   "title": "El ángel guardián",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
+   "end": "2026-12-22",
+   "ranged": true,
+   "dates": [],
    "address": "",
    "time": "",
    "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6405.jpg",
-   "description": "",
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/circuito_cultural_65.jpg.webp?itok=InrDegFx",
+   "description": "Se encuentra abierta la preinscripción a las Visitas Especiales, en el marco de los Circuitos Culturales +65. Las mismas constan de 4 ejes y las personas interesadas se podrán inscribir al que más les interesen.",
    "sources": [
     {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6405"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/el-angel-guardian/compra-entradas/entradas"
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/circuitos-culturales-65-visitas-especiales"
     }
    ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
+   "feed": "Agenda municipal",
+   "coords": []
   },
   {
    "id": "c8659eaa22",
@@ -1199,7 +350,7 @@
    ],
    "plan": "cultura",
    "venue": "Plaza Pringles",
-   "date_text": "Del 14 al 23 de diciembre · Todos los días · De 10 a 19 horas",
+   "date_text": "Del 15 al 23 de diciembre · Todos los días · De 10 a 19 horas",
    "start": "2026-12-14",
    "end": "2026-12-23",
    "ranged": true,
@@ -1225,89 +376,6 @@
    ]
   },
   {
-   "id": "2123765f6e",
-   "title": "Godzilla Minus Zero / Minus Color",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "21:50 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013575.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "964d862b34",
-   "title": "Hechizo: Bienvenidos a Hexe",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "14 dic, 15 dic, 16 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
    "id": "eec8ffb502",
    "title": "Hockey para niños y preadolescentes en el Distrito Sudoeste",
    "category": "deporte",
@@ -1316,7 +384,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro Municipal de Distrito Sudoeste \"Emilia Bertolé\"",
-   "date_text": "Del 14 al 30 de diciembre · Lunes y Miércoles · De 15 a 16 horas",
+   "date_text": "Del 16 al 30 de diciembre · Lunes y Miércoles · De 15 a 16 horas",
    "start": "2026-12-14",
    "end": "2026-12-30",
    "ranged": true,
@@ -1325,7 +393,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/hockeysudo.jpg.webp?itok=PBoI3gnH",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/hockeysudo.jpg.webp?itok=2LpbxXA0",
    "description": "Si te interesa el deporte y querés sumarte a una actividad grupal, en el Distrito Sudoeste tenemos una actividad para vos.",
    "sources": [
     {
@@ -1342,495 +410,102 @@
    ]
   },
   {
-   "id": "b490c38f93",
-   "title": "La nueva Focker",
-   "category": "cine",
+   "id": "b2b384714c",
+   "title": "Hystér?sis. Anatomía del roce",
+   "category": "muestras",
    "categories": [
-    "cine"
+    "muestras",
+    "musica"
    ],
    "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "14 dic, 15 dic, 16 dic",
+   "venue": "Burana bART (Callao 1028)",
+   "date_text": "Del 15 al 22 de diciembre · Lunes a Sábado · 20 horas",
    "start": "2026-12-14",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
+   "end": "2026-12-22",
+   "ranged": true,
+   "dates": [],
    "address": "",
    "time": "",
    "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "283430fe9c",
-   "title": "La psicópata",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6383.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6383"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/la-psicopata/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "36e77aab9c",
-   "title": "La última entrega",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:45 / 19:55",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6406.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6406"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "bb47fc11c8",
-   "title": "Los Juegos del Hambre: Amanecer",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "15:50 / 16:50 / 19:10 / 20:30 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013363.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "3067e20b5b",
-   "title": "Los Juegos del Hambre: amanecer en la cosecha",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic, 16 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:15 / 14:40 / 15:00 / 15:20 / 15:50 / 17:30 / …",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "9728f2612f",
-   "title": "Puedes verlo todo",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "21:55",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6326.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6326"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "ffeb20c7cd",
-   "title": "Realmente Amor (2003)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "19:20 / 19:40",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013557.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "bfcf66ee66",
-   "title": "Realmente amor ",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "19:50",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6412.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6412"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "8ab25fa639",
-   "title": "Reestreno - Duna (2021)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "14 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "22:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013517.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/duna-2021/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "9b9ed4d244",
-   "title": "Shaun, el cordero: el monstruo de Mossy Bottom",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6384.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6384"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "0a590fc6ed",
-   "title": "Spider-Man: un nuevo día (versión extendida)",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "16:05 / 21:45 / 22:15",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6361.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6361"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "07e8d6d7bf",
-   "title": "Spider-man: un (nuevo) Nuevo Día",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "18:25 / 19:00 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013504.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "585458e535",
-   "title": "Taller de actuación Cuerpos Crudos en Sala Tandava",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Sala Tandava",
-   "date_text": "Del 14 al 14 de diciembre · Lunes · De 18:30 a 20:30 horas",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "ranged": false,
-   "dates": [
-    "2026-12-14"
-   ],
-   "address": "NUEVE DE JULIO 754",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/Cuerpos%20Crudos.png.webp?itok=WbdTT9Go",
-   "description": "Desde el lunes 2 de marzo hasta el lunes 14 de diciembre, (todos los lunes de 18:30 a 20:30 hs), se llevará adelante el taller de actuación Cuerpos Crudos ( anual adultos 2025), coordinado por María Eugenia Ledesma y Gustavo Maffei, en Sala Tandava.",
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/anatom%C3%ADa_roce_rosario.jpg.webp?itok=cygORXxL",
+   "description": "Del 22 de octubre al 22 de diciembre, a partir de las 20 h en Burana bART (Callao 1028) se presenta Hystér?sis. Anatomía del roce, exposición del artista Joan Manuel Medina. A través de un proceso manual de experimentación cromática, compone trece obras pictóricas sobre sustratos impresos en offset y lona vinílica recicladas del descarte de la industria gráfica.",
    "sources": [
     {
      "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/taller-de-actuacion-cuerpos-crudos-en-sala-tandava"
+     "url": "https://www.rosario.gob.ar/inicio/hysteresis.-anatomia-del-roce"
     }
    ],
    "feed": "Agenda municipal",
    "coords": []
+  },
+  {
+   "id": "9ff4eaf49d",
+   "title": "Muestra colectiva \"Arte en trama\"",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+   "date_text": "Del 15 al 29 de diciembre · Lunes a Viernes · De 08 a 18 horas",
+   "start": "2026-12-14",
+   "end": "2026-12-29",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1486",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/arte_en_trama_900x600%20web.jpg.webp?itok=75RIOhZV",
+   "description": "El Distrito Centro Antonio Berni invita a recorrer \"Arte en trama\", una muestra colectiva que reúne obras y objetos realizados por estudiantes de la Cátedra de Pintura II de la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario (UNR), a cargo de la profesora Andrea Zuliani Belluschi.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/muestra-colectiva-arte-en-trama"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93655,
+     -60.64136
+    ]
+   ]
+  },
+  {
+   "id": "75b4801f1b",
+   "title": "Muestra fotográfica \"¿Será que tu me conoces?\"",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Centro Municipal de Distrito Centro \"Antonio Berni\"",
+   "date_text": "Del 15 de diciembre al 29 de enero · Lunes a Viernes · De 08 a 18 horas",
+   "start": "2026-12-14",
+   "end": "2027-01-29",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1486",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/WhatsApp%20Image%202026-11-27%20at%2011.41.58%20WEB.jpeg.webp?itok=CqdmjiTk",
+   "description": "El Centro Municipal de Distrito Centro Antonio Berni invita a recorrer la muestra fotográfica \" ¿Será que tú me conoces?\", realizada por el colectivo Miradas Cotidianas, con curaduría de Martín Toyé.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/muestra-fotografica-sera-que-tu-me-conoces"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93655,
+     -60.64136
+    ]
+   ]
   },
   {
    "id": "256e170093",
@@ -1841,7 +516,7 @@
    ],
    "plan": "recreacion",
    "venue": "Centro Municipal de Distrito Sudoeste \"Emilia Bertolé\"",
-   "date_text": "Del 14 al 28 de diciembre · Lunes y Miércoles · De 17 a 18 horas",
+   "date_text": "Del 16 al 28 de diciembre · Lunes y Miércoles · De 17 a 18 horas",
    "start": "2026-12-14",
    "end": "2026-12-28",
    "ranged": true,
@@ -1850,7 +525,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/volei1.jpg.webp?itok=_X618aCL",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/volei1.jpg.webp?itok=thWYGA8_",
    "description": "Si te interesa el deporte y querés sumarte a una actividad en equipo, en el distrito sudoeste tenemos lo que estás buscando.",
    "sources": [
     {
@@ -1867,39 +542,36 @@
    ]
   },
   {
-   "id": "408358cf21",
-   "title": "Yo soy Rocky",
-   "category": "cine",
+   "id": "a8a1aa0c96",
+   "title": "79 Salón Nacional de Rosario. 30 obras, 30 artistas, 30 modos",
+   "category": "muestras",
    "categories": [
-    "cine"
+    "muestras"
    ],
    "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "14 dic, 15 dic",
-   "start": "2026-12-14",
-   "end": "2026-12-15",
-   "ranged": false,
-   "dates": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:05 / 19:40 / 22:20 / 22:25",
+   "venue": "Museo de Arte Contemporáneo Rosario (MACRO)",
+   "date_text": "Del 15 de diciembre al 2 de abril · Domingo, Martes, Miércoles, Jueves, Viernes y Sábado · De 18 a 22 horas",
+   "start": "2026-12-15",
+   "end": "2027-04-02",
+   "ranged": true,
+   "dates": [],
+   "address": "LOPEZ ESTANISLAO 2250",
+   "time": "",
    "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
-   "description": "",
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/78snr%20macro%20%40patocodina-11_0.jpg.webp?itok=tlsz4Ofi",
+   "description": "El 79 Salón Nacional de Rosario ya se puede visitar en el macro.",
    "sources": [
     {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/79-salon-nacional-de-rosario.-30-obras-30-artistas-30-modos"
     }
    ],
-   "feed": "Showcase Rosario",
+   "feed": "Agenda municipal",
    "coords": [
     [
-     -32.92804,
-     -60.66785
+     -32.93018,
+     -60.65064
     ]
    ]
   },
@@ -1934,7 +606,7 @@
     "2026-12-30"
    ],
    "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "00:00 / 00:10 / 00:20 / 00:30 / 00:40 / 13:35 / …",
+   "time": "00:00 / 00:10 / 00:15 / 00:20 / 00:25 / 00:30 / …",
    "price_from": null,
    "free": false,
    "image": "https://static.voyalcine.net/Uploads/i6137.jpg",
@@ -1954,7 +626,7 @@
    ]
   },
   {
-   "id": "a7ccaa3697",
+   "id": "64288f5780",
    "title": "Basquet niños y adolescentes en distrito sudoeste",
    "category": "deporte",
    "categories": [
@@ -1971,12 +643,12 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/basquet1.JPG.webp?itok=_Oh1WEtm",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/basquet1.JPG.webp?itok=Dr84L0ny",
    "description": "Si te gusta el deporte y querés aprender jugando, en el distrito sudoeste contamos con una propuesta para vos.",
    "sources": [
     {
      "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/basquet-ninos-y-adolescentes-en-distrito-sudoeste"
+     "url": "https://www.rosario.gob.ar/inicio/index.php/basquet-ninos-y-adolescentes-en-distrito-sudoeste"
     }
    ],
    "feed": "Agenda municipal",
@@ -2005,7 +677,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-08%20at%2009.55.24.jpeg.webp?itok=ZRVK-Hx2",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-08%20at%2009.55.24.jpeg.webp?itok=53Mc_jtr",
    "description": "Desde el Distrito Sudoeste te proponemos un espacio grupal de bienestar, pensado para dedicarse un momento a uno mismo y promover el encuentro en comunidad.",
    "sources": [
     {
@@ -2018,6 +690,43 @@
     [
      -33.02806,
      -60.68742
+    ]
+   ]
+  },
+  {
+   "id": "e37c119678",
+   "title": "Cierre de año en el Museo de la Memoria",
+   "category": "muestras",
+   "categories": [
+    "muestras",
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Museo de la Memoria",
+   "date_text": "Martes · a 23:59 horas",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "CORDOBA 2019",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-02/NMA%20-%20Museo%20de%20la%20Memoria.png.webp?itok=1IMF2aMp",
+   "description": "En el marco del Día Internacional de los Derechos Humanos y como cierre de la agenda \"50 veinticuatros\", el Museo de la Memoria presenta una jornada de fin de año bajo el lema \"Democracia para siempre\". El encuentro se llevará a cabo el sábado 12 de diciembre a partir de las 18hs.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/cierre-de-ano-en-el-museo-de-la-memoria"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.94428,
+     -60.65101
     ]
    ]
   },
@@ -2066,7 +775,123 @@
    ]
   },
   {
-   "id": "cf2edae4a8",
+   "id": "7aea9f60c9",
+   "title": "Ebenezer: los fantasmas de Navidad",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "17:00 / 22:15",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6295.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6295"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "de632997fe",
+   "title": "El despertar del Diablo: Evil Dead II (1987)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "22:35",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6409.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6409"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "ca9563940f",
+   "title": "El ángel guardián",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6405.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6405"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/el-angel-guardian/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "d1a5586222",
    "title": "Fútbol niños y adolescentes en playón Tio Rolo",
    "category": "deporte",
    "categories": [
@@ -2083,12 +908,12 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/p19ucjcd3nb9g1blm18d01ph7brid.jpg.webp?itok=kFo5EoEQ",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/p19ucjcd3nb9g1blm18d01ph7brid.jpg.webp?itok=6bpNaGrU",
    "description": "Si te gusta jugar al fútbol y querés compartir con otros, en el playón del Centro Cuidar de Tío Rolo contamos con una actividad para vos.",
    "sources": [
     {
      "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/futbol-ninos-y-adolescentes-en-playon-tio-rolo"
+     "url": "https://www.rosario.gob.ar/inicio/index.php/futbol-ninos-y-adolescentes-en-playon-tio-rolo"
     }
    ],
    "feed": "Agenda municipal",
@@ -2096,6 +921,40 @@
     [
      -33.01891,
      -60.689
+    ]
+   ]
+  },
+  {
+   "id": "ec8aed4991",
+   "title": "Geolocalizados. Una invitación a descubrir otras miradas, experiencias y formas de vincularse con el arte",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Museo de Arte Contemporáneo Rosario (MACRO)",
+   "date_text": "Del 15 de diciembre al 31 de enero · Domingo, Martes, Miércoles, Jueves, Viernes y Sábado · De 18 a 22 horas",
+   "start": "2026-12-15",
+   "end": "2027-01-31",
+   "ranged": true,
+   "dates": [],
+   "address": "LOPEZ ESTANISLAO 2250",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/geolocalizados_III.jpeg.webp?itok=wSunUdnM",
+   "description": "El macro invita a recorrer Geolocalizados, una propuesta anual de arte participativo del Programa de Accesibilidad que reúne producciones de personas y grupos de distintos territorios, invitando a compartir sus miradas, identidades, experiencias y formas de habitar el mundo.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/geolocalizados.-una-invitacion-descubrir-otras-miradas-experiencias-y-formas-de-vincularse-con-el"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93018,
+     -60.65064
     ]
    ]
   },
@@ -2117,7 +976,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/IMG_3206.JPG.jpeg.webp?itok=KqKIcNZX",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/IMG_3206.JPG.jpeg.webp?itok=GtcH_KNL",
    "description": "Si buscás incorporar actividad física en tu rutina, en el Distrito Sudoeste contamos con un espacio pensado para acompañarte.",
    "sources": [
     {
@@ -2151,7 +1010,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-07%20at%2012.30.54_0.jpeg.webp?itok=99y5B4si",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-07%20at%2012.30.54_0.jpeg.webp?itok=vUICtyyr",
    "description": "Si querés sumarle movimiento a tu rutina, en el Distrito Sudoeste tenemos lo que estás buscando.",
    "sources": [
     {
@@ -2164,6 +1023,128 @@
     [
      -32.98344,
      -60.67596
+    ]
+   ]
+  },
+  {
+   "id": "2123765f6e",
+   "title": "Godzilla Minus Zero / Minus Color",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "21:50",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013575.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/godzilla-minus-zero-minus-color/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "964d862b34",
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "15 dic, 16 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-23",
+   "ranged": false,
+   "dates": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "53c25e090c",
+   "title": "La Ruta de los Azulejos, nuevo horario",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "gastronomia",
+   "venue": "Museo de la Ciudad Wladimir Mikielievich",
+   "date_text": "Del 15 de diciembre al 31 de enero · Domingo, Martes, Miércoles, Jueves, Viernes y Sábado · De 17 a 21 horas",
+   "start": "2026-12-15",
+   "end": "2027-01-31",
+   "ranged": true,
+   "dates": [],
+   "address": "OROÑO NICASIO 2361",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/museociudad_laruta_delosazulejos_guilleturinbootello_horarioverano_0.jpg.webp?itok=iA3rGydh",
+   "description": "Les esperamos para transitar La Ruta de los Azulejos. Un recorrido que define el carácter arquitectónico de la ciudad en sus patios, zaguanes, cocinas, aljibes y fachadas que convergen en una fascinante unidad constructiva el azulejo y sus variantes.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos-nuevo-horario"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.96219,
+     -60.65707
     ]
    ]
   },
@@ -2197,6 +1178,520 @@
    ],
    "feed": "Disfruta Rosario",
    "coords": []
+  },
+  {
+   "id": "b490c38f93",
+   "title": "La nueva Focker",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "15 dic, 16 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/la-nueva-focker/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "283430fe9c",
+   "title": "La psicópata",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6383.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6383"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/la-psicopata/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "36e77aab9c",
+   "title": "La última entrega",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:45 / 19:55",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6406.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6406"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "bb47fc11c8",
+   "title": "Los Juegos del Hambre: Amanecer",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "16:50 / 20:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00012622.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "3067e20b5b",
+   "title": "Los Juegos del Hambre: amanecer en la cosecha",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic, 16 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:15 / 15:00 / 15:50 / 17:30 / 18:20 / 19:00 / …",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "ffeb20c7cd",
+   "title": "Realmente Amor (2003)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "19:40",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013557.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/realmente-amor-2003/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "bfcf66ee66",
+   "title": "Realmente amor ",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "19:50",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6412.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6412"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "9b9ed4d244",
+   "title": "Shaun, el cordero: el monstruo de Mossy Bottom",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:00",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6384.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6384"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "0a590fc6ed",
+   "title": "Spider-Man: un nuevo día (versión extendida)",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "16:05 / 22:25",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6361.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6361"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "07e8d6d7bf",
+   "title": "Spider-man: un (nuevo) Nuevo Día",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "18:25",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013490.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/spider-man-un-nuevo-nuevo-dia/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "3adc20dab3",
+   "title": "Vagón-biblioteca y vías de La Isla de los Inventos",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "La Isla de los Inventos",
+   "date_text": "Del 15 al 31 de diciembre · Martes a Jueves · De 10 a 18 horas",
+   "start": "2026-12-15",
+   "end": "2026-12-31",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1402",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/a_vias-isla.jpg.webp?itok=x6VI1pAN",
+   "description": "El territorio de las vías de La Isla de los Inventos se abre al movimiento, la conversación y las lecturas entre chicos y grandes.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/vagon-biblioteca-y-vias-de-la-isla-de-los-inventos"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93666,
+     -60.64042
+    ]
+   ]
+  },
+  {
+   "id": "408358cf21",
+   "title": "Yo soy Rocky",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "15 dic",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "ranged": false,
+   "dates": [
+    "2026-12-15"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:05 / 19:40 / 21:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6325.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6325"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "cb9ab7695f",
+   "title": "57 Aniversario Observatorio Astronómico La Vigil",
+   "category": "muestras",
+   "categories": [
+    "muestras",
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Terraza del Observatorio de la Vigil - Alem 3084 7mo piso",
+   "date_text": "Miércoles · 19:30 horas",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Observatorio%20La%20Vigil.png.webp?itok=gSboycLA",
+   "description": "El miércoles 16 de diciembre a las 19:30 hs se realizará un festejo por el 57 aniversario del Observatorio Astronómico La Vigil.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/57-aniversario-observatorio-astronomico-la-vigil"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
+  },
+  {
+   "id": "2ce9519678",
+   "title": "Bienestar y actividad física en el sudoeste",
+   "category": "deporte",
+   "categories": [
+    "deporte"
+   ],
+   "plan": "recreacion",
+   "venue": "Centro de Salud \"Santa Teresita\"",
+   "date_text": "Del 16 al 30 de diciembre · Miércoles y Viernes · De 09 a 10 horas",
+   "start": "2026-12-16",
+   "end": "2026-12-30",
+   "ranged": true,
+   "dates": [],
+   "address": "FRANCIA 4435",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-04/WhatsApp%20Image%202026-04-08%20at%2009.54.57.jpeg.webp?itok=zG_TIsq1",
+   "description": "Desde el distrito sudoeste te proponemos un espacio grupal de bienestar, pensado para dedicarse un momento a uno mismo y promover el encuentro en comunidad.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/bienestar-y-actividad-fisica-en-el-sudoeste"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.98315,
+     -60.67555
+    ]
+   ]
   },
   {
    "id": "41f65bb2d6",
@@ -2289,7 +1784,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=lHrGVrEJ",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/WhatsApp%20Image%202026-11-17%20at%2011.42.37%20%281%29.jpeg.webp?itok=XXG6DEs6",
    "description": "La Secretaría de Cultura y Educación invita a \"Parte de la religión\", una muestra de la artista visual María Cravero, que propone un recorrido ilustrado por la vida y la trayectoria de Charly García. La misma puede visitarse de lunes a viernes de 7 a 19 h hasta el 29 de diciembre.",
    "sources": [
     {
@@ -2302,6 +1797,42 @@
     [
      -32.93075,
      -60.65702
+    ]
+   ]
+  },
+  {
+   "id": "0305895c75",
+   "title": "Museo Castagnino| Grabación en vivo de Arte Compacto en el marco del 89º Aniversario",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Museo Municipal de Bellas Artes Juan B. Castagnino",
+   "date_text": "Miércoles · a 20 horas",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "ranged": false,
+   "dates": [
+    "2026-12-16"
+   ],
+   "address": "PELLEGRINI CARLOS 2202",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/timthumb_0.jpg.webp?itok=zRJTfyBz",
+   "description": "Grabación en vivo de Arte Compacto en el marco del 89º AniversarioBernardo Pajares y Juanra Sanz, creadores del reconocido podcast español y miembros del equipo del Museo Nacional del Prado, grabarán un episodio especial en vivo desde la sala del Castagnino.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/museo-castagnino-grabacion-en-vivo-de-arte-compacto-en-el-marco-del-89o-aniversario"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.95387,
+     -60.65659
     ]
    ]
   },
@@ -2557,7 +2088,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Hysteria-gestor.jpg.webp?itok=4vhlOu0I",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Hysteria-gestor.jpg.webp?itok=2N2Dhoe-",
    "description": "Cuando se encuentra un Corán quemado en el plató de una película, el equipo se ve envuelto en el caos. Atrapada en el fuego cruzado de las acusaciones, la becaria Elif se ve arrastrada a un peligroso juego de secretos y mentiras.",
    "sources": [
     {
@@ -2572,6 +2103,46 @@
      -60.67838
     ]
    ]
+  },
+  {
+   "id": "5e0fed70ac",
+   "title": "Jueves de Mapu Vol. 2",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Mapu",
+   "date_text": "17 dic",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "ranged": false,
+   "dates": [
+    "2026-12-17"
+   ],
+   "address": "",
+   "time": "21:30",
+   "price_from": 10000,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/-840799-rec.jpg",
+   "description": "Jueves de Mapu Vol. 2 en Mapu",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/jueves-de-mapu-vol-2"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/jueves-de-mapu-vol-2-85906"
+    }
+   ],
+   "coords": [
+    [
+     -32.88094,
+     -60.68706
+    ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "d89313a465",
@@ -2888,6 +2459,106 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "e4d6298d09",
+   "title": "Emergentes 2026 en el CEC",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Centro de Expresiones Contemporáneas (CEC)",
+   "date_text": "Del 18 de diciembre al 28 de febrero · Domingo, Viernes y Sábado · De 16 a 20 horas",
+   "start": "2026-12-18",
+   "end": "2027-02-28",
+   "ranged": true,
+   "dates": [],
+   "address": "PASEO DE LAS ARTES 310",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-11/Fotos-Gestor-Emergentes-2025.png.webp?itok=eVAU9v9N",
+   "description": "El Centro de Expresiones Contemporáneas presenta Emergentes 2026, una exposición de prácticas artísticas. Una experiencia que invita al público a transitar por diferentes espacios para poder vivenciar las producciones de 30 artistas de todo el país. La muestra se inaugura el jueves 19 de noviembre a las 19 h.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/emergentes-2026-en-el-cec"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.94202,
+     -60.63325
+    ]
+   ]
+  },
+  {
+   "id": "199781adc5",
+   "title": "Espectáculo Navidad, en busca del regalo perdido en el Teatro Astengo",
+   "category": "musica",
+   "categories": [
+    "musica",
+    "teatro"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Astengo",
+   "date_text": "Viernes · 20:30 horas",
+   "start": "2026-12-18",
+   "end": "2026-12-19",
+   "ranged": true,
+   "dates": [],
+   "address": "MITRE GENERAL BARTOLOME 748",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Navidad%2C%20en%20busca%20del%20regalo%20perdido.png.webp?itok=1DDKIgaA",
+   "description": "El viernes 18 y sábado 19 de diciembre a las 20:30 hs se presenta en el Teatro Astengo el espectáculo Navidad, en busca del regalo perdido, un musical para toda la familia, lleno de color, música, bailarines y emoción.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/espectaculo-navidad-en-busca-del-regalo-perdido-en-el-teatro-astengo"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.94557,
+     -60.63967
+    ]
+   ]
+  },
+  {
+   "id": "576e5943f7",
+   "title": "Experiencia Monopatín – COSTA NUEVA",
+   "category": "deporte",
+   "categories": [
+    "deporte"
+   ],
+   "plan": "recreacion",
+   "venue": "Ente Turístico Rosario (ETuR)",
+   "date_text": "Viernes · 18 horas",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ranged": false,
+   "dates": [
+    "2026-12-18"
+   ],
+   "address": "BELGRANO GRAL. MANUEL 698",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Experiencia%20Monopat%C3%ADn%20-%20Costa%20Nueva_0.jpeg.webp?itok=7jegByZo",
+   "description": "Desde el Ente Turístico Rosario ofrecemos esta experiencia sustentable recorriendo en monopatines eléctricos la Costa Nueva donde se visitan los lugares más icónicos de dicha zona directamente emparentadas con los orígenes de Rosario.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/experiencia-monopatin-costa-nueva-4"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
+  },
+  {
    "id": "0f36822ace",
    "title": "FESTIVAL NXT",
    "category": "eventos",
@@ -3067,7 +2738,7 @@
    "time": "23:30",
    "price_from": 7000,
    "free": false,
-   "image": "https://imagenes.passline.com/eventos/la-mala-viernes-18-de-diciembre-582427-rec.jpg",
+   "image": "https://imagenes.passline.com/eventos/viernes-de-goteo-en-mercu-18-de-diciembre-588113-rec.jpg",
    "description": "LA MALA - VIERNES 18 DE DICIEMBRE en Club Mercury",
    "sources": [
     {
@@ -3081,6 +2752,77 @@
    ],
    "feed": "Qué Hacemos",
    "coords": []
+  },
+  {
+   "id": "01cae4d610",
+   "title": "Muestra/talleres Colegas",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "recreacion",
+   "venue": "Centro Cultural Parque de España / AECI",
+   "date_text": "Del 18 al 19 de diciembre · Viernes · 19 horas",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ranged": false,
+   "dates": [
+    "2026-12-18"
+   ],
+   "address": "SARMIENTO DOMINGO FAUSTIN 101",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=hF4NXFC-",
+   "description": "El viernes 30 de octubre, de 19 a 24 hs, en el marco de la Noche de Museos Abiertos, se inaugura en el Centro Cultural Parque de España la muestra Colegas. Prácticas colectivas de tejido expandido, curada por Analía Solomonoff.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/muestratalleres-colegas"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
+  },
+  {
+   "id": "251f92c25c",
+   "title": "NEW SEASON / SUMMER ZETA",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Güemes 2607",
+   "date_text": "18 dic",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ranged": false,
+   "dates": [
+    "2026-12-18"
+   ],
+   "address": "Güemes 2607, Rosario",
+   "time": "",
+   "price_from": 2500,
+   "free": false,
+   "image": "https://images.venti.live/user-images/1797208422006-lg.jpg",
+   "description": "Evento en Venti: NEW SEASON / SUMMER ZETA",
+   "sources": [
+    {
+     "name": "Venti",
+     "url": "https://venti.com.ar/evento/new-season-summer-zeta"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/new-season-summer-zeta-86005"
+    }
+   ],
+   "coords": [
+    [
+     -32.93239,
+     -60.65631
+    ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "24cd16bbfc",
@@ -3156,6 +2898,46 @@
    "venue_id": "casa-del-tango"
   },
   {
+   "id": "9dfc78be11",
+   "title": "ROUND 2 - VIERNES DE HIPÓDROMO",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "HIPODROMO DE ROSARIO",
+   "date_text": "18 dic",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "ranged": false,
+   "dates": [
+    "2026-12-18"
+   ],
+   "address": "",
+   "time": "23:30",
+   "price_from": 5000,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/round-2-viernes-de-hipodromo-587688-rec.jpg",
+   "description": "ROUND 2 - VIERNES DE HIPÓDROMO en HIPODROMO DE ROSARIO",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/round-2-viernes-de-hipodromo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/round-2-viernes-de-hipodromo-85915"
+    }
+   ],
+   "coords": [
+    [
+     -32.95976,
+     -60.66189
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "2027973ea5",
    "title": "Revirá - Samsara - Punto Zero",
    "category": "musica",
@@ -3204,7 +2986,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=mOEHnFoh",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/1000540453%20%281%29_0.jpg.webp?itok=YFSvbMvZ",
    "description": "El martes 15 de diciembre a las 17 hs, se inaugura la muestra “Rosario al sur”, una exposición colectiva del grupo Acuarelistas Rosarinos que podrá visitarse hasta el viernes 15 de enero de 2027.",
    "sources": [
     {
@@ -3310,7 +3092,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/VHS-plantilla-gestor.jpg.webp?itok=V2dQun3Z",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/VHS-plantilla-gestor.jpg.webp?itok=N8xaMCK4",
    "description": "En Cine Lumière el último viernes presentamos 3 películas analógicas y no canónicas de Terror en VHS.El público en sala vota qué película se proyectará en pantalla grande desde la videocasetera.",
    "sources": [
     {
@@ -3323,6 +3105,41 @@
     [
      -32.92522,
      -60.67838
+    ]
+   ]
+  },
+  {
+   "id": "a00cabf2e1",
+   "title": "Verano en La Isla de los Inventos",
+   "category": "cine",
+   "categories": [
+    "cine",
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "La Isla de los Inventos",
+   "date_text": "Del 18 de diciembre al 28 de febrero · Domingo, Viernes y Sábado",
+   "start": "2026-12-18",
+   "end": "2027-02-28",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1402",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-verano.jpg.webp?itok=D_1Uc-2d",
+   "description": "Durante este verano, los vagones, las vías y la Calle de la Celebración se encienden con propuestas especiales al final de cada jornada.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/verano-en-la-isla-de-los-inventos-0"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93666,
+     -60.64042
     ]
    ]
   },
@@ -3444,6 +3261,41 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "d20fc62403",
+   "title": "Cumbión del Paraná: próximas fechas",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "cultura",
+   "venue": "",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "",
+   "time": "23:00",
+   "price_from": 10000,
+   "free": false,
+   "image": "https://disfrutarosario.com/wp-content/uploads/2025/12/cumbion-2-1.avif",
+   "description": "El Cumbión del Paraná anunció una nueva fecha y se prepara para poner a bailar a Rosario.",
+   "sources": [
+    {
+     "name": "Entradaplay",
+     "url": "https://entradaplay.com/CUMBION-DEL-PARANA---LOS-LIRIOS---HOMERO-Y-SUS-ALEGRES/"
+    },
+    {
+     "name": "Disfruta Rosario",
+     "url": "https://disfrutarosario.com/cumbion-del-parana/"
+    }
+   ],
+   "feed": "Disfruta Rosario",
+   "coords": []
+  },
+  {
    "id": "f4129cf002",
    "title": "Desorden Público",
    "category": "musica",
@@ -3563,6 +3415,35 @@
      -60.83152
     ]
    ]
+  },
+  {
+   "id": "1de4fb60cc",
+   "title": "Experiencia Monopatín – Ribera Sur – Monumento",
+   "category": "deporte",
+   "categories": [
+    "deporte"
+   ],
+   "plan": "recreacion",
+   "venue": "Ente Turístico Rosario (ETuR)",
+   "date_text": "Sábado · 18 horas",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "ranged": true,
+   "dates": [],
+   "address": "BELGRANO GRAL. MANUEL 698",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Experiencia%20Monopat%C3%ADn%20%E2%80%93%20Ribera%20Sur%20%E2%80%93%20Monumento.jpeg.webp?itok=S3hHPTRQ",
+   "description": "Desde el Ente Turístico Rosario ofrecemos esta experiencia sustentable recorriendo en monopatines eléctricos la Ribera Céntrica donde se visitan los lugares más icónicos de dicha zona directamente emparentadas con los orígenes de Rosario.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/experiencia-monopatin-ribera-sur-monumento-33"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
   },
   {
    "id": "37f21aa20c",
@@ -3818,6 +3699,40 @@
    ]
   },
   {
+   "id": "3603471b8c",
+   "title": "La Ruta de los Azulejos. Historias, artes y oficios en la ciudad",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "cultura",
+   "venue": "Museo de la Ciudad Wladimir Mikielievich",
+   "date_text": "Del 19 de diciembre al 4 de abril · Domingo y Sábado · De 10 a 18 horas",
+   "start": "2026-12-19",
+   "end": "2027-04-04",
+   "ranged": true,
+   "dates": [],
+   "address": "OROÑO NICASIO 2361",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-05/mc_rutaazulejos.png.webp?itok=3YrDwQXy",
+   "description": "La Ruta de los Azulejos. Historia, artes y oficios de la ciudad es la nueva producción del Museo de la Ciudad, que invita a recorrer la historia de Rosario a través de sus azulejos, entendidos no solo como elementos decorativos sino como huellas de identidad urbana. Nacidos de la arcilla y el fuego los azulejos han sido históricamente mucho más que un recurso constructivo: son la unidad mínima en ",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/la-ruta-de-los-azulejos.-historias-artes-y-oficios-en-la-ciudad"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.96219,
+     -60.65707
+    ]
+   ]
+  },
+  {
    "id": "5e5d2a329b",
    "title": "Los Abuelos De La Nada",
    "category": "musica",
@@ -3850,6 +3765,42 @@
     [
      -33.01121,
      -60.66248
+    ]
+   ]
+  },
+  {
+   "id": "b2a3296855",
+   "title": "Muestra y Cierre de Talleres",
+   "category": "teatro",
+   "categories": [
+    "teatro"
+   ],
+   "plan": "cultura",
+   "venue": "Centro Cultural Parque Alem",
+   "date_text": "Sábado · 19 horas",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "NANSEN 100",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/teatro%20absurdo.png.webp?itok=9yhq7p2x",
+   "description": "Como cierre de año elegimos mostrar las siguientes estructuras. Algunas de autor, ciertas adaptacionies y otras de creación colectiva.Estas son:",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/muestra-y-cierre-de-talleres"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.90841,
+     -60.67907
     ]
    ]
   },
@@ -4099,7 +4050,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/un%20gato%20navide%C3%B1o-01.jpg.webp?itok=aFmmFDqQ",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/un%20gato%20navide%C3%B1o-01.jpg.webp?itok=GCT_cx8C",
    "description": "James Bowen, un músico callejero en proceso de recuperación, recuerda la última Navidad que pasó junto a su fiel gato Bob. Mientras intentan ganarse la vida en las calles de Londres, enfrentan momentos muy difíciles y carencias. La situación se complica cuando una inspección de bienestar animal amenaza con separarlo de su amado compañero felino. En medio de este desafío, James comprende el verdade",
    "sources": [
     {
@@ -4112,6 +4063,74 @@
     [
      -32.92522,
      -60.67838
+    ]
+   ]
+  },
+  {
+   "id": "af1572275f",
+   "title": "Vamos las Bandas! en diciembre",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "La Isla de los Inventos",
+   "date_text": "Del 19 al 31 de diciembre · Sábado · De 20 a 23:30 horas",
+   "start": "2026-12-19",
+   "end": "2026-12-26",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1402",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-bandas.jpg.webp?itok=rKY_4qZU",
+   "description": "Toca la generación que nació con la Isla + teloneros destacados.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/vamos-las-bandas-en-diciembre"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93666,
+     -60.64042
+    ]
+   ]
+  },
+  {
+   "id": "e92a1ac5ce",
+   "title": "Visitas a la muestra RosariGarcía",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Galpón 11",
+   "date_text": "Del 19 de diciembre al 31 de enero · Domingo y Sábado · De 20 a 23 horas",
+   "start": "2026-12-19",
+   "end": "2027-01-31",
+   "ranged": true,
+   "dates": [],
+   "address": "ESTEVEZ BOERO GUILLERMO 980",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/CHARLY%20GARCIA%2004%202003%20-%20%20FOTO%20CELINA%20MUTTI%20LOVERA_0.jpg.webp?itok=Mzo_tSdc",
+   "description": "La muestra propone un recorrido fotográfico y audiovisual sobre las visitas y el vínculo de Charly García con la ciudad de Rosario. La misma podrá visitarse los fines de semana y feriados. La propuesta incluye también activaciones especiales, charlas, shows en vivo y djsets junto al río.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/visitas-la-muestra-rosarigarcia"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.94252,
+     -60.63241
     ]
    ]
   },
@@ -4158,7 +4177,7 @@
     "eventos"
    ],
    "plan": "cultura",
-   "venue": "Monumento Nacional a la Bandera",
+   "venue": "Plaza San Martín",
    "date_text": "Sábado 19 de diciembre",
    "start": "2026-12-19",
    "end": "2026-12-19",
@@ -4181,8 +4200,8 @@
    "feed": "Rosario en Cartel",
    "coords": [
     [
-     -32.94759,
-     -60.63082
+     -32.94363,
+     -60.6497
     ]
    ]
   },
@@ -4204,7 +4223,7 @@
    ],
    "address": "",
    "time": "13:00",
-   "price_from": 10000,
+   "price_from": 15000,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/-837304-rec.jpg",
    "description": "☀️🏖️Bondi Beach - Parador 🌺👙 en Costanera Norte, Florida",
@@ -4220,6 +4239,136 @@
    ],
    "feed": "Qué Hacemos",
    "coords": []
+  },
+  {
+   "id": "96a14f1fd7",
+   "title": "Calle Recreativa",
+   "category": "deporte",
+   "categories": [
+    "deporte"
+   ],
+   "plan": "recreacion",
+   "venue": "Calle Recreativa",
+   "date_text": "Del 20 al 27 de diciembre · Domingo · De 08:30 a 12:30 horas",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "ranged": true,
+   "dates": [],
+   "address": "OROÑO NICASIO Y LOPEZ ESTANISLAO",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/calle_recretaiva.jpg.webp?itok=uS8FsFGk",
+   "description": "Calle Recreativa es una alternativa masiva de convivencia, encuentro, esparcimiento, vida saludable, actividad física y movilidad activa para toda la ciudadanía. Brinda un espacio público ordenado, aprovechado por todas las edades.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/calle-recreativa-1"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
+  },
+  {
+   "id": "110fded9f3",
+   "title": "Cine El Cairo: cartelera La Gratis del Domingo",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "",
+   "date_text": "20 dic",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "ranged": false,
+   "dates": [
+    "2026-12-20"
+   ],
+   "address": "",
+   "time": "18:00",
+   "price_from": null,
+   "free": true,
+   "image": "https://disfrutarosario.com/wp-content/uploads/2020/02/Cine-El-Cairo-1024x683.jpg",
+   "description": "El Cine El Cairo publicó la cartelera de películas que integran el ciclo La Gratis del Domingo.",
+   "sources": [
+    {
+     "name": "Disfruta Rosario",
+     "url": "https://disfrutarosario.com/cine-el-cairo-cartelera-la-gratis/"
+    }
+   ],
+   "feed": "Disfruta Rosario",
+   "coords": []
+  },
+  {
+   "id": "a64e239913",
+   "title": "Cine sobre las vías en diciembre",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "La Isla de los Inventos",
+   "date_text": "Del 20 al 31 de diciembre · Domingo · De 20:30 a 23:30 horas",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "ranged": true,
+   "dates": [],
+   "address": "WHEELWRIGHT GUILLERMO 1402",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/a_isla-cine.jpg.webp?itok=8zCxleZZ",
+   "description": "La Random, el ciclo de cine sorpresa de El Cairo Cine Público, se traslada a las vías de la vieja estación.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/cine-sobre-las-vias-en-diciembre"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.93666,
+     -60.64042
+    ]
+   ]
+  },
+  {
+   "id": "56129dee3d",
+   "title": "El Mercado de las Artes despide el año con más de 100 artistas rosarinos",
+   "category": "muestras",
+   "categories": [
+    "muestras"
+   ],
+   "plan": "gastronomia",
+   "venue": "Ex Aduana - Av. Belgrano 328",
+   "date_text": "Domingo · a 23 horas",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "ranged": false,
+   "dates": [
+    "2026-12-20"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/mercado_de_las_artes_900x600_enfoque_cuadros.jpg.webp?itok=Vxo24oxw",
+   "description": "El domingo 20 de diciembre, de 19 a 23 h, se realizará la última edición del año del Mercado de las Artes en el exterior de la Ex Aduana (Av. Belgrano 328). Con entrada gratuita y abierta a todo público, la jornada contará con la participación de más de 100 artistas de Rosario.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/el-mercado-de-las-artes-despide-el-ano-con-mas-de-100-artistas-rosarinos"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.945,
+     -60.63581
+    ]
+   ]
   },
   {
    "id": "103a2737df",
@@ -4667,6 +4816,86 @@
    ]
   },
   {
+   "id": "337d6871f6",
+   "title": "CARMINA BURANA - ARDER - BRAVOS PARIDOS",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "1927 Multiespacio",
+   "date_text": "26 dic",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ranged": false,
+   "dates": [
+    "2026-12-26"
+   ],
+   "address": "Av. Casey 435",
+   "time": "21:00",
+   "price_from": 10000,
+   "free": false,
+   "image": "https://imagenes.alpogo.com/eventos/501c1445-6ccd-4cb2-ad30-3419fae69841.webp",
+   "description": "1° Edición 9° Aniversario de 1927 multiespacio",
+   "sources": [
+    {
+     "name": "Alpogo",
+     "url": "https://alpogo.com/evento/carmina-burana-arder-bravos-paridos-30680"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/carmina-burana-arder-bravos-paridos-85770"
+    }
+   ],
+   "coords": [
+    [
+     -32.92912,
+     -60.79614
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
+   "id": "94abc4130a",
+   "title": "CUMBIÓN Y FIESTÓN DE DESPEDIDA",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "La Segunda Seguros Arena",
+   "date_text": "26 dic",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ranged": false,
+   "dates": [
+    "2026-12-26"
+   ],
+   "address": "Av. Córdoba 3475",
+   "time": "23:00",
+   "price_from": 26,
+   "free": false,
+   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/12/502e3669-8c32-4ed1-8f01-ce4017cf3048.jpg",
+   "description": "CUMBIÓN Y FIESTÓN DE DESPEDIDA en La Segunda Seguros Arena",
+   "sources": [
+    {
+     "name": "Entradaplay",
+     "url": "https://entradaplay.com/CUMBION-Y-FIESTON-DE-DESPEDIDA/"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/cumbion-y-fieston-de-despedida-86105"
+    }
+   ],
+   "coords": [
+    [
+     -32.91826,
+     -60.83152
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "6dcb6f2b4e",
    "title": "FREDDY Y LOS SOLARES - DECADA DISCO",
    "category": "otros",
@@ -4776,10 +5005,6 @@
     {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/miss-monique/"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/miss-monique-rosario-tickets-26-12-2026/event/800306"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -4832,6 +5057,46 @@
     "electronica"
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "1455437d4d",
+   "title": "Música en CDs y Vinilos - Edición Fin de año - Paseo Ludueña",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Paseo Ludueña",
+   "date_text": "26 dic",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ranged": false,
+   "dates": [
+    "2026-12-26"
+   ],
+   "address": "",
+   "time": "20:00",
+   "price_from": 8000,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/musica-en-cds-y-vinilos-edicion-fin-de-ano-paseo-luduena-588079-rec.jpg",
+   "description": "Música en CDs y Vinilos - Edición Fin de año - Paseo Ludueña en Paseo Ludueña",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/musica-en-cds-y-vinilos-edicion-fin-de-ano-paseo-luduena"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/musica-en-cds-y-vinilos-edicion-fin-de-ano-paseo-luduena-86140"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": [
+    [
+     -32.90814,
+     -60.67755
+    ]
+   ]
   },
   {
    "id": "6c31474a32",
@@ -4900,6 +5165,42 @@
     [
      -32.94991,
      -60.63797
+    ]
+   ]
+  },
+  {
+   "id": "604f0a2476",
+   "title": "Un secreto mágico. La leyenda del hada de los dientes en Cine Lumière",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Centro Cultural Cine Lumière",
+   "date_text": "Sábado · 18 horas",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "ranged": false,
+   "dates": [
+    "2026-12-26"
+   ],
+   "address": "VELEZ SARSFIELD DALMACIO 1027",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/un%20secreto%20m%C3%A1gico-01.jpg.webp?itok=LutEgxn6",
+   "description": "Un joven hada de los dientes sueña con descubrir qué hay más allá de su estricta y aislada civilización. Su mundo cambia para siempre cuando conoce a Rupee y a Gemma.",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/un-secreto-magico.-la-leyenda-del-hada-de-los-dientes-en-cine-lumiere"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": [
+    [
+     -32.92522,
+     -60.67838
     ]
    ]
   },
@@ -5062,6 +5363,41 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "0275bc9a97",
+   "title": "COTY - DECADA DISCO -",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "DEACADA DISCO",
+   "date_text": "2 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "ranged": false,
+   "dates": [
+    "2027-01-02"
+   ],
+   "address": "",
+   "time": "22:00",
+   "price_from": 8000,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/-841424-rec.jpg",
+   "description": "COTY - DECADA DISCO - en DEACADA DISCO",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/coty-decada-disco-587075"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/coty-decada-disco-86151"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": []
+  },
+  {
    "id": "1a40ea8478",
    "title": "Camalote x Nuuza Beach",
    "category": "otros",
@@ -5100,6 +5436,35 @@
     ]
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "0bdb3fb6c6",
+   "title": "Enero en Cine Lumière",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "",
+   "date_text": "Del 02 al 31 de enero",
+   "start": "2027-01-02",
+   "end": "2027-01-31",
+   "ranged": true,
+   "dates": [],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/la-casa-gestor.jpg.webp?itok=UhDqnWqE",
+   "description": "El cine más lindo de la ciudad nos espera con 5 funciones semanales -de jueves a domingos- siempre con entrada gratuita. Películas para todos los públicos; cine francés clásico, cine nacional, cine fantástico y de terror, películas ATP y mucho más . Consultá la Cartelera del Lumière",
+   "sources": [
+    {
+     "name": "Agenda municipal",
+     "url": "https://www.rosario.gob.ar/inicio/enero-en-cine-lumiere-2"
+    }
+   ],
+   "feed": "Agenda municipal",
+   "coords": []
   },
   {
    "id": "5204a53172",
@@ -5429,10 +5794,6 @@
     {
      "name": "TurboEntrada",
      "url": "https://www.turboentrada.com/landing/john-digweed?idEspectaculoCartel=17517&cHashValidacion=479b70245cca6f2e0f50b3e193c85ddf063ec057"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/john-digweed-rosario-tickets-23-01-2027/event/811303"
     }
    ],
    "coords": [
@@ -5534,7 +5895,7 @@
    ],
    "address": "",
    "time": "23:00",
-   "price_from": 20000,
+   "price_from": 25000,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/crean-bosque-aniversario-5-anos-587268-rec.jpg",
    "description": "🌳🪵Crean Bosque - Aniversario 5 años🍄🍁 en Campus Green",
@@ -6054,6 +6415,46 @@
    ]
   },
   {
+   "id": "31fe76528b",
+   "title": "Las Chicas de la Culpa",
+   "category": "teatro",
+   "categories": [
+    "teatro"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Astengo",
+   "date_text": "8 mar",
+   "start": "2027-03-08",
+   "end": "2027-03-08",
+   "ranged": false,
+   "dates": [
+    "2027-03-08"
+   ],
+   "address": "Mitre 754, Rosario , Santa Fe",
+   "time": "20:30",
+   "price_from": 63300,
+   "free": false,
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/chicasculpa-_960x400.png",
+   "description": "¡¡El éxito de comedia vuelve a ROSARIO para seguir viviendo una fiesta en cada función!!",
+   "sources": [
+    {
+     "name": "Ticketek",
+     "url": "https://www.ticketek.com.ar/las-chicas-de-la-culpa/teatro-astengo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/las-chicas-de-la-culpa-85986"
+    }
+   ],
+   "coords": [
+    [
+     -32.94557,
+     -60.63967
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "d7f7cb29d5",
    "title": "Ha*Ash",
    "category": "musica",
@@ -6083,10 +6484,6 @@
     {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/ha-ash-66411"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/haash-rosario-tickets-12-03-2027/event/777133"
     }
    ],
    "coords": [
@@ -6171,10 +6568,6 @@
     {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/antonio-orozco/"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/antonio-orozco-rosario-tickets-14-03-2027/event/809326"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -6242,10 +6635,6 @@
     {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/alejandro-sanz-2027/"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/alejandro-sanz-rosario-tickets-18-03-2027/event/830488"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -6397,10 +6786,6 @@
     {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/divididos-82884"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/divididos-rosario-tickets-27-03-2027/event/829018"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -6649,11 +7034,12 @@
    "title": "Luis Fonsi",
    "category": "musica",
    "categories": [
+    "eventos",
     "musica"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
-   "date_text": "Lunes 19 de abril",
+   "date_text": "19 abr",
    "start": "2027-04-19",
    "end": "2027-04-19",
    "ranged": false,
@@ -6661,19 +7047,19 @@
     "2027-04-19"
    ],
    "address": "",
-   "time": "",
-   "price_from": null,
+   "time": "21:00",
+   "price_from": 70000,
    "free": false,
    "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/09/luis-fonsi-2024-edit-222x187.jpg",
    "description": "El artista puertorriqueño creador del hit mundial del momento “Despacito” y una de las voces de Latinoamérica más importantes...",
    "sources": [
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/luis-fonsi-2026/"
+     "name": "Teatro Broadway",
+     "url": "https://teatrobroadwayrosario.com/cartelera/874/luis-fonsi"
     },
     {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/luis-fonsi-rosario-tickets-19-04-2027/event/842638"
+     "name": "Rosario en Cartel",
+     "url": "https://www.rosarioencartel.com.ar/luis-fonsi-2026/"
     }
    ],
    "feed": "Rosario en Cartel",
@@ -6729,8 +7115,7 @@
    "title": "RATA BLANCA",
    "category": "eventos",
    "categories": [
-    "eventos",
-    "musica"
+    "eventos"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
@@ -6745,16 +7130,12 @@
    "time": "21:00",
    "price_from": 50000,
    "free": false,
-   "image": "https://cdn.ticketle.net/images/artists/rata-blanca_14cdc7d58d72.jpg?class=hr1920",
+   "image": "",
    "description": "",
    "sources": [
     {
      "name": "Teatro Broadway",
      "url": "https://teatrobroadwayrosario.com/cartelera/879/rata-blanca"
-    },
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/rata-blanca-rosario-tickets-30-04-2027/event/842618"
     }
    ],
    "feed": "Teatro Broadway",
@@ -6838,6 +7219,46 @@
     [
      -33.01121,
      -60.66248
+    ]
+   ]
+  },
+  {
+   "id": "1efb484db5",
+   "title": "Ballet de Kiev",
+   "category": "arte",
+   "categories": [
+    "arte"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro El Círculo",
+   "date_text": "22 may",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "ranged": false,
+   "dates": [
+    "2027-05-22"
+   ],
+   "address": "Laprida 1223",
+   "time": "20:00",
+   "price_from": 46400,
+   "free": false,
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/kievcisnes960.png",
+   "description": "",
+   "sources": [
+    {
+     "name": "Ticketek",
+     "url": "https://www.ticketek.com.ar/ballet-de-kiev/teatro-el-circulo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/ballet-de-kiev-86172"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": [
+    [
+     -32.95258,
+     -60.63507
     ]
    ]
   },
@@ -7107,7 +7528,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-07/la%20novia%20del%20diablo-01.jpg.webp?itok=iink7kkq",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-07/la%20novia%20del%20diablo-01.jpg.webp?itok=i_jrYPyl",
    "description": "Cuando Simon no acude a la reunión anual con sus amigos, el Duque de Richleau y Rex Van Ryn comienzan a preocuparse. Pronto descubren que ha ingresado en una secta satánica, cuyo líder es el Duque Mocata, que utiliza a inocentes, a los que lavan el cerebro por medio de hipnosis, y luego sacrifican en honor al diablo. Aunque Richleau está dispuesto a evitar que mueran más inocentes, la tarea a la q",
    "sources": [
     {
@@ -7143,7 +7564,7 @@
    "time": "",
    "price_from": null,
    "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-07/checker%20tobi-01.jpg.webp?itok=GTrIqzJx",
+   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-07/checker%20tobi-01.jpg.webp?itok=ewhi5cC6",
    "description": "El inspector Tobi recibe un misterioso cofre del tesoro. Solo una persona tiene la llave: Marina, su mejor amiga desde la infancia. Pero nadie sabe dónde está. Tobi inicia su búsqueda y atraviesa la bahía de Ha-Long en Vietnam, el tempestuoso mar de la China Meridional y la selva amazónica de Brasil con un objetivo: resolver el enigma del cofre del tesoro y encontrar los misteriosos ríos voladores",
    "sources": [
     {
