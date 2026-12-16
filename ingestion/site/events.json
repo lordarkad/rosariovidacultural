@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-16T04:05:48+00:00",
+ "generated_at": "2026-12-16T19:19:27+00:00",
  "sources": {
   "Agenda municipal": {
-   "ok": true,
-   "count": 68,
-   "sin_fecha": 0
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   "Rosario en Cartel": {
    "ok": true,
-   "count": 24,
+   "count": 6,
    "sin_fecha": 0
   },
   "Teatro La Comedia": {
@@ -57,8 +56,9 @@
    "sin_fecha": 0
   },
   "Ticketle": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 31,
+   "sin_fecha": 0
   },
   "Alpogo": {
    "ok": false,
@@ -70,7 +70,7 @@
   },
   "Rosario Noticias": {
    "ok": true,
-   "count": 4
+   "count": 2
   }
  },
  "events": [
@@ -1263,37 +1263,6 @@
    "feed": "Qué Hacemos"
   },
   {
-   "id": "071b521525",
-   "title": "«La Sexta»",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "La Orilla Infinita",
-   "date_text": "Miércoles 16 de diciembre",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "ranged": false,
-   "dates": [
-    "2026-12-16"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/11/La-Sexta-1-222x187.jpg",
-   "description": "En una cárcel de mujeres del interior argentino, la llegada de una joven acusada de una masacre escolar altera...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/la-sexta/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": []
-  },
-  {
    "id": "1870c437ba",
    "title": "Catupecu Machu",
    "category": "musica",
@@ -1330,58 +1299,45 @@
    ]
   },
   {
-   "id": "37c4ac4eee",
+   "id": "b4220dda91",
    "title": "Fito Paez",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "Anfiteatro Municipal «Humberto de Nito»",
-   "date_text": "17, 19 y 20 de diciembre",
+   "venue": "Anfiteatro Humberto de Nito",
+   "date_text": "17 dic, 20 dic",
    "start": "2026-12-17",
    "end": "2026-12-20",
    "ranged": false,
    "dates": [
     "2026-12-17",
-    "2026-12-19",
     "2026-12-20"
    ],
    "address": "Avenida Diario La Capital 1750, 2000, Rosario",
    "time": "21:00",
    "price_from": 90000,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2017/11/Fito-Paez-2026-ByN-1-222x187.jpg",
-   "description": "Una noche de celebración, con un recorrido por las canciones que marcaron su historia y que, desde hace décadas,...",
+   "image": "https://cdn.getcrowder.com/images/2c8efb1c-6550-4567-bcc4-4385754cebd0-paez-toca-fito---banner---640-640---general.jpg",
+   "description": "Fito Paez vuelve a su Rosario natal para despedir el año con tres shows en el Anfiteatro Municipal . Serán noches únicas de celebración, con un recorrido por las canciones que marcaron su historia y que, desde hace décadas, forman parte de la vida de varias generaciones. Serán conciertos extensos, atravesados por los grandes clásicos de su repertorio. Canciones como Mariposa Tecknicolor , 11 y 6 ,",
    "sources": [
     {
      "name": "AllAccess",
      "url": "https://www.allaccess.com.ar/event/fito-paez-en-rosario"
     },
     {
-     "name": "AllAccess",
-     "url": "https://www.allaccess.com.ar/"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/fito-paez-2026-anfi/"
-    },
-    {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/fito-paez-76289"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-75529"
     }
    ],
-   "feed": "Rosario en Cartel",
    "coords": [
     [
      -32.95787,
      -60.62224
     ]
-   ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "981f5a8cef",
@@ -2530,43 +2486,6 @@
    ]
   },
   {
-   "id": "dd9d3c4517",
-   "title": "«Navidad, en busca del regalo perdido»",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Astengo",
-   "date_text": "Viernes 18 y sabado 19 de diciembre",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "ranged": false,
-   "dates": [
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/11/Astengo-Navidad-1-222x187.jpg",
-   "description": "Un musical para toda la familia lleno de color, música, bailarines y emoción. Ana es una niña apasionada por...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/navidad-en-busca-del-regalo-perdido/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.94557,
-     -60.63967
-    ]
-   ]
-  },
-  {
    "id": "71f1cff26f",
    "title": "19/12 LOS LIRIOS - DECADA DISCO",
    "category": "otros",
@@ -2682,6 +2601,46 @@
    "coords": []
   },
   {
+   "id": "843940b4d0",
+   "title": "DIOS SALVE A LA REINA",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "La Segunda Seguros Arena",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "Av. Córdoba 3475",
+   "time": "21:00",
+   "price_from": 19,
+   "free": false,
+   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/09/54137522-3606-4982-b57c-37baec904ea0.jpg",
+   "description": "DIOS SALVE A LA REINA en La Segunda Seguros Arena",
+   "sources": [
+    {
+     "name": "Entradaplay",
+     "url": "https://entradaplay.com/DIOS-SALVE-A-LA-REINA/"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/dios-salve-a-la-reina-82478"
+    }
+   ],
+   "coords": [
+    [
+     -32.91826,
+     -60.83152
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "f4129cf002",
    "title": "Desorden Público",
    "category": "musica",
@@ -2758,51 +2717,6 @@
    ]
   },
   {
-   "id": "edf73c7730",
-   "title": "Dios Salve a la Reina",
-   "category": "musica",
-   "categories": [
-    "musica",
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Segunda Seguros Arena",
-   "date_text": "Sábado 19 de diciembre",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ranged": false,
-   "dates": [
-    "2026-12-19"
-   ],
-   "address": "Av. Córdoba 3475",
-   "time": "21:00",
-   "price_from": 19,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2020/03/dios-salve-a-la-reina-2020-222x187.jpg",
-   "description": "A 40 años del último show en vivo de la Reina del Rock and Roll… Lugar: La Segunda Seguros...",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/DIOS-SALVE-A-LA-REINA/"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/dios-salve-a-la-reina/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/dios-salve-a-la-reina-82478"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.91826,
-     -60.83152
-    ]
-   ]
-  },
-  {
    "id": "42185e825e",
    "title": "Experiencia Monopatín – Ribera Sur – Monumento",
    "category": "deporte",
@@ -2867,37 +2781,6 @@
     "electronica"
    ],
    "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "e77ae9a597",
-   "title": "Farolitos",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Plaza Estación Rosario Oeste",
-   "date_text": "Sábado 19 de diciembre",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "ranged": false,
-   "dates": [
-    "2026-12-19"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/12/Farolitos-2026-222x187.jpg",
-   "description": "Desde los comienzos Farolitos desarrolló una propuesta artística independiente profundamente ligada a la identidad popular de nuestra ciudad. Clubes...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/farolitos-2026/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
    "coords": []
   },
   {
@@ -3049,6 +2932,46 @@
    "coords": []
   },
   {
+   "id": "0900611ddf",
+   "title": "Fito Paez",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Anfiteatro Humberto de Nito",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "Avenida Diario La Capital 1750, 2000, Rosario",
+   "time": "21:00",
+   "price_from": 90000,
+   "free": false,
+   "image": "https://cdn.prod.website-files.com/6423440213c3f044ff2b62a1/6ae899801b6c7b27e9a5efb3_4i804.jpg",
+   "description": "El sábado 19 de diciembre, en el Anfiteatro Municipal de Rosario, Fito despedirá un año extraordinario con un show que invita a celebrar su música, su historia y el vínculo con la ciudad donde todo empieza, siempre, una vez más. 3/11 – 12 hs – PREVENTA EXCLUSIVA CON TARJETA VISA DEL BANCO SANTA FE Hasta 9 cuotas sin interés. 4/11 – 12 hs – VENTA GENERAL EN ALLACCESS Beneficio de 6 cuotas sin inter",
+   "sources": [
+    {
+     "name": "AllAccess",
+     "url": "https://www.allaccess.com.ar/"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-75529"
+    }
+   ],
+   "coords": [
+    [
+     -32.95787,
+     -60.62224
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "d1172521d5",
    "title": "LA en Cine Lumière",
    "category": "cine",
@@ -3153,6 +3076,37 @@
      -60.66248
     ]
    ]
+  },
+  {
+   "id": "8b4664d432",
+   "title": "Mercadito Navideño",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "cultura",
+   "venue": "La Usina",
+   "date_text": "Sábado 19 de diciembre",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2024/11/Mercadito-Navideno-Usina-Social-2026-222x187.jpg",
+   "description": "Una propuesta que reunirá a más de 60 emprendimientos locales en una jornada que combinará diseño, producción independiente, música...",
+   "sources": [
+    {
+     "name": "Rosario en Cartel",
+     "url": "https://www.rosarioencartel.com.ar/mercadito-usina/"
+    }
+   ],
+   "feed": "Rosario en Cartel",
+   "coords": []
   },
   {
    "id": "b2a3296855",
@@ -3798,42 +3752,6 @@
     [
      -32.945,
      -60.63581
-    ]
-   ]
-  },
-  {
-   "id": "6a008319b6",
-   "title": "ROCK IDOLS",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Beatmemo",
-   "date_text": "Domingo 20 de diciembre",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "ranged": false,
-   "dates": [
-    "2026-12-20"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2024/12/ROCK-IDOLS-222x187.jpg",
-   "description": "La reconocida banda local presenta un repaso por la obra de los referentes de The Beatles.Canciones de grandes artistas...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/rock-idols/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.93324,
-     -60.65049
     ]
    ]
   },
@@ -4509,15 +4427,15 @@
    "feed": "Qué Hacemos"
   },
   {
-   "id": "02d0fa1028",
+   "id": "757c014201",
    "title": "Miss Monique",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "Autódromo Municipal de Rosario",
-   "date_text": "Sábado 26 de diciembre",
+   "venue": "Autódromo de Rosario",
+   "date_text": "26 dic",
    "start": "2026-12-26",
    "end": "2026-12-26",
    "ranged": false,
@@ -4528,25 +4446,25 @@
    "time": "22:00",
    "price_from": null,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2024/11/Miss-Monique-2024-222x187.jpg",
-   "description": "Miss Monique, cuyo nombre real es Alessja Arkuscha es una productora musical y una DJ ucraniana de Kiev. Lugar:...",
+   "image": "https://contenidos.entradauno.com/cache/imagenes/productos/landing-1583x380.jpg-(1)_8f964713-9a14-47e7-bc5b-2c41bb9f37e8.jpeg",
+   "description": "",
    "sources": [
     {
      "name": "TurboEntrada",
      "url": "https://www.turboentrada.com/landing/miss-monique?idEspectaculoCartel=17548&cHashValidacion=8218989a4068724cc852b53621bb62a029a2a8ab"
     },
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/miss-monique/"
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/miss-monique-rosario-tickets-26-12-2026/event/800306"
     }
    ],
-   "feed": "Rosario en Cartel",
    "coords": [
     [
      -32.90843,
      -60.74926
     ]
-   ]
+   ],
+   "feed": "TurboEntrada"
   },
   {
    "id": "87e1fd5408",
@@ -5497,6 +5415,10 @@
     {
      "name": "TurboEntrada",
      "url": "https://www.turboentrada.com/landing/john-digweed?idEspectaculoCartel=17517&cHashValidacion=479b70245cca6f2e0f50b3e193c85ddf063ec057"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/john-digweed-rosario-tickets-23-01-2027/event/811303"
     }
    ],
    "coords": [
@@ -5506,6 +5428,43 @@
     ]
    ],
    "feed": "TurboEntrada"
+  },
+  {
+   "id": "40e4887c31",
+   "title": "EL HOMBRE INESPERADO",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Broadway",
+   "date_text": "28 ene, 5 feb",
+   "start": "2027-01-28",
+   "end": "2027-02-05",
+   "ranged": false,
+   "dates": [
+    "2027-01-28",
+    "2027-02-05"
+   ],
+   "address": "",
+   "time": "21:00",
+   "price_from": 45000,
+   "free": false,
+   "image": "",
+   "description": "",
+   "sources": [
+    {
+     "name": "Teatro Broadway",
+     "url": "https://teatrobroadwayrosario.com/cartelera/877/el-hombre-inesperado"
+    }
+   ],
+   "feed": "Teatro Broadway",
+   "coords": [
+    [
+     -32.94396,
+     -60.63956
+    ]
+   ]
   },
   {
    "id": "87d3877b2d",
@@ -5540,48 +5499,6 @@
     [
      -33.01121,
      -60.66248
-    ]
-   ]
-  },
-  {
-   "id": "a84684f929",
-   "title": "«El Hombre Inesperado»",
-   "category": "teatro",
-   "categories": [
-    "eventos",
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Broadway",
-   "date_text": "28 ene, 5 feb",
-   "start": "2027-01-28",
-   "end": "2027-02-05",
-   "ranged": false,
-   "dates": [
-    "2027-01-28",
-    "2027-02-05"
-   ],
-   "address": "",
-   "time": "21:00",
-   "price_from": 45000,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2025/07/el-hombre-inesperado-edit-2-222x187.jpg",
-   "description": "Un viaje. Un encuentro impensado. Dos soledades coinciden en un mismo vagón de tren.Sus pensamientos vuelan hasta entrecruzarse en...",
-   "sources": [
-    {
-     "name": "Teatro Broadway",
-     "url": "https://teatrobroadwayrosario.com/cartelera/877/el-hombre-inesperado"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/el-hombre-inesperado/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.94396,
-     -60.63956
     ]
    ]
   },
@@ -5733,42 +5650,6 @@
    ]
   },
   {
-   "id": "5e6eb4fb20",
-   "title": "«Chungo»",
-   "category": "teatro",
-   "categories": [
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Astengo",
-   "date_text": "Viernes 5 de febrero",
-   "start": "2027-02-05",
-   "end": "2027-02-05",
-   "ranged": false,
-   "dates": [
-    "2027-02-05"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/09/chungo-1-222x187.jpg",
-   "description": "El reconocido actor español Luis Zahera, ganador de dos Premios Goya y protagonista de grandes producciones internacionales llega a...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/chungo/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.94557,
-     -60.63967
-    ]
-   ]
-  },
-  {
    "id": "5c2d7f5e78",
    "title": "Cine sobre las vías en Febrero",
    "category": "cine",
@@ -5803,12 +5684,11 @@
    ]
   },
   {
-   "id": "5407028dce",
-   "title": "«Extremos»",
-   "category": "teatro",
+   "id": "c10ee0c015",
+   "title": "EXTREMOS",
+   "category": "eventos",
    "categories": [
-    "eventos",
-    "teatro"
+    "eventos"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
@@ -5823,19 +5703,15 @@
    "time": "21:00",
    "price_from": 40000,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/12/extremos-teatro-1-222x187.jpg",
-   "description": "Todo comienza cuando Ana es sorprendida en su casa de campo por un desconocido, y la situación escala rápidamente....",
+   "image": "",
+   "description": "",
    "sources": [
     {
      "name": "Teatro Broadway",
      "url": "https://teatrobroadwayrosario.com/cartelera/878/extremos"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/extremos/"
     }
    ],
-   "feed": "Rosario en Cartel",
+   "feed": "Teatro Broadway",
    "coords": [
     [
      -32.94396,
@@ -5913,42 +5789,6 @@
    ],
    "feed": "Qué Hacemos",
    "coords": []
-  },
-  {
-   "id": "2cef82287b",
-   "title": "La K’onga",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Anfiteatro Municipal «Humberto de Nito»",
-   "date_text": "Viernes 19 de febrero",
-   "start": "2027-02-19",
-   "end": "2027-02-19",
-   "ranged": false,
-   "dates": [
-    "2027-02-19"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2021/08/la-konga-2025-222x187.jpg",
-   "description": "Desde Córdoba y con más de dos décadas de trayectoria, Pablo Tamagnini, Diego Granadé y Nelson Aguirre llevaron el...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/la-konga-2027/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.95795,
-     -60.62241
-    ]
-   ]
   },
   {
    "id": "cc88b2eeab",
@@ -6128,15 +5968,15 @@
    ]
   },
   {
-   "id": "9647befb92",
-   "title": "«Las Chicas de la Culpa»",
+   "id": "31fe76528b",
+   "title": "Las Chicas de la Culpa",
    "category": "teatro",
    "categories": [
     "teatro"
    ],
    "plan": "cultura",
    "venue": "Teatro Astengo",
-   "date_text": "Lunes 8 de marzo",
+   "date_text": "8 mar",
    "start": "2027-03-08",
    "end": "2027-03-08",
    "ranged": false,
@@ -6147,29 +5987,25 @@
    "time": "20:30",
    "price_from": 63300,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2021/08/las-chicas-de-la-culpa-2021-2-222x187.jpg",
-   "description": "Fernanda Metilli, Connie Ballarini, Malena Guinzburg y Natalia Carulias salen de gira con el éxito que agota entradas desde...",
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/chicasculpa-_960x400.png",
+   "description": "¡¡El éxito de comedia vuelve a ROSARIO para seguir viviendo una fiesta en cada función!!",
    "sources": [
     {
      "name": "Ticketek",
      "url": "https://www.ticketek.com.ar/las-chicas-de-la-culpa/teatro-astengo"
     },
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/las-chicas-de-la-culpa/"
-    },
-    {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/las-chicas-de-la-culpa-85986"
     }
    ],
-   "feed": "Rosario en Cartel",
    "coords": [
     [
      -32.94557,
      -60.63967
     ]
-   ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "d7f7cb29d5",
@@ -6201,6 +6037,10 @@
     {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/ha-ash-66411"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/haash-rosario-tickets-12-03-2027/event/777133"
     }
    ],
    "coords": [
@@ -6212,15 +6052,15 @@
    "feed": "Qué Hacemos"
   },
   {
-   "id": "b942674839",
+   "id": "302515a868",
    "title": "BOM",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "Metropolitano",
-   "date_text": "Sábado 13 de marzo",
+   "venue": "Metropolitano Rosario",
+   "date_text": "13 mar",
    "start": "2027-03-13",
    "end": "2027-03-13",
    "ranged": false,
@@ -6231,16 +6071,12 @@
    "time": "21:00",
    "price_from": null,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/12/BOM-Prensa-222x187.jpg",
-   "description": "El nuevo proyecto musical de Lali y Miranda!, sale a la pista para presentar en vivo su álbum debut,...",
+   "image": "https://photos.bandsintown.com/large/26885578.jpeg",
+   "description": "LALI + Miranda! // Miranda! + Lali: los artistas más influyentes del pop argentino se corrieron de sus propios universos para construir juntos BOM – BAILAR O MORIR. Lanzaron un álbum de diez canciones, concebido como una declaración de principios y un manifiesto, que pone a la pista de baile en el centro: bailar no como adorno, sino como acto emocional, forma de libertad y celebración de la propia",
    "sources": [
     {
      "name": "TurboEntrada",
      "url": "https://www.turboentrada.com/landing/bom?idEspectaculoCartel=17787&cHashValidacion=795fa5c4d6779a691c71d5afb41450dc6c271154"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/bom/"
     },
     {
      "name": "Bandsintown",
@@ -6251,7 +6087,7 @@
      "url": "https://www.quehacemos.com.ar/eventos/bom-83901"
     }
    ],
-   "feed": "Rosario en Cartel",
+   "feed": "Qué Hacemos",
    "coords": [
     [
      -32.92895,
@@ -6260,15 +6096,15 @@
    ]
   },
   {
-   "id": "4772d635c3",
+   "id": "169fe66ab8",
    "title": "Antonio Orozco",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "La Segunda Seguros Arena",
-   "date_text": "Domingo 14 de marzo",
+   "venue": "L2 ARENA (Formerly Bioceres Arena)",
+   "date_text": "14 mar",
    "start": "2027-03-14",
    "end": "2027-03-14",
    "ranged": false,
@@ -6279,15 +6115,15 @@
    "time": "",
    "price_from": null,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2023/05/Antonio-Orozco-2026-222x187.jpg",
-   "description": "El gran cantautor regresa a la Argentina en el marco de su gira «Tour América Único». Lugar: La Segunda...",
+   "image": "https://cdn.ticketle.net/images/artists/antonio-orozco_5a9a4b4e.jpg?class=hr1920",
+   "description": "",
    "sources": [
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/antonio-orozco/"
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/antonio-orozco-rosario-tickets-14-03-2027/event/809326"
     }
    ],
-   "feed": "Rosario en Cartel",
+   "feed": "Ticketle",
    "coords": []
   },
   {
@@ -6327,15 +6163,15 @@
    ]
   },
   {
-   "id": "76210821fc",
+   "id": "176fd4fb7a",
    "title": "Alejandro Sanz",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "Autódromo Municipal de Rosario",
-   "date_text": "Jueves 18 de marzo",
+   "venue": "Autódromo de Rosario",
+   "date_text": "18 mar",
    "start": "2027-03-18",
    "end": "2027-03-18",
    "ranged": false,
@@ -6346,25 +6182,25 @@
    "time": "21:00",
    "price_from": null,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2016/01/alejandro-sanz-2026-edit-1-222x187.jpg",
-   "description": "El cantautor español regresa a Rosario en el marco de su gira mundial ¿Y ahora qué +? Lugar: Autódromo...",
+   "image": "https://contenidos.entradauno.com/cache/imagenes/productos/sanz_1583x380px_0e888846-6cbc-417c-b258-7619f54df036.jpeg",
+   "description": "",
    "sources": [
     {
      "name": "TurboEntrada",
      "url": "https://turboentrada.com/landing/alejandro-sanz?idEspectaculoCartel=17795&cHashValidacion=c6bf467605c5dd49bec833833edf2bd0bd1322e2"
     },
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/alejandro-sanz-2027/"
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/alejandro-sanz-rosario-tickets-18-03-2027/event/830488"
     }
    ],
-   "feed": "Rosario en Cartel",
    "coords": [
     [
      -32.90843,
      -60.74926
     ]
-   ]
+   ],
+   "feed": "TurboEntrada"
   },
   {
    "id": "821b136a49",
@@ -6479,51 +6315,15 @@
    "feed": "Qué Hacemos"
   },
   {
-   "id": "ceb2f9fa14",
-   "title": "Paralamas + Nonpalidece",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Metropolitano",
-   "date_text": "Viernes 26 de marzo",
-   "start": "2027-03-26",
-   "end": "2027-03-26",
-   "ranged": false,
-   "dates": [
-    "2027-03-26"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/09/Paralamas-Nonpa-1-222x187.jpg",
-   "description": "Ambas formaciones se encuentran por primera vez en un mismo escenario para protagonizar una noche histórica. Un encuentro que...",
-   "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/paralamas-nonpalidece/"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.92898,
-     -60.67046
-    ]
-   ]
-  },
-  {
-   "id": "73b4be3e32",
+   "id": "818114e065",
    "title": "Divididos",
    "category": "musica",
    "categories": [
     "musica"
    ],
    "plan": "cultura",
-   "venue": "Anfiteatro Municipal «Humberto de Nito»",
-   "date_text": "Sábado 27 de marzo",
+   "venue": "Anfiteatro Humberto de Nito",
+   "date_text": "27 mar",
    "start": "2027-03-27",
    "end": "2027-03-27",
    "ranged": false,
@@ -6534,13 +6334,9 @@
    "time": "09:00",
    "price_from": null,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/01/divididos-2018-final-222x187.jpg",
-   "description": "La aplanadora confirmó que en 2027 realizará una gira en formato sinfónico, una propuesta inédita que llevará sus canciones...",
+   "image": "https://photos.bandsintown.com/large/26849557.jpeg",
+   "description": "Divididos en vivo en Anfiteatro Humberto de Nito, Rosario.",
    "sources": [
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/divididos-2027/"
-    },
     {
      "name": "Bandsintown",
      "url": "https://www.bandsintown.com/e/109211185-divididos-at-anfiteatro-humberto-de-nito"
@@ -6548,15 +6344,19 @@
     {
      "name": "Qué Hacemos",
      "url": "https://www.quehacemos.com.ar/eventos/divididos-82884"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/divididos-rosario-tickets-27-03-2027/event/829018"
     }
    ],
-   "feed": "Rosario en Cartel",
    "coords": [
     [
      -32.95787,
      -60.62224
     ]
-   ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "7dfeb038b5",
@@ -6671,6 +6471,46 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "06ed97b9bf",
+   "title": "Las Gratitudes",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Astengo",
+   "date_text": "17 abr",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "ranged": false,
+   "dates": [
+    "2027-04-17"
+   ],
+   "address": "Mitre 754, Rosario , Santa Fe",
+   "time": "20:00",
+   "price_from": 57500,
+   "free": false,
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/las_gratitudes-960x400.png",
+   "description": "",
+   "sources": [
+    {
+     "name": "Ticketek",
+     "url": "https://www.ticketek.com.ar/las-gratitudes/teatro-astengo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/las-gratitudes-73096"
+    }
+   ],
+   "coords": [
+    [
+     -32.94557,
+     -60.63967
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "df163d8b2c",
    "title": "Lucas Cervetti",
    "category": "musica",
@@ -6711,51 +6551,6 @@
    "feed": "Qué Hacemos"
   },
   {
-   "id": "a7319f0d2d",
-   "title": "«Las Gratitudes»",
-   "category": "teatro",
-   "categories": [
-    "otros",
-    "teatro"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Astengo",
-   "date_text": "Sábado 17 de abril",
-   "start": "2027-04-17",
-   "end": "2027-04-17",
-   "ranged": false,
-   "dates": [
-    "2027-04-17"
-   ],
-   "address": "Mitre 754, Rosario , Santa Fe",
-   "time": "20:00",
-   "price_from": 57500,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/12/Las-gratitudes-teatro-222x187.jpg",
-   "description": "Michka, una mujer mayor que vive en un geriátrico y comienza a perder las palabras, emprende junto a Marie...",
-   "sources": [
-    {
-     "name": "Ticketek",
-     "url": "https://www.ticketek.com.ar/las-gratitudes/teatro-astengo"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/las-gratitudes/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/las-gratitudes-73096"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.94557,
-     -60.63967
-    ]
-   ]
-  },
-  {
    "id": "21f5ddfc8b",
    "title": "Sergio Torres",
    "category": "musica",
@@ -6792,9 +6587,9 @@
    ]
   },
   {
-   "id": "fee5cf119a",
-   "title": "Luis Fonsi",
-   "category": "musica",
+   "id": "599ff98627",
+   "title": "LUIS FONSI",
+   "category": "eventos",
    "categories": [
     "eventos",
     "musica"
@@ -6812,19 +6607,19 @@
    "time": "21:00",
    "price_from": 70000,
    "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/09/luis-fonsi-2024-edit-222x187.jpg",
-   "description": "El artista puertorriqueño creador del hit mundial del momento “Despacito” y una de las voces de Latinoamérica más importantes...",
+   "image": "https://cdn.ticketle.net/images/artists/luis-fonsi_a7b0ed84.jpg?class=hr1920",
+   "description": "",
    "sources": [
     {
      "name": "Teatro Broadway",
      "url": "https://teatrobroadwayrosario.com/cartelera/874/luis-fonsi"
     },
     {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/luis-fonsi-2026/"
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/luis-fonsi-rosario-tickets-19-04-2027/event/842638"
     }
    ],
-   "feed": "Rosario en Cartel",
+   "feed": "Teatro Broadway",
    "coords": [
     [
      -32.94396,
@@ -6877,7 +6672,8 @@
    "title": "RATA BLANCA",
    "category": "eventos",
    "categories": [
-    "eventos"
+    "eventos",
+    "musica"
    ],
    "plan": "cultura",
    "venue": "Teatro Broadway",
@@ -6892,12 +6688,16 @@
    "time": "21:00",
    "price_from": 50000,
    "free": false,
-   "image": "",
+   "image": "https://cdn.ticketle.net/images/artists/rata-blanca_14cdc7d58d72.jpg?class=hr1920",
    "description": "",
    "sources": [
     {
      "name": "Teatro Broadway",
      "url": "https://teatrobroadwayrosario.com/cartelera/879/rata-blanca"
+    },
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/rata-blanca-rosario-tickets-30-04-2027/event/842618"
     }
    ],
    "feed": "Teatro Broadway",
@@ -7339,6 +7139,42 @@
     [
      -32.92522,
      -60.67838
+    ]
+   ]
+  },
+  {
+   "id": "9dc5d0feb6",
+   "title": "Ismael Serrano",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro El Círculo",
+   "date_text": "8 ago",
+   "start": "2027-08-08",
+   "end": "2027-08-08",
+   "ranged": false,
+   "dates": [
+    "2027-08-08"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.ticketle.net/images/artists/ismael-serrano_8c5c298d.jpg?class=hr1920",
+   "description": "",
+   "sources": [
+    {
+     "name": "Ticketle",
+     "url": "https://www.ticketle.com.ar/ismael-serrano-rosario-tickets-08-08-2027/event/844816"
+    }
+   ],
+   "feed": "Ticketle",
+   "coords": [
+    [
+     -32.95258,
+     -60.63507
     ]
    ]
   },
