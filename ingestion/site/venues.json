@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:33:51+00:00",
+ "generated_at": "2026-12-19T14:52:21+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,20 +72,8 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 1,
-   "upcoming": [
-    {
-     "id": "1c12a10718",
-     "title": "Peña de Cantores y Cantoras",
-     "start": "2026-12-18",
-     "date_text": "Viernes · a 23:59 horas",
-     "time": "",
-     "url": "https://www.rosario.gob.ar/inicio/pena-de-cantores-y-cantoras-0",
-     "source": "Agenda municipal",
-     "free": true,
-     "price_from": null
-    }
-   ]
+   "upcoming_count": 0,
+   "upcoming": []
   },
   {
    "id": "mercado-del-patio",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:33:52+00:00",
+ "generated_at": "2026-12-19T14:52:22+00:00",
  "sources": {
   "Agenda municipal": {
    "ok": false,
@@ -7,7 +7,7 @@
   },
   "Rosario en Cartel": {
    "ok": true,
-   "count": 27,
+   "count": 28,
    "sin_fecha": 0
   },
   "Teatro La Comedia": {
@@ -32,7 +32,7 @@
   },
   "Qué Hacemos": {
    "ok": true,
-   "count": 71,
+   "count": 62,
    "sin_fecha": 0
   },
   "Disfruta Rosario": {
@@ -52,12 +52,12 @@
   },
   "Producciones de Acá": {
    "ok": true,
-   "count": 1,
+   "count": 0,
    "sin_fecha": 0
   },
   "Ticketle": {
    "ok": true,
-   "count": 31,
+   "count": 30,
    "sin_fecha": 0
   },
   "Alpogo": {
@@ -814,797 +814,6 @@
    ]
   },
   {
-   "id": "b4a509fd7a",
-   "title": "Avengers: doomsday",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "17 dic, 18 dic, 19 dic, 20 dic, 21 dic, 22 dic, 23 dic, 25 dic, 26 dic, 27 dic, 28 dic, 29 dic, 30 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-30",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6137.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6137"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/avengers-doomsday/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "1870c437ba",
-   "title": "Catupecu Machu",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Vorterix Rosario",
-   "date_text": "17 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "",
-   "description": "",
-   "sources": [
-    {
-     "name": "Ticketle",
-     "url": "https://www.ticketle.com.ar/catupecu-machu-rosario-tickets-17-12-2026/event/836134"
-    }
-   ],
-   "feed": "Ticketle",
-   "coords": [
-    [
-     -32.93361,
-     -60.66963
-    ]
-   ]
-  },
-  {
-   "id": "a5f2a22a42",
-   "title": "Duna: parte tres",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "17 dic, 18 dic, 19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6079.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/duna-parte-tres/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "37c4ac4eee",
-   "title": "Fito Paez",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Anfiteatro Municipal «Humberto de Nito»",
-   "date_text": "17, 19 y 20 de diciembre",
-   "start": "2026-12-17",
-   "end": "2026-12-20",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "address": "Avenida Diario La Capital 1750, 2000, Rosario",
-   "time": "21:00",
-   "price_from": 90000,
-   "free": false,
-   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2017/11/Fito-Paez-2026-ByN-1-222x187.jpg",
-   "description": "Una noche de celebración, con un recorrido por las canciones que marcaron su historia y que, desde hace décadas,...",
-   "sources": [
-    {
-     "name": "AllAccess",
-     "url": "https://www.allaccess.com.ar/event/fito-paez-en-rosario"
-    },
-    {
-     "name": "AllAccess",
-     "url": "https://www.allaccess.com.ar/"
-    },
-    {
-     "name": "Rosario en Cartel",
-     "url": "https://www.rosarioencartel.com.ar/fito-paez-2026-anfi/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-76289"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-75529"
-    }
-   ],
-   "feed": "Rosario en Cartel",
-   "coords": [
-    [
-     -32.95787,
-     -60.62224
-    ]
-   ]
-  },
-  {
-   "id": "981f5a8cef",
-   "title": "Fonso",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Refi Comunidad",
-   "date_text": "17 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "Vélez Sársfield 641",
-   "time": "20:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://photos.bandsintown.com/large/17531877.jpeg",
-   "description": "Fonso en vivo en Refi Comunidad, Rosario.",
-   "sources": [
-    {
-     "name": "Bandsintown",
-     "url": "https://www.bandsintown.com/e/109154185-fonso-at-refi-comunidad"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fonso-78251"
-    }
-   ],
-   "coords": [
-    [
-     -32.92491,
-     -60.67276
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "964d862b34",
-   "title": "Hechizo: Bienvenidos a Hexe",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "17 dic, 18 dic, 19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "c43b86a4ca",
-   "title": "Hysteria en cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Jueves · 20 horas",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Hysteria-gestor.jpg.webp?itok=4vhlOu0I",
-   "description": "Cuando se encuentra un Corán quemado en el plató de una película, el equipo se ve envuelto en el caos. Atrapada en el fuego cruzado de las acusaciones, la becaria Elif se ve arrastrada a un peligroso juego de secretos y mentiras.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/hysteria-en-cine-lumiere"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
-    ]
-   ]
-  },
-  {
-   "id": "5e0fed70ac",
-   "title": "Jueves de Mapu Vol. 2",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Mapu",
-   "date_text": "17 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "",
-   "time": "21:30",
-   "price_from": 10000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-840799-rec.jpg",
-   "description": "Jueves de Mapu Vol. 2 en Mapu",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/jueves-de-mapu-vol-2"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/jueves-de-mapu-vol-2-85906"
-    }
-   ],
-   "coords": [
-    [
-     -32.88094,
-     -60.68706
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "b490c38f93",
-   "title": "La nueva Focker",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "17 dic, 18 dic, 19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "20:05 / 22:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "3067e20b5b",
-   "title": "Los Juegos del Hambre: amanecer en la cosecha",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "17 dic, 18 dic, 19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-23",
-   "ranged": false,
-   "dates": [
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:30 / 15:50 / 19:05 / 22:20",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "3f8b1885ab",
-   "title": "Noche de Costa Alta",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Avenida Eudoro Carrasco, de David Peña a Galicia",
-   "date_text": "Jueves · a 22 horas",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/costa%20alta.jpeg.webp?itok=tFhPCdan",
-   "description": "El DJ Edgardo Mancinelli llega a Costa Alta para poner a bailar al barrio, con una selección para todas las edades.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/noche-de-costa-alta"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "d89313a465",
-   "title": "Tin Roig",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Puerto Limón Bar",
-   "date_text": "17 dic",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "ranged": false,
-   "dates": [
-    "2026-12-17"
-   ],
-   "address": "Ituzaingó 373",
-   "time": "20:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://photos.bandsintown.com/large/26923618.jpeg",
-   "description": "Show íntimo y en banda, con invitados especiales + sorpresas!🎤 Haciendo todas las canciones de mi nuevo disco 📀✨𝐃𝐎𝐁𝐋𝐄 𝐂𝐔𝐄𝐑𝐎 y más! Te esperamos!",
-   "sources": [
-    {
-     "name": "Bandsintown",
-     "url": "https://www.bandsintown.com/e/109248653-tin-roig-at-puerto-limon-bar"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/tin-roig-84420"
-    }
-   ],
-   "coords": [
-    [
-     -32.96264,
-     -60.63143
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "8121896876",
-   "title": "18/12 MARIO PEREYRA - DECADA DISCO",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "DECADA DISCO",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "",
-   "time": "21:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-819809-rec.jpg",
-   "description": "18/12 MARIO PEREYRA - DECADA DISCO en DECADA DISCO",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/611-mario-pereyra-decada-disco"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/18-12-mario-pereyra-decada-disco-74957"
-    }
-   ],
-   "coords": [
-    [
-     -32.93662,
-     -60.6699
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "889877e778",
-   "title": "Araujo - Leys Casa Ríos",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Casa Rios",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Carlos Pellegrini 1657",
-   "time": "21:00",
-   "price_from": 10000,
-   "free": false,
-   "image": "https://imagenes.alpogo.com/eventos/a3599dd4-0f55-407e-8185-7b29c6a3cfc6.webp",
-   "description": "El cantante y compositor Jorge Araujo, presenta una mirada diferente de sus canciones junto al baterista solista Alex Leys. En el marco de su gira 2026 que los lleva a recorrer gran parte de Argentina, los reconocidos músicos argentinos presentan en la conocida Casa Ríos de la localidad de Funes, Santa Fe, su show a dúo reinterpretando las canciones de Araujo con la particular mirada percusiva ...",
-   "sources": [
-    {
-     "name": "Alpogo",
-     "url": "https://alpogo.com/evento/araujo-leys-casa-rios-30168"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/araujo-leys-casa-rios-77812"
-    }
-   ],
-   "coords": [
-    [
-     -32.91635,
-     -60.81017
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "a2e714068c",
-   "title": "CIELO RAZZO DESPIDE EL 2026 EN ROSARIO",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "La Sala De Las Artes",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Suipacha Bis 98",
-   "time": "20:00",
-   "price_from": 18,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/12/d9ec5019-e46f-45d8-8412-b75a56ae0548.jpg",
-   "description": "CIELO RAZZO DESPIDE EL 2026 EN ROSARIO en La Sala De Las Artes",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/CIELO-RAZZO-DESPIDE-EL-2026-EN-ROSARIO/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/cielo-razzo-despide-el-2026-en-rosario-84652"
-    }
-   ],
-   "coords": [
-    [
-     -32.02544,
-     -61.20606
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "9b5c6526f2",
-   "title": "CLOSING SEASON 2026 - SPICY ROOM",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Av. Carlos Pellegrini 1584",
-   "time": "22:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://gppfuletdjrldbxoakqb.supabase.co/storage/v1/object/public/event_photos/1794581934972-",
-   "description": "⚡ CLOSING SEASON 2026 Cerramos el año como queríamos! Por primera vez en Rosario, SPICY presenta: 💥 FRAN GARAY, luego de su gira por Europa y Sri Lanka se estará presentando en nuestro club A cargo del warm up: MARCO MONTAPPONI, un artista que viene dando que hablar en cuanto a sus nuevas producciones y sets Completan line up: FARID b2b JUANI CAFFA, 2 artistas de la ciudad con mucho potencial y un",
-   "sources": [
-    {
-     "name": "Getdogma.app",
-     "url": "https://getdogma.app/web/event/jauK7LuUi6KL"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/closing-season-2026-spicy-room-78883"
-    }
-   ],
-   "coords": [
-    [
-     -32.9559,
-     -60.64754
-    ]
-   ],
-   "genre_hints": [
-    "electronica"
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "64bc77871f",
-   "title": "Concierto celebración del \"Coro Voces de Alberdi\"",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Biblioteca Argentina Dr. Juan Álvarez",
-   "date_text": "Viernes · a 20 horas",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "ROCA PTE. JULIO ARGENTINO 731",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Coro-Voces-de-Alberdi.-En-la-Biblioteca-Argentina-Dr.-Juan-%C3%81lvarez.png.webp?itok=VMAp3JhQ",
-   "description": "En la Sala de lectura Alfredo Lovell, ubicada en la planta baja de la Biblioteca Argentina Dr. Juan Álvarez, el «Coro Voces de Alberdi» celebrará sus 30 años con la presentación del concierto «Un viaje por la música popular latinoamericana», con músicos y bailarines invitados. Declarado de Interés Municipal (Decreto 71477).",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/concierto-celebracion-del-coro-voces-de-alberdi"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.94429,
-     -60.64474
-    ]
-   ]
-  },
-  {
-   "id": "d4a72fa9bf",
-   "title": "DESTINO DE FURIA Homenaje a SODA STEREO",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "QSR Que Sea Rock",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "",
-   "time": "00:30",
-   "price_from": 15000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-828886-rec.jpg",
-   "description": "DESTINO DE FURIA Homenaje a SODA STEREO en QSR Que Sea Rock",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/destino-de-furia-homenaje-a-soda-stereo"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/destino-de-furia-homenaje-a-soda-stereo-79104"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "1479f30b5b",
-   "title": "El Gordo Tramposo",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "1927 Multiespacio",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Av. Casey 435",
-   "time": "23:00",
-   "price_from": 15000,
-   "free": false,
-   "image": "https://imagenes.alpogo.com/eventos/8fc8ca5f-d2cf-4670-8e65-c5c0839eb015.webp",
-   "description": "Última fiesta Ricotera del año",
-   "sources": [
-    {
-     "name": "Alpogo",
-     "url": "https://alpogo.com/evento/el-gordo-tramposo-30448"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/el-gordo-tramposo-81334"
-    }
-   ],
-   "coords": [
-    [
-     -32.92912,
-     -60.79614
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
    "id": "e4d6298d09",
    "title": "Emergentes 2026 en el CEC",
    "category": "muestras",
@@ -1674,447 +883,6 @@
    ]
   },
   {
-   "id": "576e5943f7",
-   "title": "Experiencia Monopatín – COSTA NUEVA",
-   "category": "deporte",
-   "categories": [
-    "deporte"
-   ],
-   "plan": "recreacion",
-   "venue": "Ente Turístico Rosario (ETuR)",
-   "date_text": "Viernes · 18 horas",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "BELGRANO GRAL. MANUEL 698",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/Experiencia%20Monopat%C3%ADn%20-%20Costa%20Nueva_0.jpeg.webp?itok=Faz17xyn",
-   "description": "Desde el Ente Turístico Rosario ofrecemos esta experiencia sustentable recorriendo en monopatines eléctricos la Costa Nueva donde se visitan los lugares más icónicos de dicha zona directamente emparentadas con los orígenes de Rosario.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/experiencia-monopatin-costa-nueva-4"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "0f36822ace",
-   "title": "FESTIVAL NXT",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Güemes",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Güemes 2808",
-   "time": "20:00",
-   "price_from": 18,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/11/IMG_6578.PNG",
-   "description": "FESTIVAL NXT en Centro Cultural Güemes",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/FESTIVAL-NXT/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/festival-nxt-82476"
-    }
-   ],
-   "coords": [
-    [
-     -32.9317,
-     -60.65898
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "fb7c5e9c8e",
-   "title": "FESTIVAL REPOSERA",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Mística.QTP",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Riccheri 340",
-   "time": "20:00",
-   "price_from": 7000,
-   "free": false,
-   "image": "https://imagenes.alpogo.com/eventos/ab389774-4784-4917-82a0-b2496aa5e67d.webp",
-   "description": "Mi Primer Grand Prix + Pretoria + Luzseñal + Club Forestal",
-   "sources": [
-    {
-     "name": "Alpogo",
-     "url": "https://alpogo.com/evento/festival-reposera-30423"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/festival-reposera-81330"
-    }
-   ],
-   "coords": [
-    [
-     -32.93667,
-     -60.66162
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "9265bb06b5",
-   "title": "FIEBRE FIESTA en TAURA ROSARIO 18/12",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "TAURA",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Comunidad Foral de Navarra 80, Rosario",
-   "time": "",
-   "price_from": 9000,
-   "free": false,
-   "image": "https://images.venti.live/user-images/1794960856800-lg.jpg",
-   "description": "VUELVE TU FIESTA DE REGGAETON VIEJO FAVORITA A TAURA ROSARIO PARA CERRAR EL AÑO❤️‍🔥 🌡️ VIERNES 18/12 FIEBRE EN 📍TAURA (NAVARRO 80) PERREO TODA LA NOCHE ❤️‍🔥 OLD SCHOOL REGGAETON, NADA DE REMIX, 100% VIEJA ESCUELA: LOS RECUERDOS SON PARA SIEMPRE, Y LAS NOCHES EN FIEBRE TAMBIÉN. Las entradas anticipadas son válidas para ingresar hasta 2:30 AM. POR MESAS VIP COMUNICARSE AL: 11 7035 0190 OTRA NOCHE A ",
-   "sources": [
-    {
-     "name": "Venti",
-     "url": "https://venti.com.ar/evento/fiebre-fiesta-en-taura-rosario-18-12"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fiebre-fiesta-en-taura-rosario-18-12-80564"
-    }
-   ],
-   "coords": [
-    [
-     -32.95106,
-     -60.62637
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "4a69ad7cb5",
-   "title": "GIORGIA ANGIULI",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "La Segunda Seguros Arena",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Av. Córdoba 3475",
-   "time": "22:00",
-   "price_from": 18,
-   "free": false,
-   "image": "https://entradaplay.com/media/imagenes_eventos/home/2026/11/2677508d-05e2-43cc-8d65-69fe378b779d.jpg",
-   "description": "GIORGIA ANGIULI en La Segunda Seguros Arena",
-   "sources": [
-    {
-     "name": "Entradaplay",
-     "url": "https://entradaplay.com/GIORGIA-ANGIULI/"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/giorgia-angiuli-82477"
-    }
-   ],
-   "coords": [
-    [
-     -32.91826,
-     -60.83152
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "7df301dd8d",
-   "title": "LA MALA - VIERNES 18 DE DICIEMBRE",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Club Mercury",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "",
-   "time": "23:30",
-   "price_from": 7000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/viernes-de-goteo-en-mercu-18-de-diciembre-588113-rec.jpg",
-   "description": "LA MALA - VIERNES 18 DE DICIEMBRE en Club Mercury",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/la-mala-viernes-18-de-diciembre"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/la-mala-viernes-18-de-diciembre-82078"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "01cae4d610",
-   "title": "Muestra/talleres Colegas",
-   "category": "muestras",
-   "categories": [
-    "muestras"
-   ],
-   "plan": "recreacion",
-   "venue": "Centro Cultural Parque de España / AECI",
-   "date_text": "Del 18 al 19 de diciembre · Viernes · 19 horas",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "SARMIENTO DOMINGO FAUSTIN 101",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-10/Muestra%20CCPE.png.webp?itok=EBvuF1BI",
-   "description": "El viernes 30 de octubre, de 19 a 24 hs, en el marco de la Noche de Museos Abiertos, se inaugura en el Centro Cultural Parque de España la muestra Colegas. Prácticas colectivas de tejido expandido, curada por Analía Solomonoff.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/muestratalleres-colegas"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": []
-  },
-  {
-   "id": "251f92c25c",
-   "title": "NEW SEASON / SUMMER ZETA",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Güemes 2607",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Güemes 2607, Rosario",
-   "time": "",
-   "price_from": 2500,
-   "free": false,
-   "image": "https://images.venti.live/user-images/1797208422006-lg.jpg",
-   "description": "Evento en Venti: NEW SEASON / SUMMER ZETA",
-   "sources": [
-    {
-     "name": "Venti",
-     "url": "https://venti.com.ar/evento/new-season-summer-zeta"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/new-season-summer-zeta-86005"
-    }
-   ],
-   "coords": [
-    [
-     -32.93239,
-     -60.65631
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "24cd16bbfc",
-   "title": "Navidad",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Teatro Astengo",
-   "date_text": "18 dic, 19 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-19",
-   "ranged": false,
-   "dates": [
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "address": "Mitre 754, Rosario , Santa Fe",
-   "time": "20:30",
-   "price_from": 14250,
-   "free": false,
-   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/navidad_astengo-_960x400.png",
-   "description": "Esta Navidad llega a Rosario “Navidad, en busca del regalo perdido”, un musical para toda la familia lleno de color, música, bailarines y emoción.",
-   "sources": [
-    {
-     "name": "Ticketek",
-     "url": "https://www.ticketek.com.ar/navidad/teatro-astengo"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/navidad-55418"
-    }
-   ],
-   "coords": [
-    [
-     -32.94557,
-     -60.63967
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "1c12a10718",
-   "title": "Peña de Cantores y Cantoras",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural La Casa del Tango",
-   "date_text": "Viernes · a 23:59 horas",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "ILLIA PTE. ARTURO U. 1750",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2024-03/2%20pe%C3%B1a%20de%20cantores%20.jpg.webp?itok=P4GCjkW5",
-   "description": "Un espacio para los cantores y las cantoras de tango de la ciudad en la programación mensual de La Casa del Tango. Con la participación de cantantes y músicos invitados.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/pena-de-cantores-y-cantoras-0"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [],
-   "venue_id": "casa-del-tango"
-  },
-  {
-   "id": "9dfc78be11",
-   "title": "ROUND 2 - VIERNES DE HIPÓDROMO",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "HIPODROMO DE ROSARIO",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "",
-   "time": "23:30",
-   "price_from": 5000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/round-2-viernes-de-hipodromo-587688-rec.jpg",
-   "description": "ROUND 2 - VIERNES DE HIPÓDROMO en HIPODROMO DE ROSARIO",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/round-2-viernes-de-hipodromo"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/round-2-viernes-de-hipodromo-85915"
-    }
-   ],
-   "coords": [
-    [
-     -32.95976,
-     -60.66189
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "2027973ea5",
-   "title": "Revirá - Samsara - Punto Zero",
-   "category": "musica",
-   "categories": [
-    "musica"
-   ],
-   "plan": "cultura",
-   "venue": "Somos Música",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Rosario, Santa Fe",
-   "time": "20:00",
-   "price_from": 9500,
-   "free": false,
-   "image": "https://serv1.evento-simple.com/imagenes/productores/206/eventos/169/8ac86e5a95194d7e87a14da67e452c44_xl.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Producciones de Acá",
-     "url": "https://ticketera.produccionesdeaca.com/eventos/revira-samsara-punto-zero-e169"
-    }
-   ],
-   "feed": "Producciones de Acá",
-   "coords": []
-  },
-  {
    "id": "b099e7d18c",
    "title": "Rosario al sur: miradas sobre el paisaje y la identidad del Distrito Sur de Rosario",
    "category": "muestras",
@@ -2142,117 +910,6 @@
    ],
    "feed": "Agenda municipal",
    "coords": []
-  },
-  {
-   "id": "0005565188",
-   "title": "SOMOS PEÑA",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "PAGO DEL SUR- Av. San Martin 4621 -Rosario",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "Av. San Martín 4621",
-   "time": "23:00",
-   "price_from": 5000,
-   "free": false,
-   "image": "https://dihumtyjgd1xy.cloudfront.net/public/organizations/9wNa1tz9C/events/IAxw9KY6p/main-ubWl.jpeg",
-   "description": "SOMOS PEÑA edición PAGO DEL SUR - VENI A CANTAR Y DISFRUTAR UNA NOCHE INOLVIDABLE DE AMIGOS KARAOKE 🎤-MIC ABIERTO -ANIMACION - DJ",
-   "sources": [
-    {
-     "name": "Qrticket",
-     "url": "https://qrticket.app/e/SOMOS-PENA-4"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/somos-pena-7132"
-    }
-   ],
-   "coords": [
-    [
-     -32.9858,
-     -60.64571
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "e7058724dd",
-   "title": "SPICY ROOM - FRAN GARAY",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "HI FI STUDIO",
-   "date_text": "18 dic",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "",
-   "time": "22:00",
-   "price_from": 7000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-821759-rec.jpg",
-   "description": "SPICY ROOM - FRAN GARAY en HI FI STUDIO",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/spicy-room-fran-garay"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/spicy-room-fran-garay-76900"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "d3e3a5e3f3",
-   "title": "Terror en VHS: Edición Terror navideño en Cine Lumière",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Centro Cultural Cine Lumière",
-   "date_text": "Viernes · 20 horas",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "ranged": false,
-   "dates": [
-    "2026-12-18"
-   ],
-   "address": "VELEZ SARSFIELD DALMACIO 1027",
-   "time": "",
-   "price_from": null,
-   "free": true,
-   "image": "https://www.rosario.gob.ar/inicio/sites/default/files/styles/colorbox_modal/public/2026-12/VHS-plantilla-gestor.jpg.webp?itok=V2dQun3Z",
-   "description": "En Cine Lumière el último viernes presentamos 3 películas analógicas y no canónicas de Terror en VHS.El público en sala vota qué película se proyectará en pantalla grande desde la videocasetera.",
-   "sources": [
-    {
-     "name": "Agenda municipal",
-     "url": "https://www.rosario.gob.ar/inicio/terror-en-vhs-edicion-terror-navideno-en-cine-lumiere"
-    }
-   ],
-   "feed": "Agenda municipal",
-   "coords": [
-    [
-     -32.92522,
-     -60.67838
-    ]
-   ]
   },
   {
    "id": "a00cabf2e1",
@@ -2365,6 +1022,67 @@
     ]
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "b4a509fd7a",
+   "title": "Avengers: doomsday",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "19 dic, 20 dic, 21 dic, 22 dic, 23 dic, 25 dic, 26 dic, 27 dic, 28 dic, 29 dic, 30 dic",
+   "start": "2026-12-19",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6137.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6137"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/avengers-doomsday/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
   },
   {
    "id": "d20fc62403",
@@ -2559,6 +1277,54 @@
     [
      -32.91826,
      -60.83152
+    ]
+   ]
+  },
+  {
+   "id": "a5f2a22a42",
+   "title": "Duna: parte tres",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6079.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/duna-parte-tres/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
     ]
    ]
   },
@@ -2809,6 +1575,108 @@
    "coords": []
   },
   {
+   "id": "37c4ac4eee",
+   "title": "Fito Paez",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Anfiteatro Municipal «Humberto de Nito»",
+   "date_text": "19, 20 y 22 de diciembre",
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-22"
+   ],
+   "address": "Avenida Diario La Capital 1750, 2000, Rosario",
+   "time": "21:00",
+   "price_from": 90000,
+   "free": false,
+   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2017/11/Fito-Paez-2026-ByN-1-222x187.jpg",
+   "description": "Una noche de celebración, con un recorrido por las canciones que marcaron su historia y que, desde hace décadas,...",
+   "sources": [
+    {
+     "name": "AllAccess",
+     "url": "https://www.allaccess.com.ar/"
+    },
+    {
+     "name": "AllAccess",
+     "url": "https://www.allaccess.com.ar/event/fito-paez-en-rosario"
+    },
+    {
+     "name": "Rosario en Cartel",
+     "url": "https://www.rosarioencartel.com.ar/fito-paez-2026-anfi/"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-75529"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/fito-paez-76291"
+    }
+   ],
+   "feed": "Rosario en Cartel",
+   "coords": [
+    [
+     -32.95787,
+     -60.62224
+    ]
+   ]
+  },
+  {
+   "id": "964d862b34",
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
    "id": "d1172521d5",
    "title": "LA en Cine Lumière",
    "category": "cine",
@@ -2879,6 +1747,46 @@
    ]
   },
   {
+   "id": "b490c38f93",
+   "title": "La nueva Focker",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "20:05 / 22:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
    "id": "5e5d2a329b",
    "title": "Los Abuelos De La Nada",
    "category": "musica",
@@ -2911,6 +1819,46 @@
     [
      -33.01121,
      -60.66248
+    ]
+   ]
+  },
+  {
+   "id": "3067e20b5b",
+   "title": "Los Juegos del Hambre: amanecer en la cosecha",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "19 dic, 20 dic, 21 dic, 22 dic, 23 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-23",
+   "ranged": false,
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "12:30 / 15:50 / 19:05 / 22:20",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
     ]
    ]
   },
@@ -2982,6 +1930,46 @@
    ]
   },
   {
+   "id": "24cd16bbfc",
+   "title": "Navidad",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Astengo",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "Mitre 754, Rosario , Santa Fe",
+   "time": "20:30",
+   "price_from": 14250,
+   "free": false,
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/navidad_astengo-_960x400.png",
+   "description": "Esta Navidad llega a Rosario \"Navidad, en busca del regalo perdido\", un musical para toda",
+   "sources": [
+    {
+     "name": "Ticketek",
+     "url": "https://www.ticketek.com.ar/navidad/teatro-astengo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/navidad-80753"
+    }
+   ],
+   "coords": [
+    [
+     -32.94557,
+     -60.63967
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "d5956612c5",
    "title": "Piti Fernandez",
    "category": "musica",
@@ -3039,7 +2027,7 @@
    ],
    "address": "",
    "time": "23:30",
-   "price_from": 2900,
+   "price_from": 7900,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/-835112-rec.jpg",
    "description": "ROUGE FT. CIUDAD MOSTRICIA en capitan",
@@ -3058,6 +2046,49 @@
      -32.95188,
      -60.63726
     ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
+   "id": "d99c34261d",
+   "title": "Residentes x Fun House",
+   "category": "musica",
+   "categories": [
+    "musica"
+   ],
+   "plan": "cultura",
+   "venue": "Feuer",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "",
+   "time": "21:00",
+   "price_from": null,
+   "free": true,
+   "image": "https://gppfuletdjrldbxoakqb.supabase.co/storage/v1/object/public/event_photos/1797372496740-",
+   "description": "SÁBADO 19 SAMPLER Mina Nico Maseda 📆 Jueves a partir de las 20:00h 📆 Viernes y sábado a partir de las 21:00h 🍕 Pizza y fainá. 🍸 Happy hour hasta las 23:00hs | Ingreso sin cargo sujeto a capacidad",
+   "sources": [
+    {
+     "name": "Getdogma.app",
+     "url": "https://getdogma.app/web/event/DUEAF3RGOOeP"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/residentes-x-fun-house-86644"
+    }
+   ],
+   "coords": [
+    [
+     -32.94474,
+     -60.63452
+    ]
+   ],
+   "genre_hints": [
+    "electronica"
    ],
    "feed": "Qué Hacemos"
   },
@@ -3157,7 +2188,7 @@
    "price_from": 12000,
    "free": false,
    "image": "https://images.venti.live/user-images/1796142387094-lg.jpg",
-   "description": "Evento en Venti: SURREALISMO SHOWCASE @ SWITCH CLUB",
+   "description": "19.12 — SWITCH x SURREALISMO ⛓️‍💥 Surrealismo toma el club con un showcase de principio a fin. Vitti Alonso • FGL • Tincho Raffo & Valentti • Raffa Otero & Jere Nicola Una fecha para dejarse llevar por el sonido y vivir Switch desde otro lugar. ↘ Tickets disponibles. Nos vemos en el club 🖤",
    "sources": [
     {
      "name": "Venti",
@@ -3175,6 +2206,41 @@
     ]
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "d122f44bde",
+   "title": "TESORO - SOLO VARONES - SABADO 19 DE DICIEMBRE",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Club Mercury",
+   "date_text": "19 dic",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "ranged": false,
+   "dates": [
+    "2026-12-19"
+   ],
+   "address": "",
+   "time": "23:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/tesoro-solo-varones-sabado-19-de-diciembre-588289-rec.jpg",
+   "description": "TESORO - SOLO VARONES - SABADO 19 DE DICIEMBRE en Club Mercury",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/tesoro-solo-varones-sabado-19-de-diciembre"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/tesoro-solo-varones-sabado-19-de-diciembre-87044"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": []
   },
   {
    "id": "4a44ee4976",
@@ -3660,6 +2726,46 @@
    ]
   },
   {
+   "id": "fbe01a9fe7",
+   "title": "SERRAT & CÍA",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Bar El Cairo",
+   "date_text": "20 dic",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "ranged": false,
+   "dates": [
+    "2026-12-20"
+   ],
+   "address": "",
+   "time": "21:00",
+   "price_from": 15000,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/serrat-cia-588988-rec.jpg",
+   "description": "SERRAT & CÍA en Bar El Cairo",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/serrat-cia"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/serrat-cia-87073"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": [
+    [
+     -32.94499,
+     -60.63797
+    ]
+   ]
+  },
+  {
    "id": "f3f777707d",
    "title": "Sonofílmica. Música para ver en Cine Lumière",
    "category": "cine",
@@ -3930,7 +3036,7 @@
    ],
    "address": "Güemes 2607, Rosario",
    "time": "",
-   "price_from": 5000,
+   "price_from": 8300,
    "free": false,
    "image": "https://images.venti.live/user-images/1793571718292-lg.jpg",
    "description": "Jueves 24.12 • El Club presenta: Zeta Christmas✨ Nos encontramos en nuestra esquina favorita para vivir una de las noches más especiales del año: una pista encendida para bailar hasta el amanecer y la Terrazita como escenario perfecto para disfrutar cada momento. 🪩 Esta Navidad, brindamos, bailamos y celebramos junto a quienes hacen de ZETA un lugar único. 💘 👯‍♀️ BAILARINES EN ESCENA• Toda la acti",
@@ -3948,6 +3054,81 @@
     [
      -32.93239,
      -60.65631
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
+   "id": "386eaf3bf1",
+   "title": "GOTEO FT MEDUSSA - VIERNES 25 DE DICIEMBRE",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Club Mercury",
+   "date_text": "25 dic",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "ranged": false,
+   "dates": [
+    "2026-12-25"
+   ],
+   "address": "",
+   "time": "23:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/goteo-ft-medussa-viernes-25-de-diciembre-588689-rec.jpg",
+   "description": "GOTEO FT MEDUSSA - VIERNES 25 DE DICIEMBRE en Club Mercury",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/goteo-ft-medussa-viernes-25-de-diciembre"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/goteo-ft-medussa-viernes-25-de-diciembre-87100"
+    }
+   ],
+   "feed": "Qué Hacemos",
+   "coords": []
+  },
+  {
+   "id": "1bae564b8f",
+   "title": "LA JUNTADA DE NAVIDAD",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Decada Disco",
+   "date_text": "25 dic",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "ranged": false,
+   "dates": [
+    "2026-12-25"
+   ],
+   "address": "",
+   "time": "01:30",
+   "price_from": null,
+   "free": false,
+   "image": "https://imagenes.passline.com/eventos/-842543-rec.jpg",
+   "description": "LA JUNTADA DE NAVIDAD en Decada Disco",
+   "sources": [
+    {
+     "name": "Passline",
+     "url": "https://www.passline.com/eventos/la-juntada-de-navidad-decada-disco"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/la-juntada-de-navidad-87096"
+    }
+   ],
+   "coords": [
+    [
+     -32.93662,
+     -60.6699
     ]
    ],
    "feed": "Qué Hacemos"
@@ -4005,7 +3186,7 @@
    ],
    "address": "",
    "time": "03:00",
-   "price_from": 22000,
+   "price_from": 25000,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/-832836-rec.jpg",
    "description": "RECREO XMAS FESTIVAL en Recreo",
@@ -4346,7 +3527,7 @@
    "dates": [
     "2026-12-26"
    ],
-   "address": "Av. Jorge Newbery, S2000 Rosario, Santa Fe",
+   "address": "Av. Jorge Newbery",
    "time": "22:00",
    "price_from": null,
    "free": false,
@@ -4360,6 +3541,14 @@
     {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/miss-monique/"
+    },
+    {
+     "name": "Bandsintown",
+     "url": "https://www.bandsintown.com/e/109153595-miss-monique-at-rosario-municipal-autodrome"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/miss-monique-86684"
     },
     {
      "name": "Ticketle",
@@ -4647,6 +3836,46 @@
    "feed": "Qué Hacemos"
   },
   {
+   "id": "6d93303faa",
+   "title": "AÑO NUEVO BY ZETA & MILK🥂",
+   "category": "otros",
+   "categories": [
+    "otros"
+   ],
+   "plan": "cultura",
+   "venue": "Güemes 2607",
+   "date_text": "1 ene",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "ranged": false,
+   "dates": [
+    "2027-01-01"
+   ],
+   "address": "Güemes 2607, Rosario",
+   "time": "01:30",
+   "price_from": 10000,
+   "free": false,
+   "image": "https://images.venti.live/user-images/1797381310738-lg.jpg",
+   "description": "Evento en Venti: AÑO NUEVO BY ZETA & MILK🥂",
+   "sources": [
+    {
+     "name": "Venti",
+     "url": "https://venti.com.ar/evento/a-o-nuevo-by-zeta-milk"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/ano-nuevo-by-zeta-milk-87301"
+    }
+   ],
+   "coords": [
+    [
+     -32.93239,
+     -60.65631
+    ]
+   ],
+   "feed": "Qué Hacemos"
+  },
+  {
    "id": "b5a17a42e6",
    "title": "FIESTA DE BLANCO - AÑO NUEVO - DECADA DISCO -",
    "category": "eventos",
@@ -4667,7 +3896,7 @@
    "price_from": 14000,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/-836890-rec.jpg",
-   "description": "FIESTA DE BLANCO - AÑO NUEVO - DECADA DISCO - en Playa de la Música",
+   "description": "Te invitamos a vestir de blanco para un brindis entre todos, música en vivo y celebración bajo las estrellas. VIERNES 1 DE ENERO desde las 00hs. en el Paseo del [...]",
    "sources": [
     {
      "name": "Passline",
@@ -4740,7 +3969,7 @@
    ],
    "address": "",
    "time": "01:00",
-   "price_from": 25000,
+   "price_from": 28000,
    "free": false,
    "image": "https://imagenes.passline.com/eventos/-823465-rec.jpg",
    "description": "White Party - Año Nuevo en Mapu en Mapu",
@@ -5143,6 +4372,42 @@
      -60.67838
     ]
    ]
+  },
+  {
+   "id": "14aea89374",
+   "title": "Yiya, el musical",
+   "category": "eventos",
+   "categories": [
+    "eventos"
+   ],
+   "plan": "cultura",
+   "venue": "Teatro Municipal La Comedia",
+   "date_text": "15, 16, 22, 23, 29 y 30 de enero",
+   "start": "2027-01-15",
+   "end": "2027-01-30",
+   "ranged": false,
+   "dates": [
+    "2027-01-15",
+    "2027-01-16",
+    "2027-01-22",
+    "2027-01-23",
+    "2027-01-29",
+    "2027-01-30"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": true,
+   "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2026/12/Yiya-la-comedia-2026-baja-222x187.jpg",
+   "description": "¿Qué sucede cuando la realidad se convierte en espectáculo? ¿Cómo se construye el relato de un monstruo? ¿Cuánto hay...",
+   "sources": [
+    {
+     "name": "Rosario en Cartel",
+     "url": "https://www.rosarioencartel.com.ar/yiya-el-musical-2/"
+    }
+   ],
+   "feed": "Rosario en Cartel",
+   "coords": []
   },
   {
    "id": "2da28039ac",
@@ -6004,6 +5269,46 @@
      -60.63956
     ]
    ]
+  },
+  {
+   "id": "7b2d3e6450",
+   "title": "Drácula 2, resurrección",
+   "category": "teatro",
+   "categories": [
+    "teatro"
+   ],
+   "plan": "cultura",
+   "venue": "TEATRO BROADWAY",
+   "date_text": "5 mar",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "ranged": false,
+   "dates": [
+    "2027-03-05"
+   ],
+   "address": "San Lorenzo 1223",
+   "time": "21:00",
+   "price_from": null,
+   "free": false,
+   "image": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/91/000325991.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Alternativa Teatral",
+     "url": "https://linke-arte.com/arg/es/dracula-ii-resurreccion"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/dracula-2-resurreccion-86361"
+    }
+   ],
+   "coords": [
+    [
+     -32.94382,
+     -60.63934
+    ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "9647befb92",
@@ -6908,10 +6213,10 @@
     "2027-05-22"
    ],
    "address": "Laprida 1223",
-   "time": "20:00",
+   "time": "20:30",
    "price_from": 46400,
    "free": false,
-   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/kievcisnes960.png",
+   "image": "https://prod-cms-static.ticketek.com.ar/sites/default/files/images/show-header/kievcisn960.png",
    "description": "",
    "sources": [
     {
@@ -7265,9 +6570,9 @@
    "dates": [
     "2027-08-08"
    ],
-   "address": "",
-   "time": "",
-   "price_from": null,
+   "address": "Laprida 1223",
+   "time": "19:30",
+   "price_from": 69600,
    "free": false,
    "image": "https://www.rosarioencartel.com.ar/web/wp-content/uploads/2015/06/ismael-serrano-2023-222x187.jpg",
    "description": "El cantautor español llega a Rosario en el marco nuevo tour: «ESE CUENTO TAN BONITO Gira 30 Aniversario». Hay...",
@@ -7275,6 +6580,14 @@
     {
      "name": "Rosario en Cartel",
      "url": "https://www.rosarioencartel.com.ar/ismael-serrano-2027/"
+    },
+    {
+     "name": "Bandsintown",
+     "url": "https://www.bandsintown.com/e/109295551-ismael-serrano-at-teatro-el-circulo"
+    },
+    {
+     "name": "Qué Hacemos",
+     "url": "https://www.quehacemos.com.ar/eventos/ismael-serrano-86686"
     },
     {
      "name": "Ticketle",
