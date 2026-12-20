@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T15:41:22+00:00",
- "incomplete_tiles": 1,
+ "generated_at": "2026-12-20T12:03:11+00:00",
+ "incomplete_tiles": 2,
  "attribution": "© colaboradores de OpenStreetMap (ODbL)",
  "places": [
   {
@@ -4484,7 +4484,7 @@
    "website": "",
    "instagram": "gasparcocina",
    "image": "",
-   "outdoor": false
+   "outdoor": null
   },
   {
    "id": "n13726121901",
@@ -5061,7 +5061,7 @@
    "website": "",
    "instagram": "",
    "image": "",
-   "outdoor": false
+   "outdoor": null
   },
   {
    "id": "n12532859246",
@@ -9122,7 +9122,7 @@
    "website": "",
    "instagram": "",
    "image": "",
-   "outdoor": null
+   "outdoor": false
   },
   {
    "id": "n12259924128",
