@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:01:07+00:00",
+ "generated_at": "2026-12-22T16:24:48+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,8 +72,20 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 1,
+   "upcoming": [
+    {
+     "id": "0b0bb7263a",
+     "title": "Milonga para el Cholo: Edición Verano",
+     "start": "2027-01-22",
+     "date_text": "Viernes · 20 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/milonga-para-el-cholo-5ta.-edicion",
+     "source": "Agenda municipal",
+     "free": false,
+     "price_from": null
+    }
+   ]
   },
   {
    "id": "mercado-del-patio",
