@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:17:54+00:00",
+ "generated_at": "2026-12-25T16:10:28+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,8 +72,64 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 0,
-   "upcoming": []
+   "upcoming_count": 5,
+   "upcoming": [
+    {
+     "id": "0b0bb7263a",
+     "title": "Milonga para el Cholo: Edición Verano",
+     "start": "2027-01-22",
+     "date_text": "Viernes · 20 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/milonga-para-el-cholo-5ta.-edicion",
+     "source": "Agenda municipal",
+     "free": false,
+     "price_from": null
+    },
+    {
+     "id": "829f62da9e",
+     "title": "Viernes de Películas",
+     "start": "2027-02-05",
+     "date_text": "Del 5 al 26 de febrero · Viernes · De 20 a 22 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/viernes-de-peliculas",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "02dc254dfb",
+     "title": "Umbrales Taller Ambulante",
+     "start": "2027-02-06",
+     "date_text": "Del 6 al 27 de febrero · Sábado · De 10 a 12 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/umbrales-taller-ambulante",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "817b85f2ef",
+     "title": "Gran milonga de verano",
+     "start": "2027-02-13",
+     "date_text": "Sábado · 20 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/gran-milonga-de-verano",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "4cbfdc1fdc",
+     "title": "Ya estuve acá",
+     "start": "2027-02-28",
+     "date_text": "Domingo · a 21:30 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/ya-estuve-aca",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    }
+   ]
   },
   {
    "id": "mercado-del-patio",
