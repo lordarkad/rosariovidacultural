@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T12:03:11+00:00",
- "incomplete_tiles": 2,
+ "generated_at": "2026-12-27T12:55:44+00:00",
+ "incomplete_tiles": 0,
  "attribution": "© colaboradores de OpenStreetMap (ODbL)",
  "places": [
   {
@@ -678,6 +678,24 @@
    "lat": -32.94005,
    "lon": -60.66933,
    "hours": "",
+   "phone": "",
+   "website": "",
+   "instagram": "",
+   "image": "",
+   "outdoor": true
+  },
+  {
+   "id": "n14521784233",
+   "name": "Bar Imperiales",
+   "kind": "Restaurante",
+   "cuisine": [
+    "argentinian",
+    "pizza"
+   ],
+   "address": "Manuel Dorrego",
+   "lat": -32.95179,
+   "lon": -60.65118,
+   "hours": "Su-Sa 08:00-00:30; May 01 off ; Dec 25 off \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -1421,6 +1439,21 @@
    "outdoor": null
   },
   {
+   "id": "n14521784232",
+   "name": "Buglë Vivero Café",
+   "kind": "Café",
+   "cuisine": [],
+   "address": "9 de Julio 1765",
+   "lat": -32.95235,
+   "lon": -60.64934,
+   "hours": "Mo-Fr 08:00-01:00; Sa-Su 09:00-01:00; May 01 off ; Dec 25 off \"Navidad\"",
+   "phone": "",
+   "website": "",
+   "instagram": "",
+   "image": "",
+   "outdoor": true
+  },
+  {
    "id": "w555340126",
    "name": "Burger King",
    "kind": "Comida rápida",
@@ -1702,7 +1735,7 @@
    "address": "",
    "lat": -32.94473,
    "lon": -60.65521,
-   "hours": "",
+   "hours": "Mo-Su,PH 07:00-20:30",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -2890,6 +2923,21 @@
    "outdoor": null
   },
   {
+   "id": "w1596729203",
+   "name": "Divague Small Brewery",
+   "kind": "Bar",
+   "cuisine": [],
+   "address": "Salta 2383",
+   "lat": -32.93651,
+   "lon": -60.65404,
+   "hours": "19:00-02:30; Tu off",
+   "phone": "",
+   "website": "",
+   "instagram": "https://www.instagram.com/divague.smallbrewery/",
+   "image": "",
+   "outdoor": true
+  },
+  {
    "id": "n11394132433",
    "name": "Don Copolla Pizzería",
    "kind": "Comida rápida",
@@ -3832,12 +3880,18 @@
    "name": "El Viejo Balcón",
    "kind": "Restaurante",
    "cuisine": [
-    "parrilla"
+    "argentinian",
+    "diner",
+    "fine dining",
+    "fish",
+    "grill",
+    "local",
+    "noodles"
    ],
-   "address": "Italia",
+   "address": "Avenida Arturo Illia 198",
    "lat": -32.93442,
    "lon": -60.64547,
-   "hours": "",
+   "hours": "Tu-Su 12:00-15:30, 20:00-00:00",
    "phone": "+54 341 425-5611",
    "website": "",
    "instagram": "",
@@ -4397,8 +4451,8 @@
    "kind": "Heladería",
    "cuisine": [],
    "address": "",
-   "lat": -32.89098,
-   "lon": -60.7168,
+   "lat": -32.89096,
+   "lon": -60.71679,
    "hours": "",
    "phone": "",
    "website": "",
@@ -4484,7 +4538,7 @@
    "website": "",
    "instagram": "gasparcocina",
    "image": "",
-   "outdoor": null
+   "outdoor": false
   },
   {
    "id": "n13726121901",
@@ -4778,7 +4832,7 @@
    "address": "",
    "lat": -32.94858,
    "lon": -60.65431,
-   "hours": "",
+   "hours": "Su-Sa 09:00-23:00; Jan 01 off \"Nuevo Año\"; Dec 25 17:30-00:00 \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -5039,7 +5093,7 @@
    "address": "Bulevar Nicasio Oroño 1098",
    "lat": -32.94735,
    "lon": -60.65448,
-   "hours": "",
+   "hours": "Mo-Sa 09:00-21:00; Jan 01 off \"Nuevo Año\"; Dec 25 off \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -5061,7 +5115,7 @@
    "website": "",
    "instagram": "",
    "image": "",
-   "outdoor": null
+   "outdoor": false
   },
   {
    "id": "n12532859246",
@@ -5707,10 +5761,10 @@
    "cuisine": [
     "empanada"
    ],
-   "address": "",
+   "address": "Mendoza 2090",
    "lat": -32.94906,
    "lon": -60.65271,
-   "hours": "",
+   "hours": "Su-Sa 11:00-23:00; May 01 off ; Dec 25 off \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -6517,7 +6571,7 @@
    "address": "Malabia 114",
    "lat": -32.931,
    "lon": -60.76184,
-   "hours": "",
+   "hours": "Mo-Fr 08:15-14:00, We,Th,Su 17:30-24:00, Fr,Sa 17:30-02:00",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -8108,21 +8162,6 @@
    "outdoor": null
   },
   {
-   "id": "n6167067693",
-   "name": "Mosquita Muerta",
-   "kind": "Bar",
-   "cuisine": [],
-   "address": "Salta 2377",
-   "lat": -32.93648,
-   "lon": -60.65388,
-   "hours": "Mo, We-Su 18:00-00:00",
-   "phone": "",
-   "website": "",
-   "instagram": "",
-   "image": "",
-   "outdoor": null
-  },
-  {
    "id": "n12560121838",
    "name": "Mostaza",
    "kind": "Comida rápida",
@@ -9373,6 +9412,24 @@
    "outdoor": null
   },
   {
+   "id": "n14521784231",
+   "name": "Raku Express",
+   "kind": "Comida rápida",
+   "cuisine": [
+    "asian",
+    "japanese"
+   ],
+   "address": "9 de Julio 1745",
+   "lat": -32.95238,
+   "lon": -60.64914,
+   "hours": "May 01 off; Dec 25 off",
+   "phone": "",
+   "website": "",
+   "instagram": "",
+   "image": "",
+   "outdoor": null
+  },
+  {
    "id": "w603498823",
    "name": "Ramona",
    "kind": "Restaurante",
@@ -10029,9 +10086,9 @@
    "kind": "Café",
    "cuisine": [],
    "address": "",
-   "lat": -32.94951,
-   "lon": -60.65039,
-   "hours": "",
+   "lat": -32.9495,
+   "lon": -60.65036,
+   "hours": "Su-Sa 07:00-20:00; May 01 off ; Dec 25 off \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -10309,6 +10366,21 @@
    "lat": -32.93987,
    "lon": -60.70521,
    "hours": "",
+   "phone": "",
+   "website": "",
+   "instagram": "",
+   "image": "",
+   "outdoor": null
+  },
+  {
+   "id": "n14521784234",
+   "name": "Saturnino Café",
+   "kind": "Café",
+   "cuisine": [],
+   "address": "Manuel Dorrego 1203",
+   "lat": -32.94975,
+   "lon": -60.65045,
+   "hours": "Mo-Sa 09:00-20:00; Su off; May 01 off ; Dec 25 off \"Navidad\"",
    "phone": "",
    "website": "",
    "instagram": "",
@@ -11242,10 +11314,10 @@
    "name": "Tu Sandwich",
    "kind": "Comida rápida",
    "cuisine": [],
-   "address": "",
+   "address": "España 1398",
    "lat": -32.95224,
    "lon": -60.64846,
-   "hours": "",
+   "hours": "Su-Sa 09:00-23:00; May 01 off; Dec 25 off",
    "phone": "",
    "website": "",
    "instagram": "",
