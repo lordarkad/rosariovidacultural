@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:03:58+00:00",
+ "generated_at": "2026-12-28T19:54:20+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,7 +72,7 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 3,
+   "upcoming_count": 4,
    "upcoming": [
     {
      "id": "0b0bb7263a",
@@ -103,6 +103,17 @@
      "date_text": "Sábado · 20 horas",
      "time": "",
      "url": "https://www.rosario.gob.ar/inicio/gran-milonga-de-verano",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "4cbfdc1fdc",
+     "title": "Ya estuve acá",
+     "start": "2027-02-28",
+     "date_text": "Domingo · a 21:30 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/ya-estuve-aca",
      "source": "Agenda municipal",
      "free": true,
      "price_from": null
