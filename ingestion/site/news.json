@@ -1,13 +1,37 @@
 {
- "generated_at": "2026-12-28T19:54:21+00:00",
+ "generated_at": "2026-12-29T17:12:02+00:00",
  "source": "Rosario Noticias",
  "items": [
   {
-   "title": "Estación Rosario 300 continúa abierta con nuevos horarios de verano",
-   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761336/title/Estaci%C3%B3n-Rosario-300-contin%C3%BAa-abierta-con-nuevos-horarios-de-verano",
-   "summary": "Al inicio de la temporada 2027, el espacio funcionará de jueves a domingos y feriados, de 18 a 21. Las entradas se pueden adquirir en rosario.gob.ar.",
-   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kau8a01g1k7eccngfp181i1s7.jpg",
-   "published": "2026-12-28T13:01-03:00",
+   "title": "Una oportunidad para volver: sortean dos pasajes entre rosarinas y rosarinos que viven en el exterior",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761539/title/Una-oportunidad-para-volver%3A-sortean-dos-pasajes-entre-rosarinas-y-rosarinos-que-viven-en-el-exterior",
+   "summary": "La Municipalidad, a través del programa Rosarinos por el Mundo y junto a la aerolínea World2Fly, lanzó una convocatoria para quienes estén residiendo en Europa y Asia. El sorteo se hará el 18/01.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1kb10frrfpnj19oj6od1doqid19.jpeg",
+   "published": "2026-12-29T11:38-03:00",
+   "categories": [
+    "Turismo",
+    "Internacionales"
+   ],
+   "source": "Rosario Noticias"
+  },
+  {
+   "title": "Rosario volvió a encontrarse en la calle: la agenda cultural convocó a millones de personas a lo largo de 2026",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761445/title/Rosario-volvi%C3%B3-a-encontrarse-en-la-calle%3A-la-agenda-cultural-convoc%C3%B3-a-millones-de-personas-a-lo-largo-de-2026",
+   "summary": "Festivales, recitales y actividades gratuitas en los seis distritos marcaron un año de intensa actividad. Fito Páez en el Monumento, FARO y la Feria del Libro entre los encuentros más concurridos.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1jjq12pfp79sn4o1gebpvl15nbj.jpg",
+   "published": "2026-12-29T09:57-03:00",
+   "categories": [
+    "Cultura",
+    "Turismo"
+   ],
+   "source": "Rosario Noticias"
+  },
+  {
+   "title": "El Cine Lumière presenta su programación de enero con entrada gratuita",
+   "url": "https://www.rosarionoticias.gob.ar/page/noticias/id/761404/title/El-Cine-Lumi%C3%A8re-presenta-su-programaci%C3%B3n-de-enero-con-entrada-gratuita",
+   "summary": "La sala ofrecerá cinco funciones semanales, de jueves a domingos, con una cartelera que incluye cine francés clásico, películas argentinas, terror, suspenso y propuestas para las infancias.",
+   "image": "https://www.rosarionoticias.gob.ar/uploads/fotos/p1h8hpniuk1m401ek71p1b1g061c777.jpg",
+   "published": "2026-12-28T17:59-03:00",
    "categories": [
     "Cultura"
    ],

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:54:20+00:00",
+ "generated_at": "2026-12-29T17:12:01+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,7 +72,7 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 4,
+   "upcoming_count": 5,
    "upcoming": [
     {
      "id": "0b0bb7263a",
@@ -92,6 +92,17 @@
      "date_text": "Del 5 al 26 de febrero · Viernes · De 20 a 22 horas",
      "time": "",
      "url": "https://www.rosario.gob.ar/inicio/viernes-de-peliculas",
+     "source": "Agenda municipal",
+     "free": true,
+     "price_from": null
+    },
+    {
+     "id": "02dc254dfb",
+     "title": "Umbrales Taller Ambulante",
+     "start": "2027-02-06",
+     "date_text": "Del 6 al 27 de febrero · Sábado · De 10 a 12 horas",
+     "time": "",
+     "url": "https://www.rosario.gob.ar/inicio/umbrales-taller-ambulante",
      "source": "Agenda municipal",
      "free": true,
      "price_from": null
