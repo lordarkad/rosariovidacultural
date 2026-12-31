@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:58:33+00:00",
+ "generated_at": "2026-12-31T17:10:44+00:00",
  "offers": {
   "musica_en_vivo": "Música en vivo",
   "cena": "Cena",
@@ -72,20 +72,8 @@
      "url": "https://www.rosario.tur.ar/donde-ir/cultura/centros-culturales/la-casa-del-tango"
     }
    ],
-   "upcoming_count": 1,
-   "upcoming": [
-    {
-     "id": "829f62da9e",
-     "title": "Viernes de Películas",
-     "start": "2027-02-05",
-     "date_text": "Del 5 al 26 de febrero · Viernes · De 20 a 22 horas",
-     "time": "",
-     "url": "https://www.rosario.gob.ar/inicio/viernes-de-peliculas",
-     "source": "Agenda municipal",
-     "free": true,
-     "price_from": null
-    }
-   ]
+   "upcoming_count": 0,
+   "upcoming": []
   },
   {
    "id": "mercado-del-patio",
