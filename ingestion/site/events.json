@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:04:04+00:00",
+ "generated_at": "2027-01-02T16:00:20+00:00",
  "sources": {
   "Agenda municipal": {
    "ok": false,
@@ -32,7 +32,7 @@
   },
   "Qué Hacemos": {
    "ok": true,
-   "count": 54,
+   "count": 49,
    "sin_fecha": 0
   },
   "Disfruta Rosario": {
@@ -70,7 +70,7 @@
   },
   "Rosario Noticias": {
    "ok": true,
-   "count": 1
+   "count": 0
   }
  },
  "events": [
@@ -380,144 +380,6 @@
    ]
   },
   {
-   "id": "b4a509fd7a",
-   "title": "Avengers: doomsday",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6137.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6137"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/avengers-doomsday/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "6d93303faa",
-   "title": "AÑO NUEVO BY ZETA & MILK🥂",
-   "category": "otros",
-   "categories": [
-    "otros"
-   ],
-   "plan": "cultura",
-   "venue": "Güemes 2607",
-   "date_text": "1 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ranged": false,
-   "dates": [
-    "2027-01-01"
-   ],
-   "address": "Güemes 2607, Rosario",
-   "time": "01:30",
-   "price_from": 15000,
-   "free": false,
-   "image": "https://images.venti.live/user-images/1797381310738-lg.jpg",
-   "description": "Evento en Venti: AÑO NUEVO BY ZETA & MILK🥂",
-   "sources": [
-    {
-     "name": "Venti",
-     "url": "https://venti.com.ar/evento/a-o-nuevo-by-zeta-milk"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/ano-nuevo-by-zeta-milk-87301"
-    }
-   ],
-   "coords": [
-    [
-     -32.93239,
-     -60.65631
-    ]
-   ],
-   "feed": "Qué Hacemos"
-  },
-  {
-   "id": "a5f2a22a42",
-   "title": "Duna: parte tres",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6079.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/duna-parte-tres/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
    "id": "2e92fa7f2a",
    "title": "El río, la luna y el riel en La Isla de los Inventos",
    "category": "cine",
@@ -581,130 +443,19 @@
    "coords": []
   },
   {
-   "id": "c822f055ec",
-   "title": "FANTASY NEW YEAR ¡WHITE PARTY!",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Crema Lounge",
-   "date_text": "1 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ranged": false,
-   "dates": [
-    "2027-01-01"
-   ],
-   "address": "",
-   "time": "01:30",
-   "price_from": 16000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-845920-rec.jpg",
-   "description": "FANTASY NEW YEAR ¡WHITE PARTY! en Crema Lounge",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/fantasy-new-year-white-party"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fantasy-new-year-white-party-89498"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "b5a17a42e6",
-   "title": "Fiesta de Blanco - Año Nuevo - DECADA ARENA",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Playa de la Música",
-   "date_text": "1 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ranged": false,
-   "dates": [
-    "2027-01-01"
-   ],
-   "address": "Frondizi 102",
-   "time": "01:30",
-   "price_from": 22000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-836890-rec.jpg",
-   "description": "Te invitamos a vestir de blanco para un brindis entre todos, música en vivo y celebración bajo las estrellas. VIERNES 1 DE ENERO desde las 00hs. en el Paseo del [...]",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/fiesta-de-blanco-ano-nuevo-decada-disco"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/fiesta-de-blanco-ano-nuevo-decada-arena-78623"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": [
-    [
-     -32.91033,
-     -60.67736
-    ]
-   ]
-  },
-  {
-   "id": "6cbc06b5da",
-   "title": "GOTEO EN MERCURY - WHITE PARTY - 01 ENE 27",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Club Mercury",
-   "date_text": "1 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ranged": false,
-   "dates": [
-    "2027-01-01"
-   ],
-   "address": "",
-   "time": "23:30",
-   "price_from": null,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/goteo-en-mercury-white-party-01-ene-27-591823-rec.jpg",
-   "description": "GOTEO EN MERCURY - WHITE PARTY - 01 ENE 27 en Club Mercury",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/goteo-en-mercury-white-party-01-ene-27"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/goteo-en-mercury-white-party-01-ene-27-89663"
-    }
-   ],
-   "feed": "Qué Hacemos",
-   "coords": []
-  },
-  {
-   "id": "964d862b34",
-   "title": "Hechizo: Bienvenidos a Hexe",
+   "id": "b4a509fd7a",
+   "title": "Avengers: doomsday",
    "category": "cine",
    "categories": [
     "cine"
    ],
    "plan": "cultura",
    "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
    "end": "2027-01-06",
    "ranged": false,
    "dates": [
-    "2027-01-01",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -715,16 +466,16 @@
    "time": "",
    "price_from": null,
    "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "image": "https://static.voyalcine.net/Uploads/i6137.jpg",
    "description": "",
    "sources": [
     {
      "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6137"
     },
     {
      "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+     "url": "https://www.cinemark.com.ar/pelicula/avengers-doomsday/compra-entradas/entradas"
     }
    ],
    "feed": "Showcase Rosario",
@@ -738,259 +489,6 @@
      -60.68296
     ]
    ]
-  },
-  {
-   "id": "52536c3b7f",
-   "title": "Jumanji: en el mundo real",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario · Cinemark Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "",
-   "time": "",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6420.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6420"
-    },
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ],
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "b490c38f93",
-   "title": "La nueva Focker",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "19:25",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "3067e20b5b",
-   "title": "Los Juegos del Hambre: amanecer en la cosecha",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "12:15 / 15:40 / 19:00 / 22:20 / 22:25",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "9f010e58e0",
-   "title": "Sanguine",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Cinemark Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "Nansen 255 (Portal Rosario)",
-   "time": "22:45 / 23:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013634.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Cinemark Rosario",
-     "url": "https://www.cinemark.com.ar/pelicula/sanguine/compra-entradas/entradas"
-    }
-   ],
-   "feed": "Cinemark Rosario",
-   "coords": [
-    [
-     -32.91082,
-     -60.68296
-    ]
-   ]
-  },
-  {
-   "id": "cb4bfc5805",
-   "title": "Sanguine: sangre maldita",
-   "category": "cine",
-   "categories": [
-    "cine"
-   ],
-   "plan": "cultura",
-   "venue": "Showcase Rosario",
-   "date_text": "1 ene, 2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-06",
-   "ranged": false,
-   "dates": [
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04",
-    "2027-01-05",
-    "2027-01-06"
-   ],
-   "address": "Junín 501 (Alto Rosario Shopping)",
-   "time": "14:00 / 18:10 / 22:00",
-   "price_from": null,
-   "free": false,
-   "image": "https://static.voyalcine.net/Uploads/i6428.jpg",
-   "description": "",
-   "sources": [
-    {
-     "name": "Showcase Rosario",
-     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6428"
-    }
-   ],
-   "feed": "Showcase Rosario",
-   "coords": [
-    [
-     -32.92804,
-     -60.66785
-    ]
-   ]
-  },
-  {
-   "id": "5f873edaf8",
-   "title": "White Party - Año Nuevo en Mapu",
-   "category": "eventos",
-   "categories": [
-    "eventos"
-   ],
-   "plan": "cultura",
-   "venue": "Mapu",
-   "date_text": "1 ene",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "ranged": false,
-   "dates": [
-    "2027-01-01"
-   ],
-   "address": "",
-   "time": "01:45",
-   "price_from": 60000,
-   "free": false,
-   "image": "https://imagenes.passline.com/eventos/-823465-rec.jpg",
-   "description": "White Party - Año Nuevo en Mapu en Mapu",
-   "sources": [
-    {
-     "name": "Passline",
-     "url": "https://www.passline.com/eventos/white-party-ano-nuevo-en-mapu"
-    },
-    {
-     "name": "Qué Hacemos",
-     "url": "https://www.quehacemos.com.ar/eventos/white-party-ano-nuevo-en-mapu-76930"
-    }
-   ],
-   "coords": [
-    [
-     -32.88094,
-     -60.68706
-    ]
-   ],
-   "feed": "Qué Hacemos"
   },
   {
    "id": "0275bc9a97",
@@ -1099,6 +597,54 @@
    "coords": []
   },
   {
+   "id": "a5f2a22a42",
+   "title": "Duna: parte tres",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6079.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6079"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/duna-parte-tres/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
    "id": "0bdb3fb6c6",
    "title": "Enero en Cine Lumière",
    "category": "cine",
@@ -1126,6 +672,102 @@
    ],
    "feed": "Agenda municipal",
    "coords": []
+  },
+  {
+   "id": "964d862b34",
+   "title": "Hechizo: Bienvenidos a Hexe",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6347.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6347"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/hechizo-bienvenidos-a-hexe/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "52536c3b7f",
+   "title": "Jumanji: en el mundo real",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario · Cinemark Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "",
+   "time": "",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6420.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6420"
+    },
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/jumanji-en-el-mundo-real/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ],
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
   },
   {
    "id": "0a05e986d0",
@@ -1158,6 +800,86 @@
     [
      -32.92522,
      -60.67838
+    ]
+   ]
+  },
+  {
+   "id": "b490c38f93",
+   "title": "La nueva Focker",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "19:25",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6341.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6341"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
+  },
+  {
+   "id": "3067e20b5b",
+   "title": "Los Juegos del Hambre: amanecer en la cosecha",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "12:15 / 15:40 / 19:00 / 22:20",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6291.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6291"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
     ]
    ]
   },
@@ -1229,6 +951,86 @@
     ]
    ],
    "feed": "Qué Hacemos"
+  },
+  {
+   "id": "9f010e58e0",
+   "title": "Sanguine",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Cinemark Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "Nansen 255 (Portal Rosario)",
+   "time": "22:45",
+   "price_from": null,
+   "free": false,
+   "image": "https://cdn.cinemark.com.ar/content/posters/HO00013634.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Cinemark Rosario",
+     "url": "https://www.cinemark.com.ar/pelicula/sanguine/compra-entradas/entradas"
+    }
+   ],
+   "feed": "Cinemark Rosario",
+   "coords": [
+    [
+     -32.91082,
+     -60.68296
+    ]
+   ]
+  },
+  {
+   "id": "cb4bfc5805",
+   "title": "Sanguine: sangre maldita",
+   "category": "cine",
+   "categories": [
+    "cine"
+   ],
+   "plan": "cultura",
+   "venue": "Showcase Rosario",
+   "date_text": "2 ene, 3 ene, 4 ene, 5 ene, 6 ene",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "ranged": false,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "address": "Junín 501 (Alto Rosario Shopping)",
+   "time": "14:00 / 22:00",
+   "price_from": null,
+   "free": false,
+   "image": "https://static.voyalcine.net/Uploads/i6428.jpg",
+   "description": "",
+   "sources": [
+    {
+     "name": "Showcase Rosario",
+     "url": "https://entradas.todoshowcase.com/showcase/pelicula?filmid=6428"
+    }
+   ],
+   "feed": "Showcase Rosario",
+   "coords": [
+    [
+     -32.92804,
+     -60.66785
+    ]
+   ]
   },
   {
    "id": "7132728905",
@@ -2145,13 +1947,13 @@
      "url": "https://www.quehacemos.com.ar/eventos/summer-night-tumba-la-casa-16-01-26-89823"
     }
    ],
-   "feed": "Qué Hacemos",
    "coords": [
     [
      -32.95961,
      -60.66156
     ]
-   ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "06693d3208",
@@ -5008,13 +4810,13 @@
      "url": "https://www.quehacemos.com.ar/eventos/hasta-las-manos-dario-orsi-90100"
     }
    ],
-   "feed": "Qué Hacemos",
    "coords": [
     [
      -32.94453,
      -60.63706
     ]
-   ]
+   ],
+   "feed": "Qué Hacemos"
   },
   {
    "id": "b55e69f5fe",
